@@ -4,7 +4,7 @@
 - 10/15/19: [Hidden Markov Models](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.381.3454&rep=rep1&type=pdf) (**L**: *Adrion*)
 - 10/22/19: [CoalHMM](https://www.genetics.org/content/183/1/259) (**L**: *Battey*)
 - 10/29/19: [SMC](https://royalsocietypublishing.org/doi/10.1098/rstb.2005.1673) (**L**: *Anastasia*)	
-- 11/5/19: [ARGWeaver](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1004342) (**L**: *Murillo*)
+- 11/5/19: [ARGweaver](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1004342) (**L**: *Murillo*)
 - 11/12/19: [Weight Agnostic Neural Networks](https://arxiv.org/abs/1906.04358) (**L**: *Kern*)
 - 11/19/10:	
 - 11/26/19: **no class**
