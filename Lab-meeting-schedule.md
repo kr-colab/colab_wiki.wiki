@@ -8,7 +8,7 @@
 - 11/15 - 
 - 11/22 - Murillo project discussion
 - 11/29 - 
-- 12/06 - Gabby rotation talk (?)
+- 12/06 - Gabby rotation talk practice (?)
 - 12/13 - 
 
 ### Unassigned papers
