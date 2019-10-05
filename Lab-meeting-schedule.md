@@ -6,8 +6,8 @@
 - 11/01 - 
 - 11/08 - 
 - 11/15 - 
-- 11/22 - Murillo project discussion
-- 11/29 - 
+- 11/22 -
+- 11/29 - Murillo project discussion
 - 12/06 - Gabby rotation talk practice (?)
 - 12/13 - 
 
