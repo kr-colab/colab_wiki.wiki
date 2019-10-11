@@ -1,4 +1,5 @@
 # Fall 2020
+Meetings on Tuesdays from 1:30 to 2:30pm in 301 Pacific.
 - 10/1/19: Organizational (**L**: *Kern*)
 - 10/8/19: [The Neural Network Approach to Inverse Problems in Differential Equations](https://arxiv.org/abs/1901.07758) (**L**: *Matt*)
 - 10/15/19: [Hidden Markov Models](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.381.3454&rep=rep1&type=pdf) (**L**: *Adrion*)
