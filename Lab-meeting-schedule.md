@@ -2,7 +2,7 @@
 Meetings on Fridays from 2-3pm in 301 Pacific.
 - 10/04 - [Genome editing retraces the evolution of toxin resistance in the monarch butterfly](https://www.nature.com/articles/s41586-019-1610-8)
 - 10/11 - Jeff [Dating genomic variants and shared ancestry in population-scale sequencing data](https://www.biorxiv.org/content/biorxiv/early/2019/08/06/416610.full.pdf)
-- 10/18 - CJ [Locator -- will send draft next week]
+- 10/18 - CJ [Locator https://www.dropbox.com/s/g530aklpgmmz1aa/locator_draft_for_lab_meeting.pdf?dl=0]
 - 10/25 - 
 - 11/01 - 
 - 11/08 - 
