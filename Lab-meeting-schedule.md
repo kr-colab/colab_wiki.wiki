@@ -4,8 +4,8 @@ Meetings on Fridays from 2-3pm in 301 Pacific.
 - 10/11 - Jeff [Dating genomic variants and shared ancestry in population-scale sequencing data](https://www.biorxiv.org/content/biorxiv/early/2019/08/06/416610.full.pdf)
 - 10/18 - CJ [Locator]
 (https://www.dropbox.com/s/g530aklpgmmz1aa/locator_draft_for_lab_meeting.pdf?dl=0)
-- 10/25 - 
-- 11/01 - 
+- 10/25 - Samuk et al (Murillo)
+- 11/01 - Snakemake intro (Andy)
 - 11/08 - 
 - 11/15 - 
 - 11/22 -
