@@ -9,9 +9,9 @@ Meetings on Fridays from 2-3pm in 301 Pacific.
 - 11/08 - 
 - 11/15 - 
 - 11/22 -
-- 11/29 - Murillo project discussion
+- 11/29 - 
 - 12/06 - Gabby rotation talk practice (?)
-- 12/13 - 
+- 12/13 - Murillo project discussion
 
 ### Unassigned papers
 - [The GTEx Consortium atlas of genetic regulatory effects across human tissues](https://www.biorxiv.org/content/10.1101/787903v1)
