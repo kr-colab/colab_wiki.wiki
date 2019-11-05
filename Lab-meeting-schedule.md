@@ -6,7 +6,7 @@ Meetings on Fridays from 2-3pm in 301 Pacific.
 (https://www.dropbox.com/s/g530aklpgmmz1aa/locator_draft_for_lab_meeting.pdf?dl=0)
 - 10/25 - [Natural selection shapes variation in genome-wide recombination rate in Drosophila pseudoobscura](https://www.biorxiv.org/content/10.1101/787382v1) (Murillo)
 - 11/01 - Snakemake intro (Andy)
-- 11/08 - 
+- 11/08 - Vince Chalk talk
 - 11/15 - 
 - 11/22 -
 - 11/29 - 
