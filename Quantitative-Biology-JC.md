@@ -7,7 +7,7 @@ Meetings on Tuesdays from 1:30 to 2:30pm in 301 Pacific.
 - 10/29/19: [SMC](https://royalsocietypublishing.org/doi/10.1098/rstb.2005.1673) (**L**: *Anastasia*)	
 - 11/5/19: [ARGweaver](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1004342) (**L**: *Murillo*)
 - 11/12/19: [Weight Agnostic Neural Networks](https://arxiv.org/abs/1906.04358) (**L**: *Kern*)
-- 11/19/10: [Learning the properties of adaptive regions with functional data analysis](**L**: *Matt*)	
+- 11/19/10: [Learning the properties of adaptive regions with functional data analysis](https://www.biorxiv.org/content/10.1101/834010v1.supplementary-material) (**L**: *Matt*)	
 - 11/26/19: **no class**
 - 12/3/19:
 - 12/10/19:
