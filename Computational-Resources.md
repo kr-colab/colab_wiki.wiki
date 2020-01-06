@@ -4,6 +4,10 @@ and to help old folks remember what we have.
 
 # Talapas
 
+talapas is the HPC cluster here on campus. you can read about it [here](https://hpcf.uoregon.edu/)
+
+We maintain a large partition of the cluster for ourselves. Currently we have 12 nodes that we have priority on that can be using the `kern` queue on the scheduler. We also have a large storage partition on the talapas system that is accessibled from `/projects/kernlab`. Make yourself a directory there to store your work. Also there is a bunch of shared data available in that volume-- please feel free to take a look around.
+
 # Deep
 deep is a standalone GPU server. It has 40 CPU cores running Intel Xeon E5-2640 and 2.40Ghz, ~264Gb RAM, and 4 NVIDIA Titan Xp GPUs which each have 12Gb of memory. deep is meant for running deep learning stuff, thus the name, but you can run CPU jobs on it as well. deep has a volume for storage that you can access at `/data0`. Just make yourself a directory there.
 
