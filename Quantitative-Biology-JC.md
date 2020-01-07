@@ -1,9 +1,5 @@
 # Winter 2020
 Meetings on Tuesdays from 3:00 to 4:00pm in 301 Pacific.
-
-- [Patterns of Neutral Diversity Under General Models of Selective Sweeps](https://www.genetics.org/content/genetics/192/1/205.full.pdf)
-- [A Genomic Map of the Effects of Linked Selection in Drosophila](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1006130)
-- []()
 - Causal inference (Mendelian-Randomization)
 - [Causes of natural variation in fitness: Evidence from studies of Drosophila populations](https://www.pnas.org/content/112/6/1662)
 - [Causal Interpretations of Black-Box Models](https://www.tandfonline.com/doi/full/10.1080/07350015.2019.1624293)
