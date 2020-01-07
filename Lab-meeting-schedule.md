@@ -1,3 +1,6 @@
+# Winter 2020
+Meetings on Fridays from 2-3pm in 301 Pacific.
+
 # Fall 2020
 Meetings on Fridays from 2-3pm in 301 Pacific.
 - 10/04 - [Genome editing retraces the evolution of toxin resistance in the monarch butterfly](https://www.nature.com/articles/s41586-019-1610-8)
