@@ -1,6 +1,13 @@
 # Winter 2020
 Meetings on Fridays from 2-3pm in 301 Pacific.
 
+- [Is the population size of a species relevant to its evolution?
+](https://www.ncbi.nlm.nih.gov/pubmed/11794777)
+- [Revisiting an Old Riddle: What Determines Genetic Diversity Levels within Species?](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001388)
+- [Patterns of Neutral Diversity Under General Models of Selective Sweeps](https://www.genetics.org/content/genetics/192/1/205.full.pdf)
+- [A Genomic Map of the Effects of Linked Selection in Drosophila](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1006130)
+
+
 # Fall 2020
 Meetings on Fridays from 2-3pm in 301 Pacific.
 - 10/04 - [Genome editing retraces the evolution of toxin resistance in the monarch butterfly](https://www.nature.com/articles/s41586-019-1610-8)
