@@ -1,3 +1,11 @@
+# Winter 2020
+Meetings on Tuesdays from 3:00 to 4:00pm in 301 Pacific.
+
+- Causal inference (Mendelian-Randomization)
+- [Causes of natural variation in fitness: Evidence from studies of Drosophila populations](https://www.pnas.org/content/112/6/1662)
+- [Causal Interpretations of Black-Box Models](https://www.tandfonline.com/doi/full/10.1080/07350015.2019.1624293)
+- Inverse problem paper(?)
+
 # Fall 2020
 Meetings on Tuesdays from 1:30 to 2:30pm in 301 Pacific.
 - 10/1/19: Organizational (**L**: *Kern*)
