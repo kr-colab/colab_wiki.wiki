@@ -6,6 +6,7 @@ Meetings on Fridays from 2-3pm in 301 Pacific.
 - [Revisiting an Old Riddle: What Determines Genetic Diversity Levels within Species?](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001388)
 - [Patterns of Neutral Diversity Under General Models of Selective Sweeps](https://www.genetics.org/content/genetics/192/1/205.full.pdf)
 - [A Genomic Map of the Effects of Linked Selection in Drosophila](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1006130)
+- [Causes of natural variation in fitness: Evidence from studies of Drosophila populations](https://www.pnas.org/content/112/6/1662)
 
 
 # Fall 2020
