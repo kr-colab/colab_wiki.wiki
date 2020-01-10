@@ -2,6 +2,7 @@
 Meetings on Fridays from 2-3pm in 301 Pacific.
 
 - 01/10 - Aaron Ragsdale talk 
+- 01/24 - Matt Lukac talk
 - Lewontin book chapter
 - [Is the population size of a species relevant to its evolution?
 ](https://www.ncbi.nlm.nih.gov/pubmed/11794777)
