@@ -1,10 +1,11 @@
 # Winter 2020
 Meetings on Tuesdays from 3:00 to 4:00pm in 301 Pacific.
-- [The GTEx Consortium atlas of genetic regulatory effects across human tissues](https://www.biorxiv.org/content/10.1101/787903v1)
-- [Bayesian analysis of genetic association across tree-structured routine healthcare data in the UK Biobank](https://www.nature.com/articles/ng.3926)
-- Causal inference (Mendelian-Randomization)
+- 01/21 - [The GTEx Consortium atlas of genetic regulatory effects across human tissues](https://www.biorxiv.org/content/10.1101/787903v1)
+- 01/28 - [Bayesian analysis of genetic association across tree-structured routine healthcare data in the UK Biobank](https://www.nature.com/articles/ng.3926)
 - [Causal Interpretations of Black-Box Models](https://www.tandfonline.com/doi/full/10.1080/07350015.2019.1624293)
-- Inverse problem paper(?)
+- [A Comprehensive Survey on Graph Neural Networks](https://arxiv.org/abs/1901.00596)
+- Inverse problem paper (Matt)
+- Causal inference (Mendelian-Randomization)
 
 # Fall 2020
 Meetings on Tuesdays from 1:30 to 2:30pm in 301 Pacific.
