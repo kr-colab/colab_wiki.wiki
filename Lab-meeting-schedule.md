@@ -2,15 +2,16 @@
 Meetings on Fridays from 2-3pm in 301 Pacific.
 
 - 01/10 - Aaron Ragsdale talk 
-- 01/17 - Lewontin book 5th chapter
-- 01/24 - Matt Lukac talk
-- 01/31 - [Is the population size of a species relevant to its evolution?
+- 01/17 - 
+- 01/24 - Lewontin book 5th chapter
+- 01/31 - Matt Lukac talk
+- 02/07 - [Is the population size of a species relevant to its evolution?
 ](https://www.ncbi.nlm.nih.gov/pubmed/11794777) (Andy)
-- 02/07 - [Revisiting an Old Riddle: What Determines Genetic Diversity Levels within Species?](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001388) (CJ)
-- 02/14 - [Patterns of Neutral Diversity Under General Models of Selective Sweeps](https://www.genetics.org/content/genetics/192/1/205.full.pdf) (Peter)
-- 02/21 - [A Genomic Map of the Effects of Linked Selection in Drosophila](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1006130) (Murillo)
-- 02/28 - [Natural Selection Constrains Neutral Diversity across A Wide Range of Species](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002112) (Matt)
-- 03/06 - [Causes of natural variation in fitness: Evidence from studies of Drosophila populations](https://www.pnas.org/content/112/6/1662) (Vince)
+- 02/14 - [Revisiting an Old Riddle: What Determines Genetic Diversity Levels within Species?](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001388) (CJ)
+- 02/21 - [Patterns of Neutral Diversity Under General Models of Selective Sweeps](https://www.genetics.org/content/genetics/192/1/205.full.pdf) (Peter)
+- 02/28 - [A Genomic Map of the Effects of Linked Selection in Drosophila](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1006130) (Murillo)
+- 03/06 - [Natural Selection Constrains Neutral Diversity across A Wide Range of Species](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002112) (Matt)
+- 03/13 - [Causes of natural variation in fitness: Evidence from studies of Drosophila populations](https://www.pnas.org/content/112/6/1662) (Vince)
 
 
 # Fall 2020
