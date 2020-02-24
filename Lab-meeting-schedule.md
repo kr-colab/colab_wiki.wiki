@@ -30,4 +30,4 @@ Meetings on Fridays from 2-3pm in 301 Pacific.
 - 12/13 - (Murillo)
 
 ### Unassigned papers
-- [The GTEx Consortium atlas of genetic regulatory effects across human tissues](https://www.biorxiv.org/content/10.1101/787903v1)
+- [From Drift to Draft: How Much Do Beneficial Mutations Actually Contribute to Predictions of Ohta's Slightly Deleterious Model of Molecular Evolution?](https://www.genetics.org/content/early/2020/02/03/genetics.119.302869) -- I want to read this (Murillo)
