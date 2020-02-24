@@ -5,7 +5,8 @@ Meetings on Tuesdays from 3:00 to 4:00pm in 301 Pacific.
 - 02/04 - [A Comprehensive Survey on Graph Neural Networks](https://arxiv.org/abs/1901.00596) (Andy)
 - 02/11 - [Solving inverse-PDE problems with physics-aware neural networks](https://arxiv.org/abs/2001.03608) (Matt)
 - 02/18 - Causal inference (Mendelian-Randomization) (Vince)
-- 02/25 - [Causal Interpretations of Black-Box Models](https://www.tandfonline.com/doi/full/10.1080/07350015.2019.1624293) (Murillo)
+- 02/25 - Practice talk (CJ)
+- 03/02 - [Causal Interpretations of Black-Box Models](https://www.tandfonline.com/doi/full/10.1080/07350015.2019.1624293) (Murillo)
 
 # Fall 2020
 Meetings on Tuesdays from 1:30 to 2:30pm in 301 Pacific.
