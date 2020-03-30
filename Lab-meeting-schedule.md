@@ -1,3 +1,6 @@
+# Spring 2020
+Meetings on Tuesdays from 3:00 to 4:00pm in Zoom.
+
 # Winter 2020
 Meetings on Fridays from 2-3pm in 301 Pacific.
 
