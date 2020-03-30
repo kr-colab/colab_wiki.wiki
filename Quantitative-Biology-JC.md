@@ -1,3 +1,6 @@
+# Spring 2020
+Meetings on Tuesdays from 3:00 to 4:00pm in Zoom.
+
 # Winter 2020
 Meetings on Tuesdays from 3:00 to 4:00pm in 301 Pacific.
 - 01/21 - [The GTEx Consortium atlas of genetic regulatory effects across human tissues](https://www.biorxiv.org/content/10.1101/787903v1) (Jeff)
