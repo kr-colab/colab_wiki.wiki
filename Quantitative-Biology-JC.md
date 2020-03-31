@@ -1,5 +1,13 @@
 # Spring 2020
-Meetings on Tuesdays from 3:00 to 4:00pm in Zoom.
+- 4/7
+- 4/14
+- 4/21
+- 4/28
+- 5/5
+- 5/12
+- 5/19
+- 5/26
+- 6/2
 
 # Winter 2020
 Meetings on Tuesdays from 3:00 to 4:00pm in 301 Pacific.
