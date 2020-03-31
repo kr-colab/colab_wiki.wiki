@@ -5,7 +5,7 @@
 - 4/28 [Jain and Stephan](https://www.genetics.org/content/206/1/389.abstract)
 - 5/5
 - 5/12 [Thornton](https://www.genetics.org/content/213/4/1513.abstract)
-- 5/19
+- 5/19 [Hollinger et al](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008035)
 - 5/26
 - 6/2
 
