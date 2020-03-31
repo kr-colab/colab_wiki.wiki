@@ -8,7 +8,7 @@ Readings centering on polygenic adaptation via Zooooooom
 - 5/12 [Thornton](https://www.genetics.org/content/213/4/1513.abstract)
 - 5/19 [Hollinger et al](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008035)
 - 5/26 [Wray et al](https://www.genetics.org/content/211/4/1131.full)
-- 6/2
+- 6/2 [Rosas et al](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000429)
 
 # Winter 2020
 Meetings on Tuesdays from 3:00 to 4:00pm in 301 Pacific.
