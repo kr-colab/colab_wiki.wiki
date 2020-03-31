@@ -3,7 +3,7 @@
 - 4/14 [Sella and Barton Review](https://www.annualreviews.org/doi/abs/10.1146/annurev-genom-083115-022316?fbclid=IwAR13NdJpo8cLQRBGl9Y_krpN9Zbz-wKULdcWv9ovlWvnmkGoh8d3bT3f8Yk)
 - 4/21
 - 4/28 [Jain and Stephan](https://www.genetics.org/content/206/1/389.abstract)
-- 5/5
+- 5/5 [Sanjak et al](https://www.pnas.org/content/115/1/151.short)
 - 5/12 [Thornton](https://www.genetics.org/content/213/4/1513.abstract)
 - 5/19 [Hollinger et al](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008035)
 - 5/26
