@@ -1,5 +1,16 @@
 # Spring 2020
-Meetings on Tuesdays from 2:00 to 3:00pm in Zoom.
+Meetings on Fridays from 2:00 to 3:00pm in Zoom.
+
+- 04/03 - CJ, locator
+- 04/10 - Jeff
+- 04/17 - Saurabh
+- 04/21 -
+- 04/28 -
+- 05/01 -
+- 05/08 -
+- 05/15 -
+- 05/22 -
+- 05/29
 
 # Winter 2020
 Meetings on Fridays from 2-3pm in 301 Pacific.
