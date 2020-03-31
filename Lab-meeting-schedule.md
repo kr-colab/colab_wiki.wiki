@@ -2,7 +2,7 @@
 Meetings on Fridays from 2:00 to 3:00pm in Zoom.
 
 - 04/03 - CJ, locator
-- 04/10 - Jeff
+- 04/10 - Jeff, Anastasia
 - 04/17 - Saurabh
 - 04/21 -
 - 04/28 -
