@@ -1,6 +1,6 @@
 # Spring 2020
 - 4/7
-- 4/14
+- 4/14 [Sella and Barton Review](https://www.annualreviews.org/doi/abs/10.1146/annurev-genom-083115-022316?fbclid=IwAR13NdJpo8cLQRBGl9Y_krpN9Zbz-wKULdcWv9ovlWvnmkGoh8d3bT3f8Yk)
 - 4/21
 - 4/28
 - 5/5
