@@ -6,7 +6,7 @@
 - 5/5 [Sanjak et al](https://www.pnas.org/content/115/1/151.short)
 - 5/12 [Thornton](https://www.genetics.org/content/213/4/1513.abstract)
 - 5/19 [Hollinger et al](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008035)
-- 5/26
+- 5/26 [Wray et al](https://www.genetics.org/content/211/4/1131.full)
 - 6/2
 
 # Winter 2020
