@@ -8,7 +8,7 @@ Meetings on Fridays from 2:00 to 3:00pm in Zoom.
 - 04/28 -
 - 05/01 -
 - 05/08 -
-- 05/15 -
+- 05/15 - TBA (Murillo)
 - 05/22 -
 - 05/29
 
