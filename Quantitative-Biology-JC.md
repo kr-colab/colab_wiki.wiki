@@ -1,5 +1,5 @@
 # Spring 2020
-Readings centering on polygenic adaptation via Zooooooom
+Readings centering on polygenic adaptation. Tuesdays at 3pm via Zooooooom
 - 4/7 [LeCorre and Kremer](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-294X.2012.05479.x) (Vince)
 - 4/14 [Sella and Barton Review](https://www.annualreviews.org/doi/abs/10.1146/annurev-genom-083115-022316?fbclid=IwAR13NdJpo8cLQRBGl9Y_krpN9Zbz-wKULdcWv9ovlWvnmkGoh8d3bT3f8Yk) (Jeff)
 - 4/21 [Calfee et al](https://www.biorxiv.org/content/10.1101/2020.03.17.994632v1) (Murillo)
