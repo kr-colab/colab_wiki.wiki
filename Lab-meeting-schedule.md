@@ -5,8 +5,8 @@ Meetings on Thursdays from 11:00am to 12:00pm in Zoom.
 - 04/10 - Jeff, Anastasia
 - 04/16 - Saurabh
 - 04/23 - Gabby, octo update
-- 04/30 - 
-- 05/07 -
+- 04/30 - Carl Veller talk
+- 05/07 - [A rigorous measure of genome-wide genetic shuffling that takes into account crossover positions and Mendel’s second law](https://www.pnas.org/content/116/5/1659.short)
 - 05/14 -
 - 05/21 - TBA (Murillo)
 - 05/28 -
