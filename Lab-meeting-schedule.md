@@ -1,16 +1,16 @@
 # Spring 2020
-Meetings on Fridays from 2:00 to 3:00pm in Zoom.
+Meetings on Thursdays from 11:00am to 12:00pm in Zoom.
 
 - 04/03 - CJ, locator
 - 04/10 - Jeff, Anastasia
-- 04/17 - Saurabh
+- 04/16 - Saurabh
 - 04/23 - Gabby, octo update
-- 04/28 - 
-- 05/01 -
-- 05/08 -
-- 05/15 - TBA (Murillo)
-- 05/22 -
-- 05/29
+- 04/30 - 
+- 05/07 -
+- 05/14 -
+- 05/21 - TBA (Murillo)
+- 05/28 -
+- 06/04
 
 # Winter 2020
 Meetings on Fridays from 2-3pm in 301 Pacific.
