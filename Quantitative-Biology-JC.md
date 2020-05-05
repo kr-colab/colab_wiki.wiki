@@ -5,7 +5,7 @@ Readings centering on polygenic adaptation. Tuesdays at 3pm via Zooooooom
 - 4/21 [Calfee et al](https://www.biorxiv.org/content/10.1101/2020.03.17.994632v1) (Murillo)
 - 4/28 [Jain and Stephan](https://www.genetics.org/content/206/1/389.abstract) (Matt)
 - 5/5 [Sanjak et al](https://www.pnas.org/content/115/1/151.short)
-- 5/12 [Thornton](https://www.genetics.org/content/213/4/1513.abstract)
+- 5/12 [Thornton](https://www.genetics.org/content/213/4/1513.abstract) (Saurabh)
 - 5/19 [Hollinger et al](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008035)
 - 5/26 [Wray et al](https://www.genetics.org/content/211/4/1131.full)
 - 6/2 [Rosas et al](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000429)
