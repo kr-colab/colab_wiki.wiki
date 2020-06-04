@@ -11,6 +11,8 @@ Meetings on Thursdays from 11:00am to 12:00pm in Zoom.
 - 05/21 - [Robust Forward Simulations of Recurrent Hitchhiking](https://www.genetics.org/content/197/1/221.short) (Murillo)
 - 05/28 -
 - 06/04 - Victoria presents host-pathogen simulations
+- 06/11 - Matt talks about PDE constraints
+- 06/18 - Gavin talks about ???
 
 # Winter 2020
 Meetings on Fridays from 2-3pm in 301 Pacific.
