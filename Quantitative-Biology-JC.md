@@ -8,8 +8,9 @@ Readings centering on polygenic adaptation. Tuesdays at 3pm via Zooooooom
 - 5/12 [Thornton](https://www.genetics.org/content/213/4/1513.abstract) (Saurabh)
 - 5/26 [Wray et al](https://www.genetics.org/content/211/4/1131.full) (CJ)
 - 6/2 [Chevin and Hospital](https://www.genetics.org/content/180/3/1645) (Vince)
-- 6/9 [Rosas et al](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000429)
-- 6/16 [Hollinger et al](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008035)
+- 6/9 Rotation talks.
+- 6/16 [Rosas et al](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000429)
+- 6/23 [Hollinger et al](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008035)
 
 
 # Winter 2020
