@@ -15,3 +15,15 @@ Papers:
 [The arms race between bacteria and their phage foes](https://www.nature.com/articles/s41586-019-1894-8)
 
 [Unifying the Epidemiological and Evolutionary Dynamics of Pathogens ](http://www.sciencemag.org/cgi/pmidlookup?view=long&pmid=14726583)
+
+*[Detecting the macroevolutionary signal of species interactions](https://onlinelibrary.wiley.com/doi/full/10.1111/jeb.13477)
+
+*[Virus wars: using one virus to block the spread of another](https://peerj.com/articles/2166/?utm_source=TrendMD&utm_campaign=PeerJ_TrendMD_0&utm_medium=TrendMD#)
+
+*[Toward a more trait-centered approach to diffuse (co)evolution](https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2004.01228.x)
+
+Interesting Places to find more readings:
+https://mast.queensu.ca/~tday/pub.html
+
+
+ 
