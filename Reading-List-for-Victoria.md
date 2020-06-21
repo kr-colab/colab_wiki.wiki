@@ -1,8 +1,8 @@
 Papers:
 
-**[A Call to Arms: Coevolution of Animal Viruses and Host Innate Immune Responses ](https://pubmed.ncbi.nlm.nih.gov/17467114/)
+[A Call to Arms: Coevolution of Animal Viruses and Host Innate Immune Responses ](https://pubmed.ncbi.nlm.nih.gov/17467114/)
 
-*[The phage-host arms race: Shaping the evolution of microbes](https://pubmed.ncbi.nlm.nih.gov/20979102/)
+**[The phage-host arms race: Shaping the evolution of microbes](https://pubmed.ncbi.nlm.nih.gov/20979102/)
 
 [Rules of Engagement: Molecular Insights from Host-Virus Arms Races ](https://www.annualreviews.org/doi/full/10.1146/annurev-genet-110711-155522?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub++0pubmed)
 
