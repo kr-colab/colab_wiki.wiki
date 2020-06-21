@@ -1,6 +1,6 @@
 Papers:
 
-*[A Call to Arms: Coevolution of Animal Viruses and Host Innate Immune Responses ](https://pubmed.ncbi.nlm.nih.gov/17467114/)
+**[A Call to Arms: Coevolution of Animal Viruses and Host Innate Immune Responses ](https://pubmed.ncbi.nlm.nih.gov/17467114/)
 
 *[The phage-host arms race: Shaping the evolution of microbes](https://pubmed.ncbi.nlm.nih.gov/20979102/)
 
@@ -10,7 +10,7 @@ Papers:
 
 [SPEED OF ADAPTATION AND GENOMIC FOOTPRINTS OF HOST–PARASITE COEVOLUTION UNDER ARMS RACE AND TRENCH WARFARE DYNAMICS ](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.12427)
 
-**[Genomics of host-pathogen interactions: challenges and opportunities across ecological and spatiotemporal scales](https://peerj.com/articles/8013/?utm_source=TrendMD&utm_campaign=PeerJ_TrendMD_1&utm_medium=TrendMD)
+[Genomics of host-pathogen interactions: challenges and opportunities across ecological and spatiotemporal scales](https://peerj.com/articles/8013/?utm_source=TrendMD&utm_campaign=PeerJ_TrendMD_1&utm_medium=TrendMD)
 
 [The arms race between bacteria and their phage foes](https://www.nature.com/articles/s41586-019-1894-8)
 
