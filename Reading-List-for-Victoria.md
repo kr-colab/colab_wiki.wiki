@@ -8,7 +8,7 @@ Papers:
 
 *[Evolutionary conflicts between viruses and restriction factors shape immunity](https://www.nature.com/articles/nri3295)
 
-[SPEED OF ADAPTATION AND GENOMIC FOOTPRINTS OF HOST–PARASITE COEVOLUTION UNDER ARMS RACE AND TRENCH WARFARE DYNAMICS ](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.12427)
+*[SPEED OF ADAPTATION AND GENOMIC FOOTPRINTS OF HOST–PARASITE COEVOLUTION UNDER ARMS RACE AND TRENCH WARFARE DYNAMICS ](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.12427)
 
 [Genomics of host-pathogen interactions: challenges and opportunities across ecological and spatiotemporal scales](https://peerj.com/articles/8013/?utm_source=TrendMD&utm_campaign=PeerJ_TrendMD_1&utm_medium=TrendMD)
 
@@ -21,6 +21,30 @@ Papers:
 **[Virus wars: using one virus to block the spread of another](https://peerj.com/articles/2166/?utm_source=TrendMD&utm_campaign=PeerJ_TrendMD_0&utm_medium=TrendMD#)
 
 **[Toward a more trait-centered approach to diffuse (co)evolution](https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2004.01228.x)
+
+
+* [MHC polymorphism under host-pathogen coevolution](https://link.springer.com/article/10.1007/s00251-003-0630-5)
+
+* [Evolution and coevolution in mutualistic networks](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1461-0248.2011.01649.x?casa_token=Pftr4LX_DPcAAAAA%3Aw215kcDRvj1cbezV8e77Mz3IbA939Mb3rzf42vWLRaKCYC93hb5k_N3h5TvQrcVU8uFqsa0KNGQnPBPl)
+
+* [Can there be an escalating arms race without coevolution?](https://link.springer.com/content/pdf/10.1007/BF02285265.pdf)
+
+* [Local adaptation and the geometry of host–parasite coevolutio](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1461-0248.2002.00305.x?casa_token=RNB5h0rmvrMAAAAA%3A6u0VxtoskhiraOaAZ-18CW9eAfIIYmfn1YkX77Oc1yDuSRvUhWEUiOsvyjsT0ZgLie1Hs2_Tr7n_1TWp)
+
+* [When Is Correlation Coevolution?](https://www.journals.uchicago.edu/doi/abs/10.1086/651591?casa_token=KFu2ENG0DX8AAAAA:US_h6ccaPEi9nMaqmtFzirwVIqK-DJq3QN5KevKdzZkTMdij3V1AHdj8iJfrnuVTG8ikNIk_aWqJ)
+
+* [Co-evolution of Pursuit and Evasion II: Simulation Methods and Results](https://ieeexplore.ieee.org/abstract/document/6291899)
+
+* [Viral Phylodynamics](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002947)
+
+* [Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
+
+* [Viral phylodynamics and the search for an ‘effective number of infections’](https://royalsocietypublishing.org/doi/full/10.1098/rstb.2010.0060)
+
+* [Phylodynamic Model Adequacy Using Posterior Predictive Simulations ](https://academic.oup.com/sysbio/article/68/2/358/5044211)
+
+* [Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
+
 
 Interesting Places to find more readings:
 https://mast.queensu.ca/~tday/pub.html
