@@ -45,6 +45,9 @@ Papers:
 
 *[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
+**[Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts](https://pubmed.ncbi.nlm.nih.gov/12457190/)
+
+** [The evolution within us](https://royalsocietypublishing.org/doi/10.1098/rstb.2014.0235)
 
 Interesting Places to find more readings:
 https://mast.queensu.ca/~tday/pub.html
