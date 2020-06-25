@@ -3,7 +3,7 @@
 Start with two people doing at most five minute updates on their work (maybe a figure, maybe not), alphabetically (CJ, Jeff, Saurabh, Vince, Victoria, Gabby, Andy, Matt, Peter, Clara, Murillo, Anastasia, Lizka)
 
 - 06/25: (CJ/Jeff)
-- 07/02: (Saurabh, Vince)
+- 07/02: (Saurabh, Vince) Close Kin Mark-Recapture (Peter)
 - 07/09: (Victoria/Gabby)
 - 07/16: (Andy/Matt)
 - 07/23: (Peter/Clara)
