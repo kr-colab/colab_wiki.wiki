@@ -1,3 +1,6 @@
+# Summer 2020
+Readings on coevolution. Tuesdays at 11am (PDT) via Zoom.
+
 # Spring 2020
 Readings centering on polygenic adaptation. Tuesdays at 3pm via Zooooooom
 - 4/7 [LeCorre and Kremer](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-294X.2012.05479.x) (Vince)
