@@ -14,6 +14,7 @@ Readings on coevolution. Tuesdays at 11am (PDT) via Zoom.
 - [When is correlation coevolution? SL Nuismer et al. 2010](https://www.journals.uchicago.edu/doi/10.1086/651591)
 - [A phylogenetic comparative method for evaluating trait coevolution across two phylogenies for sets of interacting species. 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/evo.13415)
 - [Host-pathogen coevolution increases genetic variation in susceptibility to infection. 2019](https://elifesciences.org/articles/46440)
+- [Rules of Engagement: Molecular Insights from Host-Virus Arms Races](https://doi.org/10.1146/annurev-genet-110711-155522)
 
 # Spring 2020
 Readings centering on polygenic adaptation. Tuesdays at 3pm via Zooooooom
