@@ -13,6 +13,7 @@ Readings on coevolution. Tuesdays at 11am (PDT) via Zoom.
 - [Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite. RD Schulte et al. 2010](https://doi.org/10.1073/pnas.1003113107)
 - [When is correlation coevolution? SL Nuismer et al. 2010](https://www.journals.uchicago.edu/doi/10.1086/651591)
 - [A phylogenetic comparative method for evaluating trait coevolution across two phylogenies for sets of interacting species. 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/evo.13415)
+- [Host-pathogen coevolution increases genetic variation in susceptibility to infection. 2019](https://elifesciences.org/articles/46440)
 
 # Spring 2020
 Readings centering on polygenic adaptation. Tuesdays at 3pm via Zooooooom
