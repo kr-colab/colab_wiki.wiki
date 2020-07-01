@@ -53,7 +53,7 @@ Papers:
 - Review that discusses the evidence of co-evolution in host-pathogen systems. Give solid definitions and examples of the nature, evidence, molecular basis, complications, and future of co-evolution.
 
 [The evolution within us](https://royalsocietypublishing.org/doi/10.1098/rstb.2014.0235) 
-- Review of B-cell adaptations (based on contrasting methods to explain B-cell patterns). There is a potential for B-cells to be co-evolving with pathogens/vaccines maybe? There is a box of interesting pop-gen questions/directions
+- Review of B-cell adaptations (based on contrasting methods to explain B-cell patterns). There is a potential for B-cells to be co-evolving with pathogens/vaccines maybe? More adaptive immune response. There is a box of interesting pop-gen questions/directions
 
 Interesting Places to find more readings:
 https://mast.queensu.ca/~tday/pub.html
