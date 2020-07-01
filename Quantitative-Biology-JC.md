@@ -3,6 +3,7 @@ Readings on coevolution. Tuesdays at 11am (PDT) via Zoom.
 
 - [A Mathematical Model for the Co-Evolution of Obligate Parasites and Their Hosts. CH Mode. 1958.](https://www.jstor.org/stable/2406026?origin=crossref&seq=1#metadata_info_tab_contents)
 - [When is it coevolution?. DH Janzen. 1980](https://www.jstor.org/stable/2408229?origin=crossref&seq=1#metadata_info_tab_contents)
+- [Gene-for-gene coevolution between plants and parasites. JN Thompson & JJ Burdon. 1992](https://www.nature.com/articles/360121a0)
 - [Statistical properties of polymorphism in host—parasite genetics. SA Frank. 1996](https://link.springer.com/article/10.1007%2FBF01237687)
 - [Parasite local adaptation: Red Queen versus Suicide King. MF Dybdahl & A Storfer. 2003](https://www.sciencedirect.com/science/article/pii/S0169534703002234?via%3Dihub)
 - [POLYGENIC TRAITS AND PARASITE LOCAL ADAPTATION. BJ Ridenhour & SL Nuismer. 2007](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00029.x)
