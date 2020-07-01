@@ -7,6 +7,7 @@ Papers:
 - Phage and bacteria interactions, both red queen and arms race, and the impacts of these interactions on a global scale. Review on the three main types of defense that bacteria have against phages.
 
 [Rules of Engagement: Molecular Insights from Host-Virus Arms Races ](https://www.annualreviews.org/doi/full/10.1146/annurev-genet-110711-155522?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub++0pubmed)
+- Review on a molecular arms race/red queen dynamics between host and viruses with specific examples about protein evolution (proteins that involve the host and the virus). Lots of explanatory figures  
 
 *[Evolutionary conflicts between viruses and restriction factors shape immunity](https://www.nature.com/articles/nri3295)
 
