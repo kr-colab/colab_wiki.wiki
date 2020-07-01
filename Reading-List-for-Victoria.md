@@ -1,8 +1,10 @@
 Papers:
 
 [A Call to Arms: Coevolution of Animal Viruses and Host Innate Immune Responses ](https://pubmed.ncbi.nlm.nih.gov/17467114/)
+- Discusses a molecular arms race involving the innate immune response and RNAi pathway.
 
 [The phage-host arms race: Shaping the evolution of microbes](https://pubmed.ncbi.nlm.nih.gov/20979102/)
+- Phage and bacteria interactions, both red queen and arms race, and the impacts of these interactions on a global scale. Review on the three main types of defense that bacteria have against phages.
 
 [Rules of Engagement: Molecular Insights from Host-Virus Arms Races ](https://www.annualreviews.org/doi/full/10.1146/annurev-genet-110711-155522?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub++0pubmed)
 
@@ -47,7 +49,7 @@ Papers:
 *[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
 [Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts](https://pubmed.ncbi.nlm.nih.gov/12457190/) 
-- review that discusses the evidence of co-evolution in host-pathogen systems. Give solid definitions and examples of the nature, evidence, molecular basis, complications, and future of co-evolution.
+- Review that discusses the evidence of co-evolution in host-pathogen systems. Give solid definitions and examples of the nature, evidence, molecular basis, complications, and future of co-evolution.
 
 [The evolution within us](https://royalsocietypublishing.org/doi/10.1098/rstb.2014.0235) 
 - Review of B-cell adaptations (based on contrasting methods to explain B-cell patterns). There is a potential for B-cells to be co-evolving with pathogens/vaccines. There is a box of interesting pop-gen questions/directions
