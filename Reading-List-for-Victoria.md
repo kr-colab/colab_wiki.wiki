@@ -31,7 +31,7 @@ Papers:
 
 *[Evolution and coevolution in mutualistic networks](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1461-0248.2011.01649.x?casa_token=Pftr4LX_DPcAAAAA%3Aw215kcDRvj1cbezV8e77Mz3IbA939Mb3rzf42vWLRaKCYC93hb5k_N3h5TvQrcVU8uFqsa0KNGQnPBPl)
 
-*[Can there be an escalating arms race without coevolution?](https://link.springer.com/content/pdf/10.1007/BF02285265.pdf)
+**[Can there be an escalating arms race without coevolution?](https://link.springer.com/content/pdf/10.1007/BF02285265.pdf)
 
 *[Local adaptation and the geometry of host–parasite coevolutio](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1461-0248.2002.00305.x?casa_token=RNB5h0rmvrMAAAAA%3A6u0VxtoskhiraOaAZ-18CW9eAfIIYmfn1YkX77Oc1yDuSRvUhWEUiOsvyjsT0ZgLie1Hs2_Tr7n_1TWp)
 
@@ -45,7 +45,7 @@ Papers:
 
 *[Viral phylodynamics and the search for an ‘effective number of infections’](https://royalsocietypublishing.org/doi/full/10.1098/rstb.2010.0060)
 
-*[Phylodynamic Model Adequacy Using Posterior Predictive Simulations ](https://academic.oup.com/sysbio/article/68/2/358/5044211)
+**[Phylodynamic Model Adequacy Using Posterior Predictive Simulations ](https://academic.oup.com/sysbio/article/68/2/358/5044211)
 
 *[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
