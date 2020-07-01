@@ -9,6 +9,7 @@ Readings on coevolution. Tuesdays at 11am (PDT) via Zoom.
 - [Statistical properties of polymorphism in host—parasite genetics. SA Frank. 1996](https://link.springer.com/article/10.1007%2FBF01237687)
 - [Parasite local adaptation: Red Queen versus Suicide King. MF Dybdahl & A Storfer. 2003](https://www.sciencedirect.com/science/article/pii/S0169534703002234?via%3Dihub)
 - [POLYGENIC TRAITS AND PARASITE LOCAL ADAPTATION. BJ Ridenhour & SL Nuismer. 2007](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00029.x)
+- [Jane: a new tool for the cophylogeny reconstruction problem. 2010](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2830923/)
 - [Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite. RD Schulte et al. 2010](https://doi.org/10.1073/pnas.1003113107)
 - [When is correlation coevolution? SL Nuismer et al. 2010](https://www.journals.uchicago.edu/doi/10.1086/651591)
 - [A phylogenetic comparative method for evaluating trait coevolution across two phylogenies for sets of interacting species. 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/evo.13415)
