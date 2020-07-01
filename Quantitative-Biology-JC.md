@@ -4,11 +4,14 @@ Readings on coevolution. Tuesdays at 11am (PDT) via Zoom.
 - [A Mathematical Model for the Co-Evolution of Obligate Parasites and Their Hosts. CH Mode. 1958.](https://www.jstor.org/stable/2406026?origin=crossref&seq=1#metadata_info_tab_contents)
 - [When is it coevolution?. DH Janzen. 1980](https://www.jstor.org/stable/2408229?origin=crossref&seq=1#metadata_info_tab_contents)
 - [Gene-for-gene coevolution between plants and parasites. JN Thompson & JJ Burdon. 1992](https://www.nature.com/articles/360121a0)
+- [Concepts of coevolution. JN Thomspon. 1989](https://www.sciencedirect.com/science/article/abs/pii/0169534789901250)
+- [Molecular phylogenies of figs and their pollinator wasps. 1996](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2699.1996.tb00014.x)
 - [Statistical properties of polymorphism in host—parasite genetics. SA Frank. 1996](https://link.springer.com/article/10.1007%2FBF01237687)
 - [Parasite local adaptation: Red Queen versus Suicide King. MF Dybdahl & A Storfer. 2003](https://www.sciencedirect.com/science/article/pii/S0169534703002234?via%3Dihub)
 - [POLYGENIC TRAITS AND PARASITE LOCAL ADAPTATION. BJ Ridenhour & SL Nuismer. 2007](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00029.x)
 - [Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite. RD Schulte et al. 2010](https://doi.org/10.1073/pnas.1003113107)
 - [When is correlation coevolution? SL Nuismer et al. 2010](https://www.journals.uchicago.edu/doi/10.1086/651591)
+- [A phylogenetic comparative method for evaluating trait coevolution across two phylogenies for sets of interacting species. 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/evo.13415)
 
 # Spring 2020
 Readings centering on polygenic adaptation. Tuesdays at 3pm via Zooooooom
