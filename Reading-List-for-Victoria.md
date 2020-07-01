@@ -18,7 +18,8 @@ Papers:
 
 *[Detecting the macroevolutionary signal of species interactions](https://onlinelibrary.wiley.com/doi/full/10.1111/jeb.13477)
 
-**[Virus wars: using one virus to block the spread of another](https://peerj.com/articles/2166/?utm_source=TrendMD&utm_campaign=PeerJ_TrendMD_0&utm_medium=TrendMD#)
+[Virus wars: using one virus to block the spread of another](https://peerj.com/articles/2166/?utm_source=TrendMD&utm_campaign=PeerJ_TrendMD_0&utm_medium=TrendMD#) 
+- Examined the interactions of two viruses in E.coli, where one virus (virus 1) prevented a more deadly virus from infecting the host. Here they developed a mathematical model, ran simulations, and gathered empirical data. They were able to predict dynamics with the model/simulations, however there were differences most likely due to host susceptibility to the viruses (‘phenotypic resistance’). 
 
 **[Toward a more trait-centered approach to diffuse (co)evolution](https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2004.01228.x)
 
@@ -45,9 +46,11 @@ Papers:
 
 *[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
-**[Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts](https://pubmed.ncbi.nlm.nih.gov/12457190/)
+[Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts](https://pubmed.ncbi.nlm.nih.gov/12457190/) 
+- review that discusses the evidence of co-evolution in host-pathogen systems. Give solid definitions and examples of the nature, evidence, molecular basis, complications, and future of co-evolution.
 
-** [The evolution within us](https://royalsocietypublishing.org/doi/10.1098/rstb.2014.0235)
+[The evolution within us](https://royalsocietypublishing.org/doi/10.1098/rstb.2014.0235) 
+- Review of B-cell adaptations (based on contrasting methods to explain B-cell patterns). There is a potential for B-cells to be co-evolving with pathogens/vaccines. There is a box of interesting pop-gen questions/directions
 
 Interesting Places to find more readings:
 https://mast.queensu.ca/~tday/pub.html
