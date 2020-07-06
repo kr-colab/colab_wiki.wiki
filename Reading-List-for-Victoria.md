@@ -25,7 +25,7 @@ Papers:
 - Examined the interactions of two viruses in E.coli, where one virus (virus 1) prevented a more deadly virus from infecting the host. Here they developed a mathematical model, ran simulations, and gathered empirical data. They were able to predict dynamics with the model/simulations, however there were differences most likely due to host susceptibility to the viruses (‘phenotypic resistance’). 
 
 **[Toward a more trait-centered approach to diffuse (co)evolution](https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2004.01228.x)
-
+- Diffuse evolution relies on selection pressure caused by the presence or absence of a species. This review paper gave examples of traits that changed with the absence/presence of species while discussing that fitness measurements alone do not explain evolution. Defined rules for when diffuse evolution occurs. 
 
 *[MHC polymorphism under host-pathogen coevolution](https://link.springer.com/article/10.1007/s00251-003-0630-5)
 
