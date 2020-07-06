@@ -24,14 +24,15 @@ Papers:
 [Virus wars: using one virus to block the spread of another](https://peerj.com/articles/2166/?utm_source=TrendMD&utm_campaign=PeerJ_TrendMD_0&utm_medium=TrendMD#) 
 - Examined the interactions of two viruses in E.coli, where one virus (virus 1) prevented a more deadly virus from infecting the host. Here they developed a mathematical model, ran simulations, and gathered empirical data. They were able to predict dynamics with the model/simulations, however there were differences most likely due to host susceptibility to the viruses (‘phenotypic resistance’). 
 
-**[Toward a more trait-centered approach to diffuse (co)evolution](https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2004.01228.x)
+[Toward a more trait-centered approach to diffuse (co)evolution](https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2004.01228.x)
 - Diffuse evolution relies on selection pressure caused by the presence or absence of a species. This review paper gave examples of traits that changed with the absence/presence of species while discussing that fitness measurements alone do not explain evolution. Defined rules for when diffuse evolution occurs. 
 
 *[MHC polymorphism under host-pathogen coevolution](https://link.springer.com/article/10.1007/s00251-003-0630-5)
 
 *[Evolution and coevolution in mutualistic networks](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1461-0248.2011.01649.x?casa_token=Pftr4LX_DPcAAAAA%3Aw215kcDRvj1cbezV8e77Mz3IbA939Mb3rzf42vWLRaKCYC93hb5k_N3h5TvQrcVU8uFqsa0KNGQnPBPl)
 
-**[Can there be an escalating arms race without coevolution?](https://link.springer.com/content/pdf/10.1007/BF02285265.pdf)
+[Can there be an escalating arms race without coevolution?](https://link.springer.com/content/pdf/10.1007/BF02285265.pdf)
+- Is it really coevolution when you pick a trait that is based on nutrient intake? Paper warns about correlation on a trait that is not caused by coevolution. This paper discusses how past selection in the ancestral species is reflected by current phenotypic plasticity. 
 
 *[Local adaptation and the geometry of host–parasite coevolutio](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1461-0248.2002.00305.x?casa_token=RNB5h0rmvrMAAAAA%3A6u0VxtoskhiraOaAZ-18CW9eAfIIYmfn1YkX77Oc1yDuSRvUhWEUiOsvyjsT0ZgLie1Hs2_Tr7n_1TWp)
 
