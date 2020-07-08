@@ -1,7 +1,7 @@
 # Summer 2020
 Readings on coevolution. Tuesdays at 10am (PDT) via Zoom.
 
-- *July 14:* [A Mathematical Model for the Co-Evolution of Obligate Parasites and Their Hosts. CH Mode. 1958.](https://www.jstor.org/stable/2406026?origin=crossref&seq=1#metadata_info_tab_contents) and  [When is it coevolution?. DH Janzen. 1980](https://www.jstor.org/stable/2408229?origin=crossref&seq=1#metadata_info_tab_contents)
+- *July 14:* [A Mathematical Model for the Co-Evolution of Obligate Parasites and Their Hosts. CH Mode. 1958.](https://www.jstor.org/stable/2406026?origin=crossref&seq=1#metadata_info_tab_contents) (Matt) and  [When is it coevolution?. DH Janzen. 1980](https://www.jstor.org/stable/2408229?origin=crossref&seq=1#metadata_info_tab_contents) (CJ)
 
 - July 21 [Gene-for-gene coevolution between plants and parasites. JN Thompson & JJ Burdon. 1992](https://www.nature.com/articles/360121a0)
 
