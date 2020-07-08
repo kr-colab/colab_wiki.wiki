@@ -11,24 +11,19 @@ Readings on coevolution. Tuesdays at 10am (PDT) via Zoom.
 
 - August 11 [Parasite local adaptation: Red Queen versus Suicide King. MF Dybdahl & A Storfer. 2003](https://www.sciencedirect.com/science/article/pii/S0169534703002234?via%3Dihub) and [Polygenic traits and parasite local adaptation. BJ Ridenhour & SL Nuismer. 2007](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00029.x)
 
-- August 18
+- August 18 [Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite. RD Schulte et al. 2010](https://doi.org/10.1073/pnas.1003113107)
 
-- August 25
+- August 25 [When is correlation coevolution? SL Nuismer et al. 2010](https://www.journals.uchicago.edu/doi/10.1086/651591)
 
-- September 1
+- September 1 [Rules of Engagement: Molecular Insights from Host-Virus Arms Races](https://doi.org/10.1146/annurev-genet-110711-155522) 2012
 
-- September 8
+- September 8 [The evolution within us](https://doi.org/10.1098/rstb.2014.0235) 2015 and [Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts](https://pubmed.ncbi.nlm.nih.gov/12457190/) 2002
 
-- September 15
+- September 15 [A phylogenetic comparative method for evaluating trait coevolution across two phylogenies for sets of interacting species. 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/evo.13415) 
+
+- September 22 [Host-pathogen coevolution increases genetic variation in susceptibility to infection. 2019](https://elifesciences.org/articles/46440)
 
 
-- [Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite. RD Schulte et al. 2010](https://doi.org/10.1073/pnas.1003113107)
-- [When is correlation coevolution? SL Nuismer et al. 2010](https://www.journals.uchicago.edu/doi/10.1086/651591)
-- [Rules of Engagement: Molecular Insights from Host-Virus Arms Races](https://doi.org/10.1146/annurev-genet-110711-155522) 2012
-- [The evolution within us](https://doi.org/10.1098/rstb.2014.0235) 2015
-- [A phylogenetic comparative method for evaluating trait coevolution across two phylogenies for sets of interacting species. 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/evo.13415)
-- [Host-pathogen coevolution increases genetic variation in susceptibility to infection. 2019](https://elifesciences.org/articles/46440)
-- [Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts](https://pubmed.ncbi.nlm.nih.gov/12457190/) 2002
 
 
 
