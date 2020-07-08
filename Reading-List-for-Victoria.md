@@ -46,7 +46,8 @@ Papers:
 
 *[Viral phylodynamics and the search for an ‘effective number of infections’](https://royalsocietypublishing.org/doi/full/10.1098/rstb.2010.0060)
 
-**[Phylodynamic Model Adequacy Using Posterior Predictive Simulations ](https://academic.oup.com/sysbio/article/68/2/358/5044211)
+[Phylodynamic Model Adequacy Using Posterior Predictive Simulations ](https://academic.oup.com/sysbio/article/68/2/358/5044211)
+- Authors were trying out a new package for BEAST2 that allows users to asses phylodynamic models. They used this package to pick a model that better described the viral outbreak (Ebola and H1N1).
 
 *[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
