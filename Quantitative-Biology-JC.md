@@ -5,10 +5,9 @@ Readings on coevolution. Tuesdays at 10am (PDT) via Zoom.
 
 - July 21 [Gene-for-gene coevolution between plants and parasites. JN Thompson & JJ Burdon. 1992](https://www.nature.com/articles/360121a0)
 
+- July 28 [Molecular phylogenies of figs and their pollinator wasps. 1996](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2699.1996.tb00014.x)
 
-- July 28
-
-- August 4
+- August 4 [Statistical properties of polymorphism in host—parasite genetics. SA Frank. 1996](https://link.springer.com/article/10.1007%2FBF01237687)
 
 - August 11
 
@@ -22,8 +21,6 @@ Readings on coevolution. Tuesdays at 10am (PDT) via Zoom.
 
 - September 15
 
-- [Molecular phylogenies of figs and their pollinator wasps. 1996](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2699.1996.tb00014.x)
-- [Statistical properties of polymorphism in host—parasite genetics. SA Frank. 1996](https://link.springer.com/article/10.1007%2FBF01237687)
 - [Parasite local adaptation: Red Queen versus Suicide King. MF Dybdahl & A Storfer. 2003](https://www.sciencedirect.com/science/article/pii/S0169534703002234?via%3Dihub)
 - [Polygenic traits and parasite local adaptation. BJ Ridenhour & SL Nuismer. 2007](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00029.x)
 - [Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite. RD Schulte et al. 2010](https://doi.org/10.1073/pnas.1003113107)
