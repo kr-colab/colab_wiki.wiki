@@ -1,25 +1,25 @@
 # Summer 2020
 Readings on coevolution. Tuesdays at 10am (PDT) via Zoom.
 
-- *14 July:* [A Mathematical Model for the Co-Evolution of Obligate Parasites and Their Hosts. CH Mode. 1958.](https://www.jstor.org/stable/2406026?origin=crossref&seq=1#metadata_info_tab_contents) and  [When is it coevolution?. DH Janzen. 1980](https://www.jstor.org/stable/2408229?origin=crossref&seq=1#metadata_info_tab_contents)
+- *July 14:* [A Mathematical Model for the Co-Evolution of Obligate Parasites and Their Hosts. CH Mode. 1958.](https://www.jstor.org/stable/2406026?origin=crossref&seq=1#metadata_info_tab_contents) and  [When is it coevolution?. DH Janzen. 1980](https://www.jstor.org/stable/2408229?origin=crossref&seq=1#metadata_info_tab_contents)
 
-- *21 July
+- July 21 
 
-- *28 July
+- July 28
 
-- *4 August
+- August 4
 
-- *11 August
+- August 11
 
-- *18 August
+- August 18
 
-- *25 August
+- August 25
 
-- *1 September
+- September 1
 
-- *8 September
+- September 8
 
-- *15 September
+- September 15
 
 -[Gene-for-gene coevolution between plants and parasites. JN Thompson & JJ Burdon. 1992](https://www.nature.com/articles/360121a0)
 - [Molecular phylogenies of figs and their pollinator wasps. 1996](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2699.1996.tb00014.x)
