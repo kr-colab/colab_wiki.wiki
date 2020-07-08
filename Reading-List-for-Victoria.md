@@ -34,7 +34,7 @@ Papers:
 [Can there be an escalating arms race without coevolution?](https://link.springer.com/content/pdf/10.1007/BF02285265.pdf)
 - Is it really coevolution when you pick a trait that is based on nutrient intake? Paper warns about correlation on a trait that is not caused by coevolution. This paper discusses how past selection in the ancestral species is reflected by current phenotypic plasticity. 
 
-*[SPEED OF ADAPTATION AND GENOMIC FOOTPRINTS OF HOST–PARASITE COEVOLUTION UNDER ARMS RACE AND TRENCH WARFARE DYNAMICS ](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.12427)
+**[SPEED OF ADAPTATION AND GENOMIC FOOTPRINTS OF HOST–PARASITE COEVOLUTION UNDER ARMS RACE AND TRENCH WARFARE DYNAMICS ](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.12427)
 
 **[Evolutionary conflicts between viruses and restriction factors shape immunity](https://www.nature.com/articles/nri3295)
 
