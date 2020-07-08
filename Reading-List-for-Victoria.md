@@ -9,9 +9,6 @@ Papers:
 [Rules of Engagement: Molecular Insights from Host-Virus Arms Races ](https://www.annualreviews.org/doi/full/10.1146/annurev-genet-110711-155522?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub++0pubmed)
 - Review on a molecular arms race/red queen dynamics between host and viruses with specific examples about protein evolution (proteins that involve the host and the virus). Lots of explanatory figures  
 
-*[Evolutionary conflicts between viruses and restriction factors shape immunity](https://www.nature.com/articles/nri3295)
-
-*[SPEED OF ADAPTATION AND GENOMIC FOOTPRINTS OF HOST–PARASITE COEVOLUTION UNDER ARMS RACE AND TRENCH WARFARE DYNAMICS ](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.12427)
 
 [Genomics of host-pathogen interactions: challenges and opportunities across ecological and spatiotemporal scales](https://peerj.com/articles/8013/?utm_source=TrendMD&utm_campaign=PeerJ_TrendMD_1&utm_medium=TrendMD)
 
@@ -19,20 +16,35 @@ Papers:
 
 [Unifying the Epidemiological and Evolutionary Dynamics of Pathogens ](http://www.sciencemag.org/cgi/pmidlookup?view=long&pmid=14726583)
 
-*[Detecting the macroevolutionary signal of species interactions](https://onlinelibrary.wiley.com/doi/full/10.1111/jeb.13477)
-
 [Virus wars: using one virus to block the spread of another](https://peerj.com/articles/2166/?utm_source=TrendMD&utm_campaign=PeerJ_TrendMD_0&utm_medium=TrendMD#) 
 - Examined the interactions of two viruses in E.coli, where one virus (virus 1) prevented a more deadly virus from infecting the host. Here they developed a mathematical model, ran simulations, and gathered empirical data. They were able to predict dynamics with the model/simulations, however there were differences most likely due to host susceptibility to the viruses (‘phenotypic resistance’). 
+
+[Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts](https://pubmed.ncbi.nlm.nih.gov/12457190/) 
+- Review that discusses the evidence of co-evolution in host-pathogen systems. Give solid definitions and examples of the nature, evidence, molecular basis, complications, and future of co-evolution.
+
+[The evolution within us](https://royalsocietypublishing.org/doi/10.1098/rstb.2014.0235) 
+- Review of B-cell adaptations (based on contrasting methods to explain B-cell patterns). There is a potential for B-cells to be co-evolving with pathogens/vaccines maybe? More adaptive immune response. There is a box of interesting pop-gen questions/directions
 
 [Toward a more trait-centered approach to diffuse (co)evolution](https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2004.01228.x)
 - Diffuse evolution relies on selection pressure caused by the presence or absence of a species. This review paper gave examples of traits that changed with the absence/presence of species while discussing that fitness measurements alone do not explain evolution. Defined rules for when diffuse evolution occurs. 
 
-*[MHC polymorphism under host-pathogen coevolution](https://link.springer.com/article/10.1007/s00251-003-0630-5)
-
-*[Evolution and coevolution in mutualistic networks](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1461-0248.2011.01649.x?casa_token=Pftr4LX_DPcAAAAA%3Aw215kcDRvj1cbezV8e77Mz3IbA939Mb3rzf42vWLRaKCYC93hb5k_N3h5TvQrcVU8uFqsa0KNGQnPBPl)
+[Phylodynamic Model Adequacy Using Posterior Predictive Simulations ](https://academic.oup.com/sysbio/article/68/2/358/5044211)
+- Authors were trying out a new package for BEAST2 that allows users to asses phylodynamic models. They used this package to pick a model that better described the viral outbreak (Ebola and H1N1).
 
 [Can there be an escalating arms race without coevolution?](https://link.springer.com/content/pdf/10.1007/BF02285265.pdf)
 - Is it really coevolution when you pick a trait that is based on nutrient intake? Paper warns about correlation on a trait that is not caused by coevolution. This paper discusses how past selection in the ancestral species is reflected by current phenotypic plasticity. 
+
+*[SPEED OF ADAPTATION AND GENOMIC FOOTPRINTS OF HOST–PARASITE COEVOLUTION UNDER ARMS RACE AND TRENCH WARFARE DYNAMICS ](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.12427)
+
+**[Evolutionary conflicts between viruses and restriction factors shape immunity](https://www.nature.com/articles/nri3295)
+
+**[Evolution and coevolution in mutualistic networks](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1461-0248.2011.01649.x?casa_token=Pftr4LX_DPcAAAAA%3Aw215kcDRvj1cbezV8e77Mz3IbA939Mb3rzf42vWLRaKCYC93hb5k_N3h5TvQrcVU8uFqsa0KNGQnPBPl)
+
+**[Viral phylodynamics and the search for an ‘effective number of infections’](https://royalsocietypublishing.org/doi/full/10.1098/rstb.2010.0060)
+
+*[MHC polymorphism under host-pathogen coevolution](https://link.springer.com/article/10.1007/s00251-003-0630-5)
+
+*[Evolution and coevolution in mutualistic networks](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1461-0248.2011.01649.x?casa_token=Pftr4LX_DPcAAAAA%3Aw215kcDRvj1cbezV8e77Mz3IbA939Mb3rzf42vWLRaKCYC93hb5k_N3h5TvQrcVU8uFqsa0KNGQnPBPl)
 
 *[Local adaptation and the geometry of host–parasite coevolutio](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1461-0248.2002.00305.x?casa_token=RNB5h0rmvrMAAAAA%3A6u0VxtoskhiraOaAZ-18CW9eAfIIYmfn1YkX77Oc1yDuSRvUhWEUiOsvyjsT0ZgLie1Hs2_Tr7n_1TWp)
 
@@ -44,18 +56,11 @@ Papers:
 
 *[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
-*[Viral phylodynamics and the search for an ‘effective number of infections’](https://royalsocietypublishing.org/doi/full/10.1098/rstb.2010.0060)
 
-[Phylodynamic Model Adequacy Using Posterior Predictive Simulations ](https://academic.oup.com/sysbio/article/68/2/358/5044211)
-- Authors were trying out a new package for BEAST2 that allows users to asses phylodynamic models. They used this package to pick a model that better described the viral outbreak (Ebola and H1N1).
+*[Detecting the macroevolutionary signal of species interactions](https://onlinelibrary.wiley.com/doi/full/10.1111/jeb.13477)
 
 *[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
-[Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts](https://pubmed.ncbi.nlm.nih.gov/12457190/) 
-- Review that discusses the evidence of co-evolution in host-pathogen systems. Give solid definitions and examples of the nature, evidence, molecular basis, complications, and future of co-evolution.
-
-[The evolution within us](https://royalsocietypublishing.org/doi/10.1098/rstb.2014.0235) 
-- Review of B-cell adaptations (based on contrasting methods to explain B-cell patterns). There is a potential for B-cells to be co-evolving with pathogens/vaccines maybe? More adaptive immune response. There is a box of interesting pop-gen questions/directions
 
 Interesting Places to find more readings:
 https://mast.queensu.ca/~tday/pub.html
