@@ -15,7 +15,7 @@ Readings on coevolution. Tuesdays at 10am (PDT) via Zoom.
 
 - August 25 [When is correlation coevolution? SL Nuismer et al. 2010](https://www.journals.uchicago.edu/doi/10.1086/651591)
 
-- September 1 [Rules of Engagement: Molecular Insights from Host-Virus Arms Races 2012](https://doi.org/10.1146/annurev-genet-110711-155522)
+- September 1 [Rules of Engagement: Molecular Insights from Host-Virus Arms Races 2012](https://doi.org/10.1146/annurev-genet-110711-155522) (Gabby)
 
 - September 8 [The evolution within us 2015](https://doi.org/10.1098/rstb.2014.0235) and [Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts 2002](https://pubmed.ncbi.nlm.nih.gov/12457190/)
 
