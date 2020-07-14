@@ -21,7 +21,7 @@ Readings on coevolution. Tuesdays at 10am (PDT) via Zoom.
 
 - September 15 [A phylogenetic comparative method for evaluating trait coevolution across two phylogenies for sets of interacting species. 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/evo.13415) -- Vince
 
-- September 22 [Host-pathogen coevolution increases genetic variation in susceptibility to infection. 2019](https://elifesciences.org/articles/46440)
+- September 22 [Host-pathogen coevolution increases genetic variation in susceptibility to infection. 2019](https://elifesciences.org/articles/46440) -- Murillo
 
 
 
