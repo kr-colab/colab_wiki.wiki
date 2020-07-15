@@ -7,7 +7,7 @@ Readings on coevolution. Tuesdays at 10am (PDT) via Zoom.
 
 - July 28 [Molecular phylogenies of figs and their pollinator wasps. 1996](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2699.1996.tb00014.x) (Jeff)
 
-- August 4 [Statistical properties of polymorphism in host—parasite genetics. SA Frank. 1996](https://link.springer.com/article/10.1007%2FBF01237687)
+- August 4 [Statistical properties of polymorphism in host—parasite genetics. SA Frank. 1996](https://link.springer.com/article/10.1007%2FBF01237687)(Andy)
 
 - August 11 [Parasite local adaptation: Red Queen versus Suicide King. MF Dybdahl & A Storfer. 2003](https://www.sciencedirect.com/science/article/pii/S0169534703002234?via%3Dihub) (Victoria) and [Polygenic traits and parasite local adaptation. BJ Ridenhour & SL Nuismer. 2007](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00029.x)
 
