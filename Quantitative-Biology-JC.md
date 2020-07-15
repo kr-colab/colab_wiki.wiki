@@ -9,7 +9,7 @@ Readings on coevolution. Tuesdays at 10am (PDT) via Zoom.
 
 - August 4 [Statistical properties of polymorphism in host—parasite genetics. SA Frank. 1996](https://link.springer.com/article/10.1007%2FBF01237687)(Andy)
 
-- August 11 [Parasite local adaptation: Red Queen versus Suicide King. MF Dybdahl & A Storfer. 2003](https://www.sciencedirect.com/science/article/pii/S0169534703002234?via%3Dihub) (Victoria) and [Polygenic traits and parasite local adaptation. BJ Ridenhour & SL Nuismer. 2007](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00029.x)
+- August 11 [Parasite local adaptation: Red Queen versus Suicide King. MF Dybdahl & A Storfer. 2003](https://www.sciencedirect.com/science/article/pii/S0169534703002234?via%3Dihub) (Victoria) and [Polygenic traits and parasite local adaptation. BJ Ridenhour & SL Nuismer. 2007](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00029.x) (Anastasia)
 
 - August 18 [Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite. RD Schulte et al. 2010](https://doi.org/10.1073/pnas.1003113107) (Peter)
 
