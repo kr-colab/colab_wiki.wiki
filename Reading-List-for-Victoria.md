@@ -40,7 +40,8 @@ Papers:
 [Evolutionary conflicts between viruses and restriction factors shape immunity](https://www.nature.com/articles/nri3295)
 - This paper discussed how a host innate immune system uses restriction factors that protects host against ancient viruses (do to viruses evolution rate). It gave several good reasons for why the host is able to "catch up or beat" emerging viruses i.e. virus genome size, host heterozygosity.
 
-**[Evolution and coevolution in mutualistic networks](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1461-0248.2011.01649.x?casa_token=Pftr4LX_DPcAAAAA%3Aw215kcDRvj1cbezV8e77Mz3IbA939Mb3rzf42vWLRaKCYC93hb5k_N3h5TvQrcVU8uFqsa0KNGQnPBPl)
+[Evolution and coevolution in mutualistic networks](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1461-0248.2011.01649.x?casa_token=Pftr4LX_DPcAAAAA%3Aw215kcDRvj1cbezV8e77Mz3IbA939Mb3rzf42vWLRaKCYC93hb5k_N3h5TvQrcVU8uFqsa0KNGQnPBPl)
+- The authors of this article examined how mutualistic networks influence coevolution. They found that not all species are equal in driving evolution, super-generalists (species that interact with many other species) can quickly change an ecosystem. Gave an interesting example of when pairwise and cascading effects are caused by coevolution/ indirect coevolution fig. 1. 
 
 **[Viral phylodynamics and the search for an ‘effective number of infections’](https://royalsocietypublishing.org/doi/full/10.1098/rstb.2010.0060)
 
