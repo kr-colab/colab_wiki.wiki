@@ -37,7 +37,8 @@ Papers:
 [SPEED OF ADAPTATION AND GENOMIC FOOTPRINTS OF HOST–PARASITE COEVOLUTION UNDER ARMS RACE AND TRENCH WARFARE DYNAMICS ](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.12427)
 - Gave clear examples of trench warfare/ red queen (creates balancing selection) and arms race (selective sweeps) and how the genomic footprints differ between pathogen and host. They used the GFG model (constant population size), compared different life cycles of parasite (monocyclic/polycyclic), and found that different parameters create regions/ patterns of selection that would fall into balancing selection or selective sweeps.
 
-**[Evolutionary conflicts between viruses and restriction factors shape immunity](https://www.nature.com/articles/nri3295)
+[Evolutionary conflicts between viruses and restriction factors shape immunity](https://www.nature.com/articles/nri3295)
+- This paper discussed how a host innate immune system uses restriction factors that protects host against ancient viruses (do to viruses evolution rate). It gave several good reasons for why the host is able to "catch up or beat" emerging viruses i.e. virus genome size, host heterozygosity.
 
 **[Evolution and coevolution in mutualistic networks](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1461-0248.2011.01649.x?casa_token=Pftr4LX_DPcAAAAA%3Aw215kcDRvj1cbezV8e77Mz3IbA939Mb3rzf42vWLRaKCYC93hb5k_N3h5TvQrcVU8uFqsa0KNGQnPBPl)
 
