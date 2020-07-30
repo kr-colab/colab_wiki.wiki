@@ -6,7 +6,7 @@ Start with two people doing at most five minute updates on their work (maybe a f
 - 07/02: (Saurabh, Vince) Close Kin Mark-Recapture (Peter)
 - 07/09: (Victoria/Gabby)
 - 07/16: (Andy/Matt)
-- 07/23: go enjoy yourself
+- 07/23: you enjoy myself
 - 07/30: (Peter/Clara) 
 - 08/06: (Murillo/Anastasia)
 - 08/13: (Lizka/CJ)
