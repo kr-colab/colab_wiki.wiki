@@ -55,17 +55,38 @@ Papers:
 **[When Is Correlation Coevolution?](https://www.journals.uchicago.edu/doi/abs/10.1086/651591?casa_token=KFu2ENG0DX8AAAAA:US_h6ccaPEi9nMaqmtFzirwVIqK-DJq3QN5KevKdzZkTMdij3V1AHdj8iJfrnuVTG8ikNIk_aWqJ)
 - This paper explores the relationship between coevolution and correlation, there can be coevolution selection without correlation and vice versa. This paper talks about the geographic mosaic theory ("reciprocal selection should lead to significantly correlated traits in only a subset of coevolutionary interactions") and many examples of when it can be proven and what kind of evidence it would take. There a a few areas that discuss host-pathogen interactions that might be useful. 
 
-*[Co-evolution of Pursuit and Evasion II: Simulation Methods and Results](https://ieeexplore.ieee.org/abstract/document/6291899)
+**[Co-evolution of Pursuit and Evasion II: Simulation Methods and Results](https://ieeexplore.ieee.org/abstract/document/6291899)
 
-*[Viral Phylodynamics](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002947)
+**[Viral Phylodynamics](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002947)
 
-*[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
+**[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
 
 *[Detecting the macroevolutionary signal of species interactions](https://onlinelibrary.wiley.com/doi/full/10.1111/jeb.13477)
 
 *[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
+other papers about modeling and simulations that might be worth looking in to
+*Apanius et al. 1997
+
+*Holland 1975
+
+*Borghans and De Boer 2001
+
+*Beltman et al. 2002
+
+*Kast et al. 1994
+
+*Frank 1991a, 1991b, 1997 
+
+*Gandon et al. 1996
+
+*Lively 1999
+
+Hamilton 1980; 
+Hamilton et al. 1990; 
+Gandon et al. 1998).
+Haraguchi & Sasaki (1996)
 
 Interesting Places to find more readings:
 https://mast.queensu.ca/~tday/pub.html
