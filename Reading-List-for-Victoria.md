@@ -47,6 +47,7 @@ Papers:
 - Good paper describing many different mathematical epidemiological models. The paper also discusses how the shape of phylogenetic trees can be used to infer population dynamics. EM 
 
 **[MHC polymorphism under host-pathogen coevolution](https://link.springer.com/article/10.1007/s00251-003-0630-5)
+-Authors ran computer simulations to explain why there is a large amount of polymorphism in major histocompatibility (MHC) molecules (from host-pathogen interactions, many viruses). Heterozygote advantage vs coevolution. Really detailed simulation with many references (add to list) and did mention that results would vary on the model used. Results compare alley frequency to fitness to determine that coevolution creates a large enough amount of polymorphism to account for the level of polymorphism we see today. 
 
 **[Local adaptation and the geometry of host–parasite coevolutio](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1461-0248.2002.00305.x?casa_token=RNB5h0rmvrMAAAAA%3A6u0VxtoskhiraOaAZ-18CW9eAfIIYmfn1YkX77Oc1yDuSRvUhWEUiOsvyjsT0ZgLie1Hs2_Tr7n_1TWp)
 
