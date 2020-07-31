@@ -53,6 +53,7 @@ Papers:
 - A deterministic model was used to explore levels of local adaptation caused by (1) host migration rate, (2) parasite migration rate, (3) parasite specificity and (4) parasite virulence. Less migration host/ parasite = more local adaptation, there are sales where both host and parasites migration rates are the same = less local adaptation. For parasite specificity/virulence local adaptation depends on migration rates, both increase when pathogen migration > host; when pathogen migration = host, as virulence increases local adaptation goes up then down while specificity increases local adaptation goes down then up; when pathogen migration < host parity local adaptation goes down. Really cool spacial distribution figures 
 
 **[When Is Correlation Coevolution?](https://www.journals.uchicago.edu/doi/abs/10.1086/651591?casa_token=KFu2ENG0DX8AAAAA:US_h6ccaPEi9nMaqmtFzirwVIqK-DJq3QN5KevKdzZkTMdij3V1AHdj8iJfrnuVTG8ikNIk_aWqJ)
+- This paper explores the relationship between coevolution and correlation, there can be coevolution selection without correlation and vice versa. This paper talks about the geographic mosaic theory ("reciprocal selection should lead to significantly correlated traits in only a subset of coevolutionary interactions") and many examples of when it can be proven and what kind of evidence it would take. There a a few areas that discuss host-pathogen interactions that might be useful. 
 
 *[Co-evolution of Pursuit and Evasion II: Simulation Methods and Results](https://ieeexplore.ieee.org/abstract/document/6291899)
 
