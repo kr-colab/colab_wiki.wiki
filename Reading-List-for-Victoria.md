@@ -56,6 +56,7 @@ Papers:
 - This paper explores the relationship between coevolution and correlation, there can be coevolution selection without correlation and vice versa. This paper talks about the geographic mosaic theory ("reciprocal selection should lead to significantly correlated traits in only a subset of coevolutionary interactions") and many examples of when it can be proven and what kind of evidence it would take. There a a few areas that discuss host-pathogen interactions that might be useful. 
 
 **[Co-evolution of Pursuit and Evasion II: Simulation Methods and Results](https://ieeexplore.ieee.org/abstract/document/6291899)
+- In this paper they did an interesting prey/predator cognitive motor skills simulation, where prey ran away from predator and predator chased and could collide with prey. There were many parameters & equations (for physical dynamics) that they tested and many different steps that they had to go through to get the simulation in a place where there would be no obvious winner (figure 1). They explored the evolution of sensory-motor morphologies as well as data traces (things like distance, target bearing, velocity, and energy of prey & predator). Fun fact: they made these models into little movies and proposed applications in entertainment industry. 
 
 **[Viral Phylodynamics](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002947)
 
