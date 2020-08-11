@@ -59,6 +59,7 @@ Papers:
 - In this paper they did an interesting prey/predator cognitive motor skills simulation, where prey ran away from predator and predator chased and could collide with prey. There were many parameters & equations (for physical dynamics) that they tested and many different steps that they had to go through to get the simulation in a place where there would be no obvious winner (figure 1). They explored the evolution of sensory-motor morphologies as well as data traces (things like distance, target bearing, velocity, and energy of prey & predator). Fun fact: they made these models into little movies and proposed applications in entertainment industry. 
 
 **[Viral Phylodynamics](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002947)
+- This paper was fun. It talked about how viral phylogenies are shapes. It mainly compared influenza to HIV, but also noted that it could work on DNA viruses. Authors of this paper highlighted some of the dynamics that can be studied using virus phylogenies, and the different simulation models that are currently used to describe them (i.e compartmental: SIR, and forward simulation model) However, it also talked about simulation difficulties. This paper had some other paper I would like to look into and made me think about how to apply these thing to a co-evolving situation.   
 
 **[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
