@@ -9,8 +9,8 @@ Start with two people doing at most five minute updates on their work (maybe a f
 - 07/23: you enjoy myself
 - 07/30: (Peter/Clara) 
 - 08/06: (Murillo/Anastasia)
-- 08/13: (Lizka/CJ)
-- 08/20:
+- 08/13: (Lizka)
+- 08/20: Mehreen?
 
 
 # Spring 2020
