@@ -10,7 +10,7 @@ Start with two people doing at most five minute updates on their work (maybe a f
 - 07/30: (Peter/Clara) 
 - 08/06: (Murillo/Anastasia)
 - 08/13: (Lizka)
-- 08/20: Mehreen?
+- 08/20: Mehreen Mughal ([website](https://www.researchgate.net/scientific-contributions/2142427011_Mehreen_R_Mughal))
 
 
 # Spring 2020
