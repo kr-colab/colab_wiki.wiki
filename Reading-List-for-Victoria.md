@@ -55,13 +55,13 @@ Papers:
 [When Is Correlation Coevolution?](https://www.journals.uchicago.edu/doi/abs/10.1086/651591?casa_token=KFu2ENG0DX8AAAAA:US_h6ccaPEi9nMaqmtFzirwVIqK-DJq3QN5KevKdzZkTMdij3V1AHdj8iJfrnuVTG8ikNIk_aWqJ)
 - This paper explores the relationship between coevolution and correlation, there can be coevolution selection without correlation and vice versa. This paper talks about the geographic mosaic theory ("reciprocal selection should lead to significantly correlated traits in only a subset of coevolutionary interactions") and many examples of when it can be proven and what kind of evidence it would take. There a a few areas that discuss host-pathogen interactions that might be useful. 
 
-**[Co-evolution of Pursuit and Evasion II: Simulation Methods and Results](https://ieeexplore.ieee.org/abstract/document/6291899)
+[Co-evolution of Pursuit and Evasion II: Simulation Methods and Results](https://ieeexplore.ieee.org/abstract/document/6291899)
 - In this paper they did an interesting prey/predator cognitive motor skills simulation, where prey ran away from predator and predator chased and could collide with prey. There were many parameters & equations (for physical dynamics) that they tested and many different steps that they had to go through to get the simulation in a place where there would be no obvious winner (figure 1). They explored the evolution of sensory-motor morphologies as well as data traces (things like distance, target bearing, velocity, and energy of prey & predator). Fun fact: they made these models into little movies and proposed applications in entertainment industry. 
 
-**[Viral Phylodynamics](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002947)
+[Viral Phylodynamics](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002947)
 - This paper was fun. It talked about how viral phylogenies are shapes. It mainly compared influenza to HIV, but also noted that it could work on DNA viruses. Authors of this paper highlighted some of the dynamics that can be studied using virus phylogenies, and the different simulation models that are currently used to describe them (i.e compartmental: SIR, and forward simulation model) However, it also talked about simulation difficulties. This paper had some other paper I would like to look into and made me think about how to apply these thing to a co-evolving situation.   
 
-**[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
+[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 - This paper connected compartmental epidemic equations (i.e. SIR) to coalescent models. The authors of this paper outlined methods for modeling disease epidemic from viral sequences ("can be used to estimate epidemiological and demographic parameters directly from viral sequence data.") They do state that more can be added to these equations (might be difficult) to make the model better. Downside of this model is that you need to know a lot about the epidemic. -this might be really useful when using covid data, if there was metadata...
    
 *[Detecting the macroevolutionary signal of species interactions](https://onlinelibrary.wiley.com/doi/full/10.1111/jeb.13477)
@@ -92,6 +92,10 @@ Haraguchi & Sasaki (1996)
 
 Interesting Places to find more readings:
 https://mast.queensu.ca/~tday/pub.html
+
+Cool Ideas found in this review:
+https://www.sciencedirect.com/science/article/pii/S0370157319302583
+
 
 
  
