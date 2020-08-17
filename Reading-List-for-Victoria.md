@@ -98,6 +98,7 @@ https://www.sciencedirect.com/science/article/pii/S0370157319302583
 
 modeling paper about population structure M. Dickison, S. Havlin, H.E. Stanley, Epidemics on interconnected networks, Phys. Rev. E 85 (2012) 066109.
 
+paper is a recent coevolution experiment https://www.pnas.org/content/pnas/116/3/923.full.pdf
 
 
  
