@@ -96,6 +96,8 @@ https://mast.queensu.ca/~tday/pub.html
 Cool Ideas found in this review:
 https://www.sciencedirect.com/science/article/pii/S0370157319302583
 
+modeling paper about population structure M. Dickison, S. Havlin, H.E. Stanley, Epidemics on interconnected networks, Phys. Rev. E 85 (2012) 066109.
+
 
 
  
