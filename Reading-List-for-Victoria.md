@@ -101,4 +101,4 @@ modeling paper about population structure M. Dickison, S. Havlin, H.E. Stanley, 
 paper is a recent coevolution experiment https://www.pnas.org/content/pnas/116/3/923.full.pdf
 - highlights that qtr are not studied -> referenced this paper https://esj-journals.onlinelibrary.wiley.com/doi/pdf/10.1002/1438-390X.12022
 
- 
+ https://www.sciencedirect.com/science/article/pii/S016953472030029X
