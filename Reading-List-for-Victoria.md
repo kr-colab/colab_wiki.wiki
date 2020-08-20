@@ -1,3 +1,17 @@
+Malaria Related Papers:
+
+*[Plasmodium Genomics and Genetics: New Insights into Malaria Pathogenesis, Drug Resistance, Epidemiology, and Evolution](https://cmr.asm.org/content/32/4/e00019-19.abstract)
+
+*[MALARIA MOLECULAR EPIDEMIOLOGY: AN EVOLUTIONARY GENETICS PERSPECTIVE](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6690375/)
+
+*[Gametocyte carriage in an era of changing malaria epidemiology: A 19-year analysis of a malaria longitudinal cohort](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6557001.2/)
+
+*[Insecticide resistance and malaria control: A genetics-epidemiology modeling approach](https://www.sciencedirect.com/science/article/abs/pii/S0025556420300584)
+
+*[Hijacking Malaria Simulators with Probabilistic Programming](https://arxiv.org/abs/1905.12432)
+
+*[A Historical Review of WHO Certification of Malaria Elimination](https://www.sciencedirect.com/science/article/abs/pii/S1471492218302496)
+
 Papers:
 
 [A Call to Arms: Coevolution of Animal Viruses and Host Innate Immune Responses ](https://pubmed.ncbi.nlm.nih.gov/17467114/)
