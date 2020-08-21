@@ -4,6 +4,8 @@ Malaria Related Papers:
 
 *[MALARIA MOLECULAR EPIDEMIOLOGY: AN EVOLUTIONARY GENETICS PERSPECTIVE](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6690375/)
 
+*[Host–parasite interactions for virulence and resistance in a malaria model system](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1420-9101.2006.01116.x)
+
 *[Gametocyte carriage in an era of changing malaria epidemiology: A 19-year analysis of a malaria longitudinal cohort](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6557001.2/)
 
 *[Insecticide resistance and malaria control: A genetics-epidemiology modeling approach](https://www.sciencedirect.com/science/article/abs/pii/S0025556420300584)
