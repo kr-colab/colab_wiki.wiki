@@ -16,6 +16,8 @@ Malaria Related Papers:
 
 *[A Historical Review of WHO Certification of Malaria Elimination](https://www.sciencedirect.com/science/article/abs/pii/S1471492218302496)
 
+* [Three hallmarks of malaria-induced selection in human genomes](https://www.biorxiv.org/content/10.1101/2020.07.07.170092v1.full)
+
 Papers:
 
 [A Call to Arms: Coevolution of Animal Viruses and Host Innate Immune Responses ](https://pubmed.ncbi.nlm.nih.gov/17467114/)
