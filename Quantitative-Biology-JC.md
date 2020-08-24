@@ -9,19 +9,19 @@ Readings on coevolution. Tuesdays at 10am (PDT) via Zoom.
 
 - August 11 [Statistical properties of polymorphism in host—parasite genetics. SA Frank. 1996](https://link.springer.com/article/10.1007%2FBF01237687) (Andy)
 
-- August 18 [Parasite local adaptation: Red Queen versus Suicide King. MF Dybdahl & A Storfer. 2003](https://www.sciencedirect.com/science/article/pii/S0169534703002234?via%3Dihub) (Victoria) and [Polygenic traits and parasite local adaptation. BJ Ridenhour & SL Nuismer. 2007](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00029.x) (Anastasia)
+- August 25 [Parasite local adaptation: Red Queen versus Suicide King. MF Dybdahl & A Storfer. 2003](https://www.sciencedirect.com/science/article/pii/S0169534703002234?via%3Dihub) (Victoria) and [Polygenic traits and parasite local adaptation. BJ Ridenhour & SL Nuismer. 2007](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00029.x) (Anastasia)
 
-- August 25 [Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite. RD Schulte et al. 2010](https://doi.org/10.1073/pnas.1003113107) (Peter)
+- September 1 [Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite. RD Schulte et al. 2010](https://doi.org/10.1073/pnas.1003113107) (Peter)
 
-- September 1 [When is correlation coevolution? SL Nuismer et al. 2010](https://www.journals.uchicago.edu/doi/10.1086/651591) (Clara)
+- September 8 [When is correlation coevolution? SL Nuismer et al. 2010](https://www.journals.uchicago.edu/doi/10.1086/651591) (Clara)
 
-- September 8 [Rules of Engagement: Molecular Insights from Host-Virus Arms Races 2012](https://doi.org/10.1146/annurev-genet-110711-155522) (Gabby, Victoria)
+- September 15 [Rules of Engagement: Molecular Insights from Host-Virus Arms Races 2012](https://doi.org/10.1146/annurev-genet-110711-155522) (Gabby, Victoria)
 
-- September 15 [The evolution within us 2015](https://doi.org/10.1098/rstb.2014.0235) and [Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts 2002](https://pubmed.ncbi.nlm.nih.gov/12457190/) (Saurabh)
+- September 22 [The evolution within us 2015](https://doi.org/10.1098/rstb.2014.0235) and [Biological and Biomedical Implications of the Co-Evolution of Pathogens and Their Hosts 2002](https://pubmed.ncbi.nlm.nih.gov/12457190/) (Saurabh)
 
-- September 22 [A phylogenetic comparative method for evaluating trait coevolution across two phylogenies for sets of interacting species. 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/evo.13415) -- (Vince, Matt)
+- September 29 [A phylogenetic comparative method for evaluating trait coevolution across two phylogenies for sets of interacting species. 2017](https://onlinelibrary.wiley.com/doi/abs/10.1111/evo.13415) -- (Vince, Matt)
 
-- September 29 [Host-pathogen coevolution increases genetic variation in susceptibility to infection. 2019](https://elifesciences.org/articles/46440) -- Murillo
+- October 6 [Host-pathogen coevolution increases genetic variation in susceptibility to infection. 2019](https://elifesciences.org/articles/46440) -- Murillo
 
 
 
