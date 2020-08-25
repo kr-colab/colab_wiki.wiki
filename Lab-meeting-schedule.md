@@ -11,6 +11,7 @@ Start with two people doing at most five minute updates on their work (maybe a f
 - 08/06: (Murillo/Anastasia)
 - 08/13: (Lizka)
 - 08/20: Mehreen Mughal ([website](https://www.researchgate.net/scientific-contributions/2142427011_Mehreen_R_Mughal))
+- 08/27: Matt, https://arxiv.org/abs/1902.11136
 
 
 # Spring 2020
