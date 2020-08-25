@@ -12,7 +12,7 @@ Start with two people doing at most five minute updates on their work (maybe a f
 - 08/13: (Lizka)
 - 08/20: Mehreen Mughal ([website](https://www.researchgate.net/scientific-contributions/2142427011_Mehreen_R_Mughal))
 - 08/27: Matt, https://arxiv.org/abs/1902.11136
-
+- 09/24: Vince, F32 aims
 
 # Spring 2020
 Meetings on Thursdays from 11:00am to 12:00pm in Zoom.
