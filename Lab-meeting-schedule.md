@@ -1,3 +1,5 @@
+# Fall 2020
+
 # Summer 2020
 
 Start with two people doing at most five minute updates on their work (maybe a figure, maybe not), alphabetically (CJ, Jeff, Saurabh, Vince, Victoria, Gabby, Andy, Matt, Peter, Clara, Murillo, Anastasia, Lizka)
