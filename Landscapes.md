@@ -1,3 +1,7 @@
+# To-do
+
+- add plots of real pi, dxy landscapes: humans, drosophila, mimulus
+
 # Processes
 
 We get to observe diversity (pi) and divergence (dxy) along the genome.
