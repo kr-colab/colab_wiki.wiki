@@ -18,6 +18,9 @@ Malaria Related Papers:
 
 * [Three hallmarks of malaria-induced selection in human genomes](https://www.biorxiv.org/content/10.1101/2020.07.07.170092v1.full)
 
+More coevolution paper suggestions:
+https://scholar.google.com/scholar?cites=16260207723551910615&as_sdt=5,38&sciodt=0,38&hl=en
+
 Papers:
 
 [A Call to Arms: Coevolution of Animal Viruses and Host Innate Immune Responses ](https://pubmed.ncbi.nlm.nih.gov/17467114/)
