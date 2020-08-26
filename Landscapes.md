@@ -1,6 +1,7 @@
 # To-do
 
 - add plots of real pi, dxy landscapes: humans, drosophila, mimulus
+- how do things covary (gene density x diversity, etc.) -- does it depend on scale?
 
 # Processes
 
@@ -10,7 +11,7 @@ Everything selection-related has both *direct* effects (on the nucleotides under
 
 1. Mutation
 
- - rate varies along the genome
+ - rate varies along the genome (depending on scale)
  - and might vary by nucleotide context
 
 2. Drift
@@ -19,27 +20,27 @@ Everything selection-related has both *direct* effects (on the nucleotides under
 
 3. GC biased gene conversion
 
- - varies with recombination (crossover) rate
+ - varies with recombination (crossover) rate and gene density
 
-4. "positive" selection (that increases frequencies of rare alleles)
+4. Selection
+ - "positive" selection (that increases frequencies of rare alleles)
+ - "negative" selection (that decreases frequencies of rare alleles)
+ - balancing selection and local adaptation (that keeps polymorphisms around within species)
 
-5. "negative" selection (that decreases frequences of rare alleles)
+5. Introgression
+ - positive selection (that tends to increase the frequency of migrant/introgressing alleles between species) 
+ - negative selection: incompatibilities and local adaptation (the opposite)
 
-6. balancing selection and local adaptation (that keeps polymorphisms around within species)
-
-7. introgression: positive selection (that tends to increase the frequency of migrant/introgressing alleles between species) 
-
-8. introgression: negative selection: incompatibilities and local adaptation (the opposite)
-
-9. Transposable elements and repetitive DNA
+6. Transposable elements and repetitive DNA
 
  - might affect gene density
+ - in practice can bias diversity-related stats estimation
 
-10. Recombination rate
+7. Recombination rate
 
  - modulates strength of linked effects
 
-11. Gene density
+8. Gene density
 
  - modulates intensity of targets of selection
 
