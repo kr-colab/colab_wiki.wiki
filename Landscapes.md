@@ -65,6 +65,9 @@ The selective filter strength depends on:
 - *(+)* direct effects of positive selection, and Ne (ie, total influx of new positive mutations) 
 - *(+)* GCbGC, and Ne (for the same reason)
 - *(-)* direct effects of negative selection
+```
+ f = 2 * N_e * P(Mutation is in a sample today)
+```
 
 ## Migration and/or introgression
 
