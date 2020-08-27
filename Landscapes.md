@@ -96,11 +96,7 @@ Let's put in images of empirical pi and dxy curves here from different species,
 along with recombination rates, gene density, and repetetiveness when possible.
 
 - Pairwise correlations between diversity and genomic features in humans. From: Lohmueller et al
-<object data="https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=info:doi/10.1371/journal.pgen.1002326.s012" type="application/pdf" width="700px" height="700px">
-    <embed src="https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=info:doi/10.1371/journal.pgen.1002326.s012">
-        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=info:doi/10.1371/journal.pgen.1002326.s012">Download PDF</a>.</p>
-    </embed>
-</object>
+![Table S2 Lohmueller et al 2012](https://lh3.googleusercontent.com/pw/ACtC-3ekngaZWV3Q6MnhvGpvYGhcxCCdvSCoX0yKZm-8qFELvYnZ6hQLTSRfqMEB7baMQ6X4g4tIRJ7Ytao-JRJA6ycGw7-ujUTV-dI0gRq8it3GpN0_OrrSaGtjJG03WBEvWSa4tDvkCV2p4bXk903RfD6kgw=w1798-h574-no)
 
 
 ## Where's the signal?
