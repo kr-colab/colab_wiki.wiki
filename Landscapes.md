@@ -95,7 +95,7 @@ Anyhow `p[intro]` (which is inversely correlated with `T[MRCA]`) is affected by:
 Let's put in images of empirical pi and dxy curves here from different species,
 along with recombination rates, gene density, and repetetiveness when possible.
 
-- Pairwise correlations between diversity and genomic features in humans. From: (Lohmueller et al. )2012[https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1002326]
+- Pairwise correlations between diversity and genomic features in humans. From: [Lohmueller et al. 2012](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1002326)
 ![Table S2 Lohmueller et al 2012](https://lh3.googleusercontent.com/pw/ACtC-3ekngaZWV3Q6MnhvGpvYGhcxCCdvSCoX0yKZm-8qFELvYnZ6hQLTSRfqMEB7baMQ6X4g4tIRJ7Ytao-JRJA6ycGw7-ujUTV-dI0gRq8it3GpN0_OrrSaGtjJG03WBEvWSa4tDvkCV2p4bXk903RfD6kgw=w1798-h574-no)
 
 
