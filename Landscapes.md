@@ -116,6 +116,6 @@ Looking at how much dxy between distant taxa has increased along recent branches
 
 ### Mutation rate variation versus direct effects of positive selection
 
-Direct effects of positive selection (ie, positive selection on mu[eff]) depend on Ne
+Direct effects of positive selection (i.e., positive selection on mu[eff]) depend on Ne
 through the influx of new, positively selected mutations,
 so should have different effects on branches with different population size.
