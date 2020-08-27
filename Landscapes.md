@@ -61,13 +61,14 @@ Let's call this
   mu[eff] = mu * f
 ```
 where `f` is that second term, which we could call the average "selective filter" strength. *(need a better name)*
+```
+ f = 2 * N_e * P(Mutation is in a sample today)
+```
 The selective filter strength depends on:
 - *(+)* direct effects of positive selection, and Ne (ie, total influx of new positive mutations) 
 - *(+)* GCbGC, and Ne (for the same reason)
 - *(-)* direct effects of negative selection
-```
- f = 2 * N_e * P(Mutation is in a sample today)
-```
+
 
 ## Migration and/or introgression
 
@@ -89,10 +90,18 @@ Anyhow `p[intro]` (which is inversely correlated with `T[MRCA]`) is affected by:
 - both direct and linked effects of positive and negative selection on introgression
 - GCbGC (since this will provide positive selection on introgressing GC alleles)
 
-## Empirical data
+# Empirical data
 
 Let's put in images of empirical pi and dxy curves here from different species,
 along with recombination rates, gene density, and repetetiveness when possible.
+
+- Pairwise correlations between diversity and genomic features in humans. From: Lohmueller et al
+<object data="https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=info:doi/10.1371/journal.pgen.1002326.s012" type="application/pdf" width="700px" height="700px">
+    <embed src="https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=info:doi/10.1371/journal.pgen.1002326.s012">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://journals.plos.org/plosgenetics/article/file?type=supplementary&id=info:doi/10.1371/journal.pgen.1002326.s012">Download PDF</a>.</p>
+    </embed>
+</object>
+
 
 ## Where's the signal?
 
