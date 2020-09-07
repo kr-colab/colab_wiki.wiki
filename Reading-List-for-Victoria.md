@@ -27,6 +27,9 @@ Papers:
 Parasite local adaptation: Red Queen versus Suicide King
 - This review paper discussed the similarities and differences between red queen and suicide king while defining infectivity (how well something is able to infect) and virulence (host damage/ death). This paper highlighted the need to study spacial variance while giving examples of recent experiments. Also discussed local adaptation & maladaptation. Idea of looking at dengue/yellow fever? in Nepal  
 
+POLYGENIC TRAITS AND PARASITE LOCAL ADAPTATION
+- Mathematical modeling paper that had simulations that were confusing. Had really good references link placed under more coevolution paper suggestions. New phrase to look more into: the geographic mosaic theory of coevolution 
+
 Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite
 - Ran a coevolution experiment between a TB (parasitic microbe) and a host C.elegans and found that there is reciprocal adaptation within 48 generations. There were some strange figures and story telling, but it was a fun paper to read and think about how I would simulate. What were the levels of diversity between BT within its host and then between hosts? 
 
