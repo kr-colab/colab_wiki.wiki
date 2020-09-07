@@ -101,6 +101,9 @@ Multiple reciprocal adaptations and rapid genetic change upon experimental coevo
 
 *[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 
+Statistical properties of polymorphism in host-parasite genetics
+- paper about polymorphisms with strange looking statistical data and interesting time lag data. It would be interesting to look into the different levels of diversity between the populations when models have selection, mutation & drift or just under a neutral model. How is polymorphism measured? in a real population or a simulated one? 
+
 other papers about modeling and simulations that might be worth looking in to
 *Apanius et al. 1997
 
