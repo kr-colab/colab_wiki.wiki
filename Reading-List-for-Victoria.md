@@ -22,6 +22,13 @@ Malaria Related Papers:
 More coevolution paper suggestions:
 https://scholar.google.com/scholar?cites=16260207723551910615&as_sdt=5,38&sciodt=0,38&hl=en
 
+The Coevolving Web of Life
+- One of my favorite papers right now. It contains many ecology/evolution questions about coevolution and the impacts of webs (species that interact with one-another). From reading this paper I became curious about the speciation of the malaria/mosquito and how coevolution (potentially) brought this on? How this separation event brought on new amounts of diversity and questions on why some species still remain. 
+
+-The geographic mosaic theory of coevolution provides a bridge among these various approaches, linking the dynamics of adaptation and coadaptation among interacting species within local communities to the diversification of those interactions across complex landscapes (Thompson 1994, 2005).
+
+- I am curious on how different interactions shape species diversity.
+
 Papers:
 
 Parasite local adaptation: Red Queen versus Suicide King
