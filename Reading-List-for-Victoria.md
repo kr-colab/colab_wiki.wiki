@@ -24,6 +24,9 @@ https://scholar.google.com/scholar?cites=16260207723551910615&as_sdt=5,38&sciodt
 
 Papers:
 
+Multiple reciprocal adaptations and rapid genetic change upon experimental coevolution of an animal host and its microbial parasite
+- Ran a coevolution experiment between a TB (parasitic microbe) and a host C.elegans and found that there is reciprocal adaptation within 48 generations. There were some strange figures and story telling, but it was a fun paper to read and think about how I would simulate. What were the levels of diversity between BT within its host and then between hosts? 
+
 [A Call to Arms: Coevolution of Animal Viruses and Host Innate Immune Responses ](https://pubmed.ncbi.nlm.nih.gov/17467114/)
 - Discusses a molecular arms race involving the innate immune response and RNAi pathway.
 
