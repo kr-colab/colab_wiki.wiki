@@ -37,6 +37,9 @@ Papers:
 [Variation in infectivity and aggressiveness in space and time in wild host–pathogen systems: causes and consequences](https://pubmed.ncbi.nlm.nih.gov/22905782/)
 - A review paper that discussed different levels of infectivity/aggressiveness across space (more like it exists in different capacities), and how it might maintained. This review article brings up 2 main factors that might contribute to maintaining diversity: directional arms race dynamics (ARD) and fluctuating selection dynamics (FSD) (which are the poles). In systems its probably a cycle that uses both ARD and FSD and something in-between to generate, maintain, decrease genetic diversity. What happens to initiate this process? 
 
+Coevolution in multidimensional trait space favours escape from parasites and pathogens
+- This paper discusses how hosts in host-pathogen interactions can/does compete (and win) in an evolutionary contest. The host most likely has an easier time because the pathogen has to overcome quite a few host defense systems. This paper introduces a new idea Kirkpatrick’s concept of maximum evolvability, which was not really explained here... There were some interesting ideas presented in this paper about the number of traits and their likelihood to leading to a win for the host (more traits = victims win). Ideas to further think about difference traits vs matching traits or something in-between. What does highly dimensional trait space mean?
+
 Parasite local adaptation: Red Queen versus Suicide King
 - This review paper discussed the similarities and differences between red queen and suicide king while defining infectivity (how well something is able to infect) and virulence (host damage/ death). This paper highlighted the need to study spacial variance while giving examples of recent experiments. Also discussed local adaptation & maladaptation. Idea of looking at dengue/yellow fever? in Nepal  
 
