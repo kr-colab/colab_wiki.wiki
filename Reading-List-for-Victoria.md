@@ -31,8 +31,7 @@ The Coevolving Web of Life
 
 Papers:
 
-An individual-based model for the eco-evolutionary emergence
-of bipartite interaction networks
+[An individual-based model for the eco-evolutionary emergence of bipartite interaction networks](https://onlinelibrary.wiley.com/doi/abs/10.1111/ele.13592?af=R)
 - Authors did individual-based simulations of mutualist and antagonist interactions, and found that these interactions have an effect on diversity, network structure and phylogenetic signal. Antagonist interactions increase diversity, decreased nestedness (specialist species working with general species) and had an increase in Phylogenetic signal (similar divergence branches in co-evolving species). Mutualist interactions had decreased diversity, increase nestedness and a decrease in phylogenetic signal (because they have some species that interact with many other species). Really cool experiment that can be improved on (like having changing population size and more geographical processes and simultaneous effects of different interaction types).
 
 [Variation in infectivity and aggressiveness in space and time in wild host–pathogen systems: causes and consequences](https://pubmed.ncbi.nlm.nih.gov/22905782/)
