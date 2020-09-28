@@ -31,6 +31,10 @@ The Coevolving Web of Life
 
 Papers:
 
+An individual-based model for the eco-evolutionary emergence
+of bipartite interaction networks
+- Authors did individual-based simulations of mutualist and antagonist interactions, and found that these interactions have an effect on diversity, network structure and phylogenetic signal. Antagonist interactions increase diversity, decreased nestedness (specialist species working with general species) and had an increase in Phylogenetic signal (similar divergence branches in co-evolving species). Mutualist interactions had decreased diversity, increase nestedness and a decrease in phylogenetic signal (because they have some species that interact with many other species). Really cool experiment that can be improved on (like having changing population size and more geographical processes and simultaneous effects of different interaction types).
+
 [Variation in infectivity and aggressiveness in space and time in wild host–pathogen systems: causes and consequences](https://pubmed.ncbi.nlm.nih.gov/22905782/)
 - A review paper that discussed different levels of infectivity/aggressiveness across space (more like it exists in different capacities), and how it might maintained. This review article brings up 2 main factors that might contribute to maintaining diversity: directional arms race dynamics (ARD) and fluctuating selection dynamics (FSD) (which are the poles). In systems its probably a cycle that uses both ARD and FSD and something in-between to generate, maintain, decrease genetic diversity. What happens to initiate this process? 
 
