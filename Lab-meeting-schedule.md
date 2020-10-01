@@ -1,5 +1,14 @@
 # Fall 2020
 
+Struggles and/or research updates:
+
+- 10/8: (Andy/Jeff)
+- 10/15: (Clara/Gabby)
+- 10/22: (Gilia/Matt)
+- 10/29: (Murillo/Peter)
+- 11/5: (Victoria/Vince)
+- 11/12: (Anastasia/?)
+
 # Summer 2020
 
 Start with two people doing at most five minute updates on their work (maybe a figure, maybe not), alphabetically (CJ, Jeff, Saurabh, Vince, Victoria, Gabby, Andy, Matt, Peter, Clara, Murillo, Anastasia, Lizka)
