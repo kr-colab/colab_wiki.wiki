@@ -1,3 +1,27 @@
+# Fall 2020
+
+- Oct 12 -- The Genetics Training Grant asks us to do the following RCR Module.
+> Module 4: Sample Size, Outliers, and Exclusion Criteria
+>
+> Part 1: NIH Module
+> https://www.nih.gov/research-training/rigor-reproducibility/training
+> NIH Rigor and Reproducibility Training Modules
+> Module 4: Sample Size, Outliers, and Exclusion Criteria 
+> Have students watch the video outside of class: 
+> https://www.youtube.com/watch?v=Pc0h-GOcBLE
+> and read over the discussion questions. 
+>
+> Discuss the questions in JC. 
+>
+> Part 2: 
+>
+> https://elifesciences.org/articles/56626
+> Science Forum: Addressing selective reporting of experiments through predefined exclusion criteria
+> Have students read this paper before JC and come prepared to talk about how they might use pre-exclusion criteria to determine under which conditions outliers should be rejected from an experiment that they ran or plan to run.  
+
+
+
+
 # Summer 2020
 Readings on coevolution. Monday at 12pm (PDT) via Zoom.
 
@@ -52,7 +76,7 @@ Meetings on Tuesdays from 3:00 to 4:00pm in 301 Pacific.
 - 02/25 - Practice talk (CJ)
 - 03/02 - [Causal Interpretations of Black-Box Models](https://www.tandfonline.com/doi/full/10.1080/07350015.2019.1624293) (Murillo)
 
-# Fall 2020
+# Fall 2019
 Meetings on Tuesdays from 1:30 to 2:30pm in 301 Pacific.
 - 10/1/19: Organizational (**L**: *Kern*)
 - 10/8/19: [The Neural Network Approach to Inverse Problems in Differential Equations](https://arxiv.org/abs/1901.07758) (**L**: *Matt*)
