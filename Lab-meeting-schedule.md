@@ -6,7 +6,7 @@ Struggles and/or research updates:
 - 10/15: (Clara/Gabby)
 - 10/22: (Gilia/Matt)
 - 10/29: (Murillo/Peter)
-- 11/5: (Sohrab/Victoria)
+- 11/5: (Sauhrab/Victoria)
 - 11/12: (Vince/Anastasia)
 
 # Summer 2020
