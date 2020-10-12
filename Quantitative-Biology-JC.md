@@ -19,7 +19,7 @@
 > Science Forum: Addressing selective reporting of experiments through predefined exclusion criteria
 > Have students read this paper before JC and come prepared to talk about how they might use pre-exclusion criteria to determine under which conditions outliers should be rejected from an experiment that they ran or plan to run.  
 
-Quantitative Genetics Chapters:
+Quantitative Genetics Caballero book Chapters:
 - Oct 19 1&2 Continuous Variation, Forces of Change in the Allele Frequencies - Saurabh
 - Oct 26 3 Components of Phenotypic Values and Variances - Murillo
 - Nov 2 4 Inbreeding and Coancestry - Peter
