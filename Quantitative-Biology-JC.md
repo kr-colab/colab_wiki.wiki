@@ -1,17 +1,17 @@
 # Fall 2020
 
 Quantitative Genetics Chapters:
-1 Continuous Variation
-2 Forces of Change in the Allele Frequencies
-3 Components of Phenotypic Values and Variances
-4 Inbreeding and Coancestry
-5 Effective Population Size
-6 Estimation of Genetic Values, Variances and Covariances
-7 Mutation
-8 Consequences of Inbreeding
-9 Artificial Selection
-10 Natural Selection
-11 Genomic Analysis of Quantitative Traits
+- 1 Continuous Variation
+- 2 Forces of Change in the Allele Frequencies
+- 3 Components of Phenotypic Values and Variances
+- 4 Inbreeding and Coancestry
+- 5 Effective Population Size
+- 6 Estimation of Genetic Values, Variances and Covariances
+- 7 Mutation
+- 8 Consequences of Inbreeding
+- 9 Artificial Selection
+- 10 Natural Selection
+- 11 Genomic Analysis of Quantitative Traits
 
 - Oct 12 -- The Genetics Training Grant asks us to do the following RCR Module.
 > Module 4: Sample Size, Outliers, and Exclusion Criteria
