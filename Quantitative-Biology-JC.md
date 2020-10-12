@@ -16,6 +16,8 @@
 > Part 2: 
 >
 > https://elifesciences.org/articles/56626
+-Oct 19
+-Oct 26
 > Science Forum: Addressing selective reporting of experiments through predefined exclusion criteria
 > Have students read this paper before JC and come prepared to talk about how they might use pre-exclusion criteria to determine under which conditions outliers should be rejected from an experiment that they ran or plan to run.  
 
