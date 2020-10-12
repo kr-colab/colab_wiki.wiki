@@ -1,8 +1,8 @@
 # Fall 2020
 
 Quantitative Genetics Chapters:
-- 1&2 Continuous Variation, Forces of Change in the Allele Frequencies - Saurabh
-- 3 Components of Phenotypic Values and Variances - Murillo
+- Oct 19 1&2 Continuous Variation, Forces of Change in the Allele Frequencies - Saurabh
+- Oct 26 3 Components of Phenotypic Values and Variances - Murillo
 - 4 Inbreeding and Coancestry - Peter
 - 5 Effective Population Size - Jeff
 - 6 Estimation of Genetic Values, Variances and Covariances - Clara 
