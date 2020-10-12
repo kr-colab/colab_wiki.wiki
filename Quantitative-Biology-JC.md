@@ -1,17 +1,5 @@
 # Fall 2020
 
-Quantitative Genetics Chapters:
-- Oct 19 1&2 Continuous Variation, Forces of Change in the Allele Frequencies - Saurabh
-- Oct 26 3 Components of Phenotypic Values and Variances - Murillo
-- Nov 2 4 Inbreeding and Coancestry - Peter
-- Nov 9 5 Effective Population Size - Jeff
-- Nov 16 6 Estimation of Genetic Values, Variances and Covariances - Clara 
-- Nov 23 7 Mutation - Vince
-- Nov 30 8 Consequences of Inbreeding - Aiden
-- Dec 7 9 Artificial Selection - Matt
-- Dec 14 10 Natural Selection - Gabby
-- Dec 21 11 Genomic Analysis of Quantitative Traits - Victoria 
-
 - Oct 12 -- The Genetics Training Grant asks us to do the following RCR Module.
 > Module 4: Sample Size, Outliers, and Exclusion Criteria
 >
@@ -28,11 +16,20 @@ Quantitative Genetics Chapters:
 > Part 2: 
 >
 > https://elifesciences.org/articles/56626
--Oct 19
--Oct 26
 > Science Forum: Addressing selective reporting of experiments through predefined exclusion criteria
 > Have students read this paper before JC and come prepared to talk about how they might use pre-exclusion criteria to determine under which conditions outliers should be rejected from an experiment that they ran or plan to run.  
 
+Quantitative Genetics Chapters:
+- Oct 19 1&2 Continuous Variation, Forces of Change in the Allele Frequencies - Saurabh
+- Oct 26 3 Components of Phenotypic Values and Variances - Murillo
+- Nov 2 4 Inbreeding and Coancestry - Peter
+- Nov 9 5 Effective Population Size - Jeff
+- Nov 16 6 Estimation of Genetic Values, Variances and Covariances - Clara 
+- Nov 23 7 Mutation - Vince
+- Nov 30 8 Consequences of Inbreeding - Aiden
+- Dec 7 9 Artificial Selection - Matt
+- Dec 14 10 Natural Selection - Gabby
+- Dec 21 11 Genomic Analysis of Quantitative Traits - Victoria 
 
 
 
