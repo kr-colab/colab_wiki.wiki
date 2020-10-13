@@ -22,11 +22,11 @@
 Quantitative Genetics Caballero book Chapters:
 - Oct 19 1&2 Continuous Variation, Forces of Change in the Allele Frequencies - Saurabh
 - Oct 26 3 Components of Phenotypic Values and Variances - Murillo
-- Nov 2 4 Inbreeding and Coancestry - Peter
+- Nov 2 4 Inbreeding and Coancestry - Aidan
 - Nov 9 5 Effective Population Size - Jeff
 - Nov 16 6 Estimation of Genetic Values, Variances and Covariances - Clara 
 - Nov 23 7 Mutation - Vince
-- Nov 30 8 Consequences of Inbreeding - Aiden
+- Nov 30 8 Consequences of Inbreeding - Peter
 - Dec 7 9 Artificial Selection - Matt
 - Dec 14 10 Natural Selection - Gabby
 - Dec 21 11 Genomic Analysis of Quantitative Traits - Victoria 
