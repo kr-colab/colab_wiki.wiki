@@ -16,7 +16,19 @@ COEVOLUTION OF DEADLY TOXINS AND PREDATOR RESISTANCE: SELF-ASSESSMENT OF RESISTA
 
 [Genetic structure of prey populations underlies the geographic mosaic of arms race coevolution](https://www.biorxiv.org/content/10.1101/585851v1.abstract)
 
+[Sex linkage of the skeletal muscle sodium channel gene (SCN4A) explains apparent deviations from Hardy–Weinberg equilibrium of tetrodotoxin-resistance alleles in garter snakes (Thamnophis sirtalis)](https://www.nature.com/articles/s41437-020-0300-5)
 
+[The skin microbiome facilitates adaptive tetrodotoxin production in poisonous newts](https://elifesciences.org/articles/53898)
+
+[The geographic mosaic of arms race coevolution is closely matched to prey population structure](https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.184)
+
+[The geographic mosaic in parallel: Matching patterns of newt tetrodotoxin levels and snake resistance in multiple predator–prey pairs](https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/1365-2656.13212)
+
+Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter snakes after consumption of rough-skinned newts
+
+** [Patterns, Process, and the Parable of the Coffeepot Incident: Arms Races Between Newts and Snakes from Landscapes to Molecules](https://nescent.org/media/NABT2010/pdf/Brodie.pdf)
+
+[Newts are Toxic, but They were Pressured into it: Butch Brodie’s Studies of Co-Evolutionary Arms Races](https://www.tandfonline.com/doi/abs/10.1080/03721426.2013.10887186)
 
 Malaria Related Papers:
 
