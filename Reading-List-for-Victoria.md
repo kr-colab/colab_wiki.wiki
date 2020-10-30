@@ -1,3 +1,23 @@
+Newt and Snake Papers:
+
+[THE EVOLUTIONARY RESPONSE OF PREDATORS TO DANGEROUS PREY:](https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.0014-3820.2002.tb00132.x)
+
+[Parallel Arms Races between Garter Snakes and Newts Involving Tetrodotoxin as the Phenotypic Interface of Coevolution](https://link.springer.com/article/10.1007/s10886-005-1345-x)
+
+[A Resistant Predator and Its Toxic Prey: Persistence of Newt Toxin Leads to Poisonous (Not Venomous) Snakes](https://link.springer.com/article/10.1023/B:JOEC.0000045585.77875.09)
+
+COEVOLUTION OF DEADLY TOXINS AND PREDATOR RESISTANCE: SELF-ASSESSMENT OF RESISTANCE BY GARTER SNAKES LEADS TO BEHAVIORAL REJECTION OF TOXIC NEWT PREY - see if at library 
+
+[Evolutionary Response of Predators to Dangerous Prey: Reduction of Toxicity of Newts and Resistance of Garter Snakes in Island Populations](https://www.jstor.org/stable/2409496?seq=1#metadata_info_tab_contents)
+
+[Reciprocal Selection at the Phenotypic Interface of Coevolution1 ](https://academic.oup.com/icb/article/43/3/408/623047)
+
+[Tetrodotoxin affects survival probability of rough-skinned newts (Taricha granulosa) faced with TTX-resistant garter snake predators (Thamnophis sirtalis)](https://link.springer.com/article/10.1007/s00049-010-0057-z)
+
+[Genetic structure of prey populations underlies the geographic mosaic of arms race coevolution](https://www.biorxiv.org/content/10.1101/585851v1.abstract)
+
+
+
 Malaria Related Papers:
 
 *[Plasmodium Genomics and Genetics: New Insights into Malaria Pathogenesis, Drug Resistance, Epidemiology, and Evolution](https://cmr.asm.org/content/32/4/e00019-19.abstract)
