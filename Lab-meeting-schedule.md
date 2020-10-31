@@ -7,7 +7,8 @@ Struggles and/or research updates:
 - 10/22: (Gilia/Matt)
 - 10/29: (Murillo/Peter)
 - 11/5: (Saurabh/Victoria)
-- 11/12: (Vince/Anastasia)
+- 11/12: Chris Smith (CU Boulder)
+- 11/19: (Vince/Anastasia)
 
 # Summer 2020
 
