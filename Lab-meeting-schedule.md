@@ -7,7 +7,7 @@ Struggles and/or research updates:
 - 10/22: (Gilia/Matt)
 - 10/29: (Murillo/Peter)
 - 11/5: (Saurabh/Victoria)
-- 11/12: Chris Smith ([website](https://www.colorado.edu/certificate/iqbiology/chris-smith))
+- 11/12: Chris Smith- "Challenges and successes from using whole genome sequencing data with approximate Bayesian computation" ([website](https://www.colorado.edu/certificate/iqbiology/chris-smith))
 - 11/19: (Vince/Anastasia)
 
 # Summer 2020
