@@ -65,6 +65,12 @@ The Coevolving Web of Life
 [Dos and don’ts of testing the geographic mosaic theory of coevolution](https://www.nature.com/articles/6800949)
 - Very interesting review on the Geographic Mosaic of Coevolution (a book I am SLOWLY reading...) outlining how to **correctly** interpret and design results/experiments pertaining to coevolution. This paper brings up good points about not jumping to conclusions, while discussing the gathering of data that support the coevolution hypothesis. The authors go into length discussing hot and cold spots, selection mosaics and trait remixing. There are some helpful figures, but the most helpful thing that came from this paper was my discussion with Peter about what a selection mosaic is (sill a bit confused on how it would look in life/ and in my simulation). Seems like it selection that carries, while having different rules in different areas. There are some papers that I might want to read from this paper.
 
+**Peter's Papers**
+
+[Parallel Adaptation: One or Many Waves of Advance of an Advantageous Allele?](https://www.researchgate.net/publication/45366250_Parallel_Adaptation_One_or_Many_Waves_of_Advance_of_an_Advantageous_Allele)
+
+[The Role of Standing Variation in Geographic Convergent Adaptation*](https://pubmed.ncbi.nlm.nih.gov/26656217/)
+
 **Papers:**
 
 [An individual-based model for the eco-evolutionary emergence of bipartite interaction networks](https://onlinelibrary.wiley.com/doi/abs/10.1111/ele.13592?af=R)
