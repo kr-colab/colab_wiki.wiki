@@ -1,4 +1,4 @@
-Newt and Snake Papers:
+**Newt and Snake Papers:**
 
 [THE EVOLUTIONARY RESPONSE OF PREDATORS TO DANGEROUS PREY:](https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.0014-3820.2002.tb00132.x)
 
@@ -26,11 +26,12 @@ COEVOLUTION OF DEADLY TOXINS AND PREDATOR RESISTANCE: SELF-ASSESSMENT OF RESISTA
 
 Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter snakes after consumption of rough-skinned newts
 
-** [Patterns, Process, and the Parable of the Coffeepot Incident: Arms Races Between Newts and Snakes from Landscapes to Molecules](https://nescent.org/media/NABT2010/pdf/Brodie.pdf)
+[Patterns, Process, and the Parable of the Coffeepot Incident: Arms Races Between Newts and Snakes from Landscapes to Molecules](https://nescent.org/media/NABT2010/pdf/Brodie.pdf)
+-This is a GREAT book chapter that describes how snakes and newts interact. It's almost a collection of the history of this interaction told from a personal view point of Brodie III. It describes how snakes eat the newts and how selection could work on this system (which is their behavioral interaction). An interesting part of this chapter is how the snake is the co-evolutionary winner (there was no area where the newt was more toxic than the snakes), this might be due to the mutations that make the snake resistant. Simulation idea: make the snakes move to less poison newt area?  
 
 [Newts are Toxic, but They were Pressured into it: Butch Brodie’s Studies of Co-Evolutionary Arms Races](https://www.tandfonline.com/doi/abs/10.1080/03721426.2013.10887186)
 
-Malaria Related Papers:
+**Malaria Related Papers:**
 
 *[Plasmodium Genomics and Genetics: New Insights into Malaria Pathogenesis, Drug Resistance, Epidemiology, and Evolution](https://cmr.asm.org/content/32/4/e00019-19.abstract)
 
@@ -51,7 +52,7 @@ Malaria Related Papers:
 
 * [Three hallmarks of malaria-induced selection in human genomes](https://www.biorxiv.org/content/10.1101/2020.07.07.170092v1.full)
 
-More coevolution paper suggestions:
+**More coevolution paper suggestions:**
 https://scholar.google.com/scholar?cites=16260207723551910615&as_sdt=5,38&sciodt=0,38&hl=en
 
 The Coevolving Web of Life
@@ -61,7 +62,7 @@ The Coevolving Web of Life
 
 - I am curious on how different interactions shape species diversity.
 
-Papers:
+**Papers:**
 
 [An individual-based model for the eco-evolutionary emergence of bipartite interaction networks](https://onlinelibrary.wiley.com/doi/abs/10.1111/ele.13592?af=R)
 - Authors did individual-based simulations of mutualist and antagonist interactions, and found that these interactions have an effect on diversity, network structure and phylogenetic signal. Antagonist interactions increase diversity, decreased nestedness (specialist species working with general species) and had an increase in Phylogenetic signal (similar divergence branches in co-evolving species). Mutualist interactions had decreased diversity, increase nestedness and a decrease in phylogenetic signal (because they have some species that interact with many other species). Really cool experiment that can be improved on (like having changing population size and more geographical processes and simultaneous effects of different interaction types).
@@ -152,7 +153,7 @@ Multiple reciprocal adaptations and rapid genetic change upon experimental coevo
 Statistical properties of polymorphism in host-parasite genetics
 - paper about polymorphisms with strange looking statistical data and interesting time lag data. It would be interesting to look into the different levels of diversity between the populations when models have selection, mutation & drift or just under a neutral model. How is polymorphism measured? in a real population or a simulated one? 
 
-other papers about modeling and simulations that might be worth looking in to
+**other papers about modeling and simulations that might be worth looking in to**
 *Apanius et al. 1997
 
 *Holland 1975
@@ -174,10 +175,10 @@ Hamilton et al. 1990;
 Gandon et al. 1998).
 Haraguchi & Sasaki (1996)
 
-Interesting Places to find more readings:
+**Interesting Places to find more readings:**
 https://mast.queensu.ca/~tday/pub.html
 
-Cool Ideas found in this review:
+**Cool Ideas found in this review:**
 https://www.sciencedirect.com/science/article/pii/S0370157319302583
 
 modeling paper about population structure M. Dickison, S. Havlin, H.E. Stanley, Epidemics on interconnected networks, Phys. Rev. E 85 (2012) 066109.
