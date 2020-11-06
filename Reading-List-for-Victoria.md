@@ -88,6 +88,9 @@ Multiple reciprocal adaptations and rapid genetic change upon experimental coevo
 [A Call to Arms: Coevolution of Animal Viruses and Host Innate Immune Responses ](https://pubmed.ncbi.nlm.nih.gov/17467114/)
 - Discusses a molecular arms race involving the innate immune response and RNAi pathway.
 
+[Host-pathogen coevolution increases genetic variation in susceptibility to infection](https://elifesciences.org/articles/46440)
+- This paper was presented in journal club! I thought it was going to be a coevolution experiment where they were letting flies and the pathogen coevolve then test diversity, but it was more about looking at genetic variation of a species that has been known as coevolved. They found that that flies that had coevolved with their viruses had more variation in their susceptibility. They also looked at the genetic architecture and found more major effect genes.
+
 [The phage-host arms race: Shaping the evolution of microbes](https://pubmed.ncbi.nlm.nih.gov/20979102/)
 - Phage and bacteria interactions, both red queen and arms race, and the impacts of these interactions on a global scale. Review on the three main types of defense that bacteria have against phages.
 
