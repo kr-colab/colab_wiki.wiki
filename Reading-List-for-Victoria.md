@@ -71,7 +71,7 @@ The Coevolving Web of Life
 - This paper discusses how multiple adaptations move in space (has a picture that reminds me how of bread molds) and connects the idea of soft sweeps. It shows the math about the mutation densities, but keeps the wave speed constant. I really like the simulation figures and the description of what happens when the mutation waves meet.
 
 [The Role of Standing Variation in Geographic Convergent Adaptation*](https://pubmed.ncbi.nlm.nih.gov/26656217/)
-- 
+- This is sort-of a follow up pater to parallel adaption (which I accidentally read first...). This paper talks about how there can be different responses to shares selection papers and what happens when those responses meet up. They explored how some alleles have a negative pleiotropic effect and what the consequences of that effect are. They then look at how their results compare to malaria, this might be a helpful example of how to relate simulation work to real examples.
 
 **Papers:**
 
