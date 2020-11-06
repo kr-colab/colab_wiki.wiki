@@ -1,5 +1,8 @@
 **Newt and Snake Papers:**
 
+[Phenotypic Mismatches Reveal Escape from Arms-Race Coevolution](https://journals.plos.org/plosbiology/article/related?id=10.1371/journal.pbio.0060060)
+- This paper is a huge ecology co-evolution natural variation experiment. The collected newts and snakes and measured their poison and resistance (of a toxin) and found that there where areas that matched and mismatched in phenotype matching. This experiment makes me want to do a phenotype matching simulation, where there is a selection mosaic and reciprocal selection interactions. It reminds me of local adaptation that has become maladaptive.
+
 [THE EVOLUTIONARY RESPONSE OF PREDATORS TO DANGEROUS PREY:](https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.0014-3820.2002.tb00132.x)
 
 [Parallel Arms Races between Garter Snakes and Newts Involving Tetrodotoxin as the Phenotypic Interface of Coevolution](https://link.springer.com/article/10.1007/s10886-005-1345-x)
