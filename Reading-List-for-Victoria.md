@@ -190,3 +190,8 @@ paper is a recent coevolution experiment https://www.pnas.org/content/pnas/116/3
 - highlights that qtr are not studied -> referenced this paper https://esj-journals.onlinelibrary.wiley.com/doi/pdf/10.1002/1438-390X.12022
 
  https://www.sciencedirect.com/science/article/pii/S016953472030029X
+
+**Ethics:**
+
+[Addressing selective reporting of experiments through predefined exclusion criteria](https://elifesciences.org/articles/56626)
+- We read and discussed this paper in journal club. We talked about hypothesis testing (also discussed p-hacking) and how it compares to exploratory experiments, which is weird to set a criteria on experiments that you don't really know the answers to. It is a good idea to write down some expectations before running the experiment. I wish there were ethics papers on computation/simulation research. 
