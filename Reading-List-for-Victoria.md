@@ -68,8 +68,10 @@ The Coevolving Web of Life
 **Peter's Papers**
 
 [Parallel Adaptation: One or Many Waves of Advance of an Advantageous Allele?](https://www.researchgate.net/publication/45366250_Parallel_Adaptation_One_or_Many_Waves_of_Advance_of_an_Advantageous_Allele)
+- This paper discusses how multiple adaptations move in space (has a picture that reminds me how of bread molds) and connects the idea of soft sweeps. It shows the math about the mutation densities, but keeps the wave speed constant. I really like the simulation figures and the description of what happens when the mutation waves meet.
 
 [The Role of Standing Variation in Geographic Convergent Adaptation*](https://pubmed.ncbi.nlm.nih.gov/26656217/)
+- 
 
 **Papers:**
 
