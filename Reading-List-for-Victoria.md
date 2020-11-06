@@ -146,6 +146,9 @@ Multiple reciprocal adaptations and rapid genetic change upon experimental coevo
 [Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
 - This paper connected compartmental epidemic equations (i.e. SIR) to coalescent models. The authors of this paper outlined methods for modeling disease epidemic from viral sequences ("can be used to estimate epidemiological and demographic parameters directly from viral sequence data.") They do state that more can be added to these equations (might be difficult) to make the model better. Downside of this model is that you need to know a lot about the epidemic. -this might be really useful when using covid data, if there was metadata...
    
+[Coevolution spreading in complex networks](https://www.sciencedirect.com/science/article/abs/pii/S0370157319302583)
+- This is a physics paper that discusses complex networks. It contains a lot of math that I don't understand, but the ideas about complex networks are cool.
+
 *[Detecting the macroevolutionary signal of species interactions](https://onlinelibrary.wiley.com/doi/full/10.1111/jeb.13477)
 
 *[Phylodynamics of Infectious Disease Epidemics](https://www.genetics.org/content/183/4/1421.short)
