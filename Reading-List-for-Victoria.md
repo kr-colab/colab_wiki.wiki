@@ -27,7 +27,7 @@ COEVOLUTION OF DEADLY TOXINS AND PREDATOR RESISTANCE: SELF-ASSESSMENT OF RESISTA
 
 [The geographic mosaic in parallel: Matching patterns of newt tetrodotoxin levels and snake resistance in multiple predator–prey pairs](https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/1365-2656.13212)
 
-Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter snakes after consumption of rough-skinned newts
+Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter snakes after consumption of rough-skinned newts 
 
 [Patterns, Process, and the Parable of the Coffeepot Incident: Arms Races Between Newts and Snakes from Landscapes to Molecules](https://nescent.org/media/NABT2010/pdf/Brodie.pdf)
 - This is a GREAT book chapter that describes how snakes and newts interact. It's almost a collection of the history of this interaction told from a personal view point of Brodie III. It describes how snakes eat the newts and how selection could work on this system (which is their behavioral interaction). An interesting part of this chapter is how the snake is the co-evolutionary winner (there was no area where the newt was more toxic than the snakes), this might be due to the mutations that make the snake resistant. Simulation idea: make the snakes move to less poison newt area?  
