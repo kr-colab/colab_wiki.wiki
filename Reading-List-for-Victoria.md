@@ -16,6 +16,7 @@ COEVOLUTION OF DEADLY TOXINS AND PREDATOR RESISTANCE: SELF-ASSESSMENT OF RESISTA
 [Reciprocal Selection at the Phenotypic Interface of Coevolution1 ](https://academic.oup.com/icb/article/43/3/408/623047)
 
 [Tetrodotoxin affects survival probability of rough-skinned newts (Taricha granulosa) faced with TTX-resistant garter snake predators (Thamnophis sirtalis)](https://link.springer.com/article/10.1007/s00049-010-0057-z)
+- This paper talked about the life-dinner principle (where fitness consequences are worse for the prey) in order to examine how prey gain the ability to poison predators. They looked into the survivability of prey with more poison and quantified it. They feed newts to snakes and saw which ones survived and newts with more poison survived and dives the escalation of toxin.
 
 [Genetic structure of prey populations underlies the geographic mosaic of arms race coevolution](https://www.biorxiv.org/content/10.1101/585851v1.abstract)
 
