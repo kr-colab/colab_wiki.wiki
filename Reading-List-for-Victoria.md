@@ -23,6 +23,7 @@ COEVOLUTION OF DEADLY TOXINS AND PREDATOR RESISTANCE: SELF-ASSESSMENT OF RESISTA
 [Sex linkage of the skeletal muscle sodium channel gene (SCN4A) explains apparent deviations from Hardy–Weinberg equilibrium of tetrodotoxin-resistance alleles in garter snakes (Thamnophis sirtalis)](https://www.nature.com/articles/s41437-020-0300-5)
 
 [The skin microbiome facilitates adaptive tetrodotoxin production in poisonous newts](https://elifesciences.org/articles/53898)
+- This article introduces ideas about why the newts are toxic, spoiler they have bacteria that produce the toxin. It also gives a good definition of the chemistry behind how the toxin works. The found some symbiotic bacteria that could produce TTX and that newts have genes similar to snake which allows then to proceed the toxin (not the same genes as snakes, but the same resistance). They didn't get too many new results, but sate that interactions are very complex. I wonder if its difficult to increase toxicity and have a symbiotic relationship with the bacteria? Did this happen at the same time? What kind of Genetic Architecture do these genes have?
 
 [The geographic mosaic of arms race coevolution is closely matched to prey population structure](https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.184)
 
