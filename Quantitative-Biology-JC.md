@@ -27,9 +27,9 @@ Quantitative Genetics Caballero book Chapters:
 - Nov 16 6 Estimation of Genetic Values, Variances and Covariances - Clara 
 - Nov 23 7 Mutation - Vince
 - Nov 30 8 Consequences of Inbreeding - Peter
-- Dec 7 9 Artificial Selection - Matt
-- Dec 14 10 Natural Selection - Gabby
-- Dec 21 11 Genomic Analysis of Quantitative Traits - Victoria 
+- Dec 14 9 Artificial Selection - Matt
+- Dec 21 10 Natural Selection - Whole lab
+- Dec 28 11 Genomic Analysis of Quantitative Traits - Whole lab 
 
 
 
