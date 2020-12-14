@@ -13,7 +13,6 @@ COEVOLUTION OF DEADLY TOXINS AND PREDATOR RESISTANCE: SELF-ASSESSMENT OF RESISTA
 
 [Evolutionary Response of Predators to Dangerous Prey: Reduction of Toxicity of Newts and Resistance of Garter Snakes in Island Populations](https://www.jstor.org/stable/2409496?seq=1#metadata_info_tab_contents)
 
-[Reciprocal Selection at the Phenotypic Interface of Coevolution1 ](https://academic.oup.com/icb/article/43/3/408/623047)
 
 [Tetrodotoxin affects survival probability of rough-skinned newts (Taricha granulosa) faced with TTX-resistant garter snake predators (Thamnophis sirtalis)](https://link.springer.com/article/10.1007/s00049-010-0057-z)
 - This paper talked about the life-dinner principle (where fitness consequences are worse for the prey) in order to examine how prey gain the ability to poison predators. They looked into the survivability of prey with more poison and quantified it. They feed newts to snakes and saw which ones survived and newts with more poison survived and dives the escalation of toxin.
@@ -46,6 +45,8 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 
 **Theory Based Papers:**
 
+[Reciprocal Selection at the Phenotypic Interface of Coevolution1 ](https://academic.oup.com/icb/article/43/3/408/623047)
+- This was a theory paper that used Newts and Snakes as an example of how coevolutionary interactions can change phenotypes of the species involved in the interaction. It has equations that describe the strength of selection in a population undergoing coevolution. There are also some three-d figures that show the the range of toxin/resistance expected when Newts and Snakes are interacting. I might be able to build off this example by add in spatial structure.  
 
 
 **Malaria Related Papers:**
