@@ -28,8 +28,8 @@ Quantitative Genetics Caballero book Chapters:
 - Nov 23 7 Mutation - Vince
 - Nov 30 8 Consequences of Inbreeding - Peter
 - Dec 14 9 Artificial Selection - Matt
-- Dec 21 10 Natural Selection - Whole lab
-- Dec 28 11 Genomic Analysis of Quantitative Traits - Whole lab 
+- Dec 21 10 Natural Selection - Gabby Whole lab?
+- Dec 28 11 Genomic Analysis of Quantitative Traits - Victoria Whole lab? 
 
 
 
