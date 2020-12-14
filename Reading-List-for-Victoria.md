@@ -6,6 +6,7 @@
 [THE EVOLUTIONARY RESPONSE OF PREDATORS TO DANGEROUS PREY:](https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.0014-3820.2002.tb00132.x)
 
 [Parallel Arms Races between Garter Snakes and Newts Involving Tetrodotoxin as the Phenotypic Interface of Coevolution](https://link.springer.com/article/10.1007/s10886-005-1345-x)
+- This paper was a bit tricky for me because I keep forgetting the scientific names of the newt and the snake... However, this article talks about a similar phenotype change that occurs in sister species of the "original" garter snake and the "original" newt. This paper goes on to explain the similarities between this new interaction to the old interaction. It proposes reasons for seeing similar coevolutnagry escalation are from the interaction of newts and snakes, but because these interactions are occurring in a different area they might be occurring at the same time as the other newts and snakes. The look at ecological and phylogenetic info and determined that evolution is occurring at the same time, thus is parallel.   
 
 [A Resistant Predator and Its Toxic Prey: Persistence of Newt Toxin Leads to Poisonous (Not Venomous) Snakes](https://link.springer.com/article/10.1023/B:JOEC.0000045585.77875.09)
 
