@@ -38,6 +38,11 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 
 **Machine Learning:**
 
+[Detecting adaptive introgression in human evolution using convolutional neural networks](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
+
+[Predicting the Landscape of Recombination Using Deep Learning ](https://academic.oup.com/mbe/article/37/6/1790/5741419)
+
+[Supervised Machine Learning for Population Genetics: A New Paradigm](https://www.sciencedirect.com/science/article/pii/S0168952517302251)
 
 **Theory Based Papers:**
 
