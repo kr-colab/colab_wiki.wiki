@@ -49,6 +49,8 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 [Reciprocal Selection at the Phenotypic Interface of Coevolution1 ](https://academic.oup.com/icb/article/43/3/408/623047)
 - This was a theory paper that used Newts and Snakes as an example of how coevolutionary interactions can change phenotypes of the species involved in the interaction. It has equations that describe the strength of selection in a population undergoing coevolution. There are also some three-d figures that show the the range of toxin/resistance expected when Newts and Snakes are interacting. I might be able to build off this example by add in spatial structure.  
 
+[Gene Flow and Selection in a Cline](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1213045/)
+_ This is a modeling paper from the 70s that describes how gene flow and natural selection works when there is spatial variation. They also discuss barriers and how they might impact a population. Something I was confused by was characteristic length, because this had to do with the pattern of spatial variation and might be importing on the spatial aspect of my project. This paper made me think of local adaptation with out using the term local adaptation. The conclusions are helpful, but does cline really mean? Cline meant that there was a change in selection across space, is it the same in this paper? 
 
 **Malaria Related Papers:**
 
