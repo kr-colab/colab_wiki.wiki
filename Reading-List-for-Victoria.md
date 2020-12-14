@@ -39,6 +39,7 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 **Machine Learning:**
 
 [Detecting adaptive introgression in human evolution using convolutional neural networks](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
+- Peters suggestion for methods discussing machine learning. I enjoyed this paper, but I probably need to look at it again once I try to use ML. This paper uses simulations of adaptive introgression to train a neural network, then does other simulations to test it. This paper demonstrated the use of neural networks in identifying adaptive introgression in human populations. There are also of fine tuning that I did not understand, hopefully by working through this I will understand it a bit more. Some questions that came up when reading this paper: Can I identify some aspect of coevolution (involving spatial structure) for my aim? This leads to other question like would/could I use real data or would it all be simulations? What type of data is important and how much of it does one need? 
 
 [Predicting the Landscape of Recombination Using Deep Learning ](https://academic.oup.com/mbe/article/37/6/1790/5741419)
 
