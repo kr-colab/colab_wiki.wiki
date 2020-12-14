@@ -36,6 +36,13 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 
 [Newts are Toxic, but They were Pressured into it: Butch Brodie’s Studies of Co-Evolutionary Arms Races](https://www.tandfonline.com/doi/abs/10.1080/03721426.2013.10887186)
 
+**Machine Learning:**
+
+
+**Theory Based Papers:**
+
+
+
 **Malaria Related Papers:**
 
 *[Plasmodium Genomics and Genetics: New Insights into Malaria Pathogenesis, Drug Resistance, Epidemiology, and Evolution](https://cmr.asm.org/content/32/4/e00019-19.abstract)
