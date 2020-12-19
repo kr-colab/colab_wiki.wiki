@@ -18,7 +18,6 @@ COEVOLUTION OF DEADLY TOXINS AND PREDATOR RESISTANCE: SELF-ASSESSMENT OF RESISTA
 [Tetrodotoxin affects survival probability of rough-skinned newts (Taricha granulosa) faced with TTX-resistant garter snake predators (Thamnophis sirtalis)](https://link.springer.com/article/10.1007/s00049-010-0057-z)
 - This paper talked about the life-dinner principle (where fitness consequences are worse for the prey) in order to examine how prey gain the ability to poison predators. They looked into the survivability of prey with more poison and quantified it. They feed newts to snakes and saw which ones survived and newts with more poison survived and dives the escalation of toxin.
 
-[Genetic structure of prey populations underlies the geographic mosaic of arms race coevolution](https://onlinelibrary.wiley.com/doi/10.1002/evl3.184)
 
 [Sex linkage of the skeletal muscle sodium channel gene (SCN4A) explains apparent deviations from Hardy–Weinberg equilibrium of tetrodotoxin-resistance alleles in garter snakes (Thamnophis sirtalis)](https://www.nature.com/articles/s41437-020-0300-5)
 
@@ -26,6 +25,7 @@ COEVOLUTION OF DEADLY TOXINS AND PREDATOR RESISTANCE: SELF-ASSESSMENT OF RESISTA
 - This article introduces ideas about why the newts are toxic, spoiler they have bacteria that produce the toxin. It also gives a good definition of the chemistry behind how the toxin works. The found some symbiotic bacteria that could produce TTX and that newts have genes similar to snake which allows then to proceed the toxin (not the same genes as snakes, but the same resistance). They didn't get too many new results, but sate that interactions are very complex. I wonder if its difficult to increase toxicity and have a symbiotic relationship with the bacteria? Did this happen at the same time? What kind of Genetic Architecture do these genes have?
 
 [The geographic mosaic of arms race coevolution is closely matched to prey population structure](https://onlinelibrary.wiley.com/doi/full/10.1002/evl3.184)
+[Genetic structure of prey populations underlies the geographic mosaic of arms race coevolution](https://onlinelibrary.wiley.com/doi/10.1002/evl3.184) (the preprint LOL different names nut is the same paper)
 
 [The geographic mosaic in parallel: Matching patterns of newt tetrodotoxin levels and snake resistance in multiple predator–prey pairs](https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/1365-2656.13212)
 
