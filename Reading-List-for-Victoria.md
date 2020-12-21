@@ -1,4 +1,4 @@
-**Newt and Snake Papers:**
+# **Newt and Snake Papers:**
 
 [Phenotypic Mismatches Reveal Escape from Arms-Race Coevolution](https://journals.plos.org/plosbiology/article/related?id=10.1371/journal.pbio.0060060)
 - This paper is a huge ecology co-evolution natural variation experiment. The collected newts and snakes and measured their poison and resistance (of a toxin) and found that there where areas that matched and mismatched in phenotype matching. This experiment makes me want to do a phenotype matching simulation, where there is a selection mosaic and reciprocal selection interactions. It reminds me of local adaptation that has become maladaptive.
@@ -38,7 +38,7 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 
 [Newts are Toxic, but They were Pressured into it: Butch Brodie’s Studies of Co-Evolutionary Arms Races](https://www.tandfonline.com/doi/abs/10.1080/03721426.2013.10887186)
 
-**Machine Learning:**
+# **Machine Learning:**
 
 [Detecting adaptive introgression in human evolution using convolutional neural networks](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
 - Peters suggestion for methods discussing machine learning. I enjoyed this paper, but I probably need to look at it again once I try to use ML. This paper uses simulations of adaptive introgression to train a neural network, then does other simulations to test it. This paper demonstrated the use of neural networks in identifying adaptive introgression in human populations. There are also of fine tuning that I did not understand, hopefully by working through this I will understand it a bit more. Some questions that came up when reading this paper: Can I identify some aspect of coevolution (involving spatial structure) for my aim? This leads to other question like would/could I use real data or would it all be simulations? What type of data is important and how much of it does one need? 
@@ -48,7 +48,7 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 
 [Supervised Machine Learning for Population Genetics: A New Paradigm](https://www.sciencedirect.com/science/article/pii/S0168952517302251)
 
-**Theory Based Papers:**
+# **Theory Based Papers:**
 
 [Reciprocal Selection at the Phenotypic Interface of Coevolution1 ](https://academic.oup.com/icb/article/43/3/408/623047)
 - This was a theory paper that used Newts and Snakes as an example of how coevolutionary interactions can change phenotypes of the species involved in the interaction. It has equations that describe the strength of selection in a population undergoing coevolution. There are also some three-d figures that show the the range of toxin/resistance expected when Newts and Snakes are interacting. I might be able to build off this example by add in spatial structure.  
@@ -56,7 +56,7 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 [Gene Flow and Selection in a Cline](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1213045/)
 _ This is a modeling paper from the 70s that describes how gene flow and natural selection works when there is spatial variation. They also discuss barriers and how they might impact a population. Something I was confused by was characteristic length, because this had to do with the pattern of spatial variation and might be importing on the spatial aspect of my project. This paper made me think of local adaptation with out using the term local adaptation. The conclusions are helpful, but does cline really mean? Cline meant that there was a change in selection across space, is it the same in this paper? 
 
-**Malaria Related Papers:**
+# **Malaria Related Papers:**
 
 *[Plasmodium Genomics and Genetics: New Insights into Malaria Pathogenesis, Drug Resistance, Epidemiology, and Evolution](https://cmr.asm.org/content/32/4/e00019-19.abstract)
 
@@ -77,7 +77,7 @@ _ This is a modeling paper from the 70s that describes how gene flow and natural
 
 * [Three hallmarks of malaria-induced selection in human genomes](https://www.biorxiv.org/content/10.1101/2020.07.07.170092v1.full)
 
-**More coevolution paper suggestions:**
+# **More coevolution paper suggestions:**
 https://scholar.google.com/scholar?cites=16260207723551910615&as_sdt=5,38&sciodt=0,38&hl=en
 
 The Coevolving Web of Life
@@ -90,7 +90,7 @@ The Coevolving Web of Life
 [Dos and don’ts of testing the geographic mosaic theory of coevolution](https://www.nature.com/articles/6800949)
 - Very interesting review on the Geographic Mosaic of Coevolution (a book I am SLOWLY reading...) outlining how to **correctly** interpret and design results/experiments pertaining to coevolution. This paper brings up good points about not jumping to conclusions, while discussing the gathering of data that support the coevolution hypothesis. The authors go into length discussing hot and cold spots, selection mosaics and trait remixing. There are some helpful figures, but the most helpful thing that came from this paper was my discussion with Peter about what a selection mosaic is (sill a bit confused on how it would look in life/ and in my simulation). Seems like it selection that carries, while having different rules in different areas. There are some papers that I might want to read from this paper.
 
-**Peter's Papers**
+# **Peter's Papers**
 
 [Parallel Adaptation: One or Many Waves of Advance of an Advantageous Allele?](https://www.researchgate.net/publication/45366250_Parallel_Adaptation_One_or_Many_Waves_of_Advance_of_an_Advantageous_Allele)
 - This paper discusses how multiple adaptations move in space (has a picture that reminds me how of bread molds) and connects the idea of soft sweeps. It shows the math about the mutation densities, but keeps the wave speed constant. I really like the simulation figures and the description of what happens when the mutation waves meet.
@@ -98,7 +98,7 @@ The Coevolving Web of Life
 [The Role of Standing Variation in Geographic Convergent Adaptation*](https://pubmed.ncbi.nlm.nih.gov/26656217/)
 - This is sort-of a follow up pater to parallel adaption (which I accidentally read first...). This paper talks about how there can be different responses to shares selection papers and what happens when those responses meet up. They explored how some alleles have a negative pleiotropic effect and what the consequences of that effect are. They then look at how their results compare to malaria, this might be a helpful example of how to relate simulation work to real examples.
 
-**Papers:**
+# **Papers:**
 
 [An individual-based model for the eco-evolutionary emergence of bipartite interaction networks](https://onlinelibrary.wiley.com/doi/abs/10.1111/ele.13592?af=R)
 - Authors did individual-based simulations of mutualist and antagonist interactions, and found that these interactions have an effect on diversity, network structure and phylogenetic signal. Antagonist interactions increase diversity, decreased nestedness (specialist species working with general species) and had an increase in Phylogenetic signal (similar divergence branches in co-evolving species). Mutualist interactions had decreased diversity, increase nestedness and a decrease in phylogenetic signal (because they have some species that interact with many other species). Really cool experiment that can be improved on (like having changing population size and more geographical processes and simultaneous effects of different interaction types).
@@ -230,7 +230,7 @@ paper is a recent coevolution experiment https://www.pnas.org/content/pnas/116/3
 
  https://www.sciencedirect.com/science/article/pii/S016953472030029X
 
-**Ethics:**
+# **Ethics:**
 
 [Addressing selective reporting of experiments through predefined exclusion criteria](https://elifesciences.org/articles/56626)
 - We read and discussed this paper in journal club. We talked about hypothesis testing (also discussed p-hacking) and how it compares to exploratory experiments, which is weird to set a criteria on experiments that you don't really know the answers to. It is a good idea to write down some expectations before running the experiment. I wish there were ethics papers on computation/simulation research. 
