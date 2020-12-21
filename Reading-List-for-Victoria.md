@@ -28,6 +28,7 @@ COEVOLUTION OF DEADLY TOXINS AND PREDATOR RESISTANCE: SELF-ASSESSMENT OF RESISTA
 [Genetic structure of prey populations underlies the geographic mosaic of arms race coevolution](https://onlinelibrary.wiley.com/doi/10.1002/evl3.184) (the preprint LOL different names nut is the same paper)
 
 [The geographic mosaic in parallel: Matching patterns of newt tetrodotoxin levels and snake resistance in multiple predator–prey pairs](https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/1365-2656.13212)
+- A new paper that came out in 2020 that talks about coevolution occurring in similar species (newt and snake) in the Serbia Nevada. They have discovered another toxin arms race that is following a similar pattern to the other newt and snake (some places the phenotypes are matching in others the snakes are so resistance that they can eat any newt). However, there is some elevation correlation that they discuss (which I wonder if that exists in the other species, or has something to do with the environment). And there was always a newt and snake pair that was found that the snake could not eat the newt (i.e. the could be reciprocal selection occurring) 
 
 Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter snakes after consumption of rough-skinned newts 
 
