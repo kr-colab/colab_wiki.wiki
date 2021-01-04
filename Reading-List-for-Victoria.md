@@ -53,6 +53,7 @@ Local migration promotes competitive restraint in a host–pathogen ‘tragedy o
 - This article predicts recombination rate with machine learning, by creating a deep learning method (ReLERNN). It was a method paper that compared this new deep learning method to other methods that use log likelihood calculations. The took in genotype alignments and allele frequencies to predict recombination rates (good diagram of what happened in the training process). It might be a good paper to look into the method a bit more to see if I can apply deep learning to my project. 
 
 [Supervised Machine Learning for Population Genetics: A New Paradigm](https://www.sciencedirect.com/science/article/pii/S0168952517302251)
+- Super cool and easy to read paper that makes me think all of my problems can be solved by machine learning. On more realistic side it gives good examples of where machine learning had been successfully implemented in population genetics. This article states and explains the benefit of using machine learning techniques versus other statistical methods. Specifically, discussion how results from simulations can be used to make inferences on empirical data. 
 
 # **Theory Based Papers:**
 
