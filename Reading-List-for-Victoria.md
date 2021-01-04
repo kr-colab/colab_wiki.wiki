@@ -78,6 +78,7 @@ _ This is a modeling paper from the 70s that describes how gene flow and natural
 *[Insecticide resistance and malaria control: A genetics-epidemiology modeling approach](https://www.sciencedirect.com/science/article/abs/pii/S0025556420300584)
 
 *[Hijacking Malaria Simulators with Probabilistic Programming](https://arxiv.org/abs/1905.12432)
+- This paper sounded really cool, but was not what I was expecting. They use the random number generator to manipulate simulations while tracking these changes. They implement their manipulated random number generator on Malaria simulators to make a probabilistic generative model. It seems like they are making random processes nonrandom. The researchers implanted this method on population based simulation, how do these differ from individual based simulations? Brought up a good idea about policy making that might be helpful for my stuff
 
 *[A Historical Review of WHO Certification of Malaria Elimination](https://www.sciencedirect.com/science/article/abs/pii/S1471492218302496)
 
