@@ -38,6 +38,12 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 
 [Newts are Toxic, but They were Pressured into it: Butch Brodie’s Studies of Co-Evolutionary Arms Races](https://www.tandfonline.com/doi/abs/10.1080/03721426.2013.10887186)
 
+# **Brendan Sugested Papers:**
+
+Linking genetic change to community evolution/ insights from studies of bacteria and bacteriophage
+
+Local migration promotes competitive restraint in a host–pathogen ‘tragedy of the commons’
+
 # **Machine Learning:**
 
 [Detecting adaptive introgression in human evolution using convolutional neural networks](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
