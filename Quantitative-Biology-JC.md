@@ -1,3 +1,12 @@
+# Winter 2021
+- Jan 12 9 Artificial Selection - Matt
+- Jan 19 10 Natural Selection - Gabby Whole lab?
+- Jan 26 11 Genomic Analysis of Quantitative Traits - Victoria Whole lab? 
+- 
+-
+-
+-
+ 
 # Fall 2020
 
 - Oct 12 -- The Genetics Training Grant asks us to do the following RCR Module.
