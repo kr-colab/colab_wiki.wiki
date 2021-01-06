@@ -78,11 +78,16 @@ Local migration promotes competitive restraint in a host–pathogen ‘tragedy o
 
 # **Genome wide genetic diversity of coevolving species (when are there increases and decrease in GD?)**
 ## **Ecological**
+[Bacteria-Phage Antagonistic Coevolution in Soil](https://science.sciencemag.org/content/332/6025/106.abstract)
+
+[Rapid genetic change underpins antagonistic coevolution in a natural host‐pathogen metapopulation](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1461-0248.2012.01749.x)
 
 ## **Theoretical**
+[Plant-Parasite Coevolution: Bridging the Gap between Genetics and Ecology](https://www.annualreviews.org/doi/abs/10.1146/annurev-phyto-072910-095301)
 
 ## **Experimental**
 
+[Antagonistic Coevolution of Marine Planktonic Viruses and Their Hosts](https://www.annualreviews.org/doi/pdf/10.1146/annurev-marine-010213-135108)
 
 # **Machine Learning:**
 
