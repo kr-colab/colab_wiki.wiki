@@ -55,6 +55,7 @@ Local migration promotes competitive restraint in a host–pathogen ‘tragedy o
 [COEVOLUTION AND THE ARCHITECTURE OF MUTUALISTIC NETWORKS](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2012.01801.x)
 ## **Experimental**
 [Interspecific genetics of speciation phenotypes: song and preference coevolution in Hawaiian crickets](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1420-9101.2012.02531.x)
+[Antagonistic coevolution with parasites maintains host genetic diversity: an experimental test](https://github.com/kr-colab/colab_wiki/wiki/Reading-List-for-Victoria)
 ## **History**
 [Open questions: what are the genes underlying antagonistic coevolution?](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-018-0583-7?utm_campaign=BMCF_TrendMD_2019_BMCBiology&utm_source=TrendMD&utm_medium=cpc)
 
