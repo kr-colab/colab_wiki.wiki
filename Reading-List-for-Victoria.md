@@ -46,7 +46,23 @@ Linking genetic change to community evolution/ insights from studies of bacteria
 Local migration promotes competitive restraint in a host–pathogen ‘tragedy of the commons’
 - This paper runs and discusses an experiment on the effects of phage and E. coli evolution when there are different forms of population structure. Here there were two forms of population structure, structured (control on where well occupants moved) and unstructured (no control on where well occupants moved). The structured population developed a more stable interaction, where there were no/less extinction and a less aggressive phage dominated. When there was no structure, there was extension and a more aggressive phage existed. They also discussed population densities and reasons for why they were not exactly what they expected.  
 
+
+# **Genetic architecture effects on the speed and pattern of coevolution**
+## **Ecological**
+## **Theoretical**
+## **Experimental**
+
+# **Genome wide genetic diversity of coevolving species (when are there increases and decrease in GD?)**
+## **Ecological**
+## **Theoretical**
+## **Experimental**
 # **Machine Learning:**
+
+# **Spatial variation in interacting phenotypes vs random processes**
+## **Ecological**
+## **Theoretical**
+## **Experimental**
+
 
 [Detecting adaptive introgression in human evolution using convolutional neural networks](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
 - Peters suggestion for methods discussing machine learning. I enjoyed this paper, but I probably need to look at it again once I try to use ML. This paper uses simulations of adaptive introgression to train a neural network, then does other simulations to test it. This paper demonstrated the use of neural networks in identifying adaptive introgression in human populations. There are also of fine tuning that I did not understand, hopefully by working through this I will understand it a bit more. Some questions that came up when reading this paper: Can I identify some aspect of coevolution (involving spatial structure) for my aim? This leads to other question like would/could I use real data or would it all be simulations? What type of data is important and how much of it does one need? 
