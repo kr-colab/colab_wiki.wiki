@@ -89,14 +89,14 @@ Local migration promotes competitive restraint in a host–pathogen ‘tragedy o
 
 [Antagonistic Coevolution of Marine Planktonic Viruses and Their Hosts](https://www.annualreviews.org/doi/pdf/10.1146/annurev-marine-010213-135108)
 
-# **Machine Learning:**
+[Coevolution in Temporally Variable Environments](https://www.journals.uchicago.edu/doi/abs/10.1086/376582)
 
 # **Spatial variation in interacting phenotypes vs random processes**
 ## **Ecological**
 ## **Theoretical**
 ## **Experimental**
 
-
+# **Machine Learning:**
 [Detecting adaptive introgression in human evolution using convolutional neural networks](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
 - Peters suggestion for methods discussing machine learning. I enjoyed this paper, but I probably need to look at it again once I try to use ML. This paper uses simulations of adaptive introgression to train a neural network, then does other simulations to test it. This paper demonstrated the use of neural networks in identifying adaptive introgression in human populations. There are also of fine tuning that I did not understand, hopefully by working through this I will understand it a bit more. Some questions that came up when reading this paper: Can I identify some aspect of coevolution (involving spatial structure) for my aim? This leads to other question like would/could I use real data or would it all be simulations? What type of data is important and how much of it does one need? 
 
