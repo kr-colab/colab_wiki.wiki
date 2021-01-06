@@ -47,11 +47,16 @@ Local migration promotes competitive restraint in a host–pathogen ‘tragedy o
 - This paper runs and discusses an experiment on the effects of phage and E. coli evolution when there are different forms of population structure. Here there were two forms of population structure, structured (control on where well occupants moved) and unstructured (no control on where well occupants moved). The structured population developed a more stable interaction, where there were no/less extinction and a less aggressive phage dominated. When there was no structure, there was extension and a more aggressive phage existed. They also discussed population densities and reasons for why they were not exactly what they expected.  
 
 
-# **Genetic architecture effects on the speed and pattern of coevolution**
+#**Genetic architecture effects on the speed and pattern of coevolution**
 ## **Ecological**
+[The genetic architecture of disease resistance in plants and the maintenance of recombination by parasites](https://onlinelibrary.wiley.com/doi/epdf/10.1046/j.1365-294X.2001.01124.x)
 ## **Theoretical**
 [The Raw Material for Coevolution](https://www.jstor.org/stable/3546861?seq=1)
+[COEVOLUTION AND THE ARCHITECTURE OF MUTUALISTIC NETWORKS](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2012.01801.x)
 ## **Experimental**
+[Interspecific genetics of speciation phenotypes: song and preference coevolution in Hawaiian crickets](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1420-9101.2012.02531.x)
+## **History**
+[Open questions: what are the genes underlying antagonistic coevolution?](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-018-0583-7?utm_campaign=BMCF_TrendMD_2019_BMCBiology&utm_source=TrendMD&utm_medium=cpc)
 
 # **Genome wide genetic diversity of coevolving species (when are there increases and decrease in GD?)**
 ## **Ecological**
