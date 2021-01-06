@@ -50,12 +50,16 @@ Local migration promotes competitive restraint in a host–pathogen ‘tragedy o
 # **Genetic architecture effects on the speed and pattern of coevolution**
 ## **Ecological**
 ## **Theoretical**
+[The Raw Material for Coevolution](https://www.jstor.org/stable/3546861?seq=1)
 ## **Experimental**
 
 # **Genome wide genetic diversity of coevolving species (when are there increases and decrease in GD?)**
 ## **Ecological**
 ## **Theoretical**
+[Cooperative Coevolution: An Architecture for Evolving Coadapted Subcomponents](https://www.mitpressjournals.org/doi/abs/10.1162/106365600568086)
 ## **Experimental**
+
+
 # **Machine Learning:**
 
 # **Spatial variation in interacting phenotypes vs random processes**
