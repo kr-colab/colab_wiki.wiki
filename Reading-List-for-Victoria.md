@@ -49,7 +49,9 @@ Local migration promotes competitive restraint in a host–pathogen ‘tragedy o
 
 # **Genetic architecture effects on the speed and pattern of coevolution**
 ## **Ecological**
+
 [The genetic architecture of disease resistance in plants and the maintenance of recombination by parasites](https://onlinelibrary.wiley.com/doi/epdf/10.1046/j.1365-294X.2001.01124.x)
+
 ## **Theoretical**
 [The Raw Material for Coevolution](https://www.jstor.org/stable/3546861?seq=1)
 
@@ -60,6 +62,8 @@ Local migration promotes competitive restraint in a host–pathogen ‘tragedy o
 [Host–parasite coevolution and patterns of adaptation across time and space](https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.1420-9101.2008.01598.x)
 
 [Cooperative Coevolution: An Architecture for Evolving Coadapted Subcomponents](https://www.mitpressjournals.org/doi/abs/10.1162/106365600568086)
+
+
 
 ## **Experimental**
 [Interspecific genetics of speciation phenotypes: song and preference coevolution in Hawaiian crickets](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1420-9101.2012.02531.x)
