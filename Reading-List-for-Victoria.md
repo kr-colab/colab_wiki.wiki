@@ -53,6 +53,7 @@ Local migration promotes competitive restraint in a host–pathogen ‘tragedy o
 ## **Theoretical**
 [The Raw Material for Coevolution](https://www.jstor.org/stable/3546861?seq=1)
 [COEVOLUTION AND THE ARCHITECTURE OF MUTUALISTIC NETWORKS](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2012.01801.x)
+[THE EVOLUTION OF GENETIC ARCHITECTURE UNDER FREQUENCY-DEPENDENTDISRUPTIVE SELECTION](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.0014-3820.2006.tb00499.x)
 ## **Experimental**
 [Interspecific genetics of speciation phenotypes: song and preference coevolution in Hawaiian crickets](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1420-9101.2012.02531.x)
 [Antagonistic coevolution with parasites maintains host genetic diversity: an experimental test](https://github.com/kr-colab/colab_wiki/wiki/Reading-List-for-Victoria)
