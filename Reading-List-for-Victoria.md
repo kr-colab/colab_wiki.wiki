@@ -110,7 +110,16 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 # **Spatial variation in interacting phenotypes vs random processes**
 ## **Ecological**
 ## **Theoretical**
+
+[Coevolution Creates Complex Mosaics across Large Landscapes](https://www.journals.uchicago.edu/doi/abs/10.1086/704157)
+
+[Role of coevolution in generating biological diversity: spatially divergent selection trajectories](https://academic.oup.com/jxb/article/60/11/2957/536011?login=true)
+
+[The measurement of coevolution in the wild](https://onlinelibrary.wiley.com/doi/abs/10.1111/ele.13231)
+
 ## **Experimental**
+
+[Experimental coevolution of species interactions](https://www.sciencedirect.com/science/article/abs/pii/S016953471300061X)
 
 # **Machine Learning:**
 [Detecting adaptive introgression in human evolution using convolutional neural networks](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
