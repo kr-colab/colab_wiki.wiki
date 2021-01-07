@@ -8,7 +8,7 @@
 - 2/18: (Murillo/Peter)
 - 2/25: (Saurabh/Victoria)
 - 3/4: (Vince/Anastasia)
-- 3/11: (Savanah/?)
+- 3/11: (Savanah (rotation practice?))
 
 
 # Fall 2020
