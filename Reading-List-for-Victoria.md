@@ -64,12 +64,14 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 
 [Cooperative Coevolution: An Architecture for Evolving Coadapted Subcomponents](https://www.mitpressjournals.org/doi/abs/10.1162/106365600568086)
 
-
+[ANTAGONISTIC COEVOLUTION MEDIATED BY PHENOTYPIC DIFFERENCES BETWEEN QUANTITATIVE TRAITS](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00158.x)
 
 ## **Experimental**
 [Interspecific genetics of speciation phenotypes: song and preference coevolution in Hawaiian crickets](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1420-9101.2012.02531.x)
 
 [Antagonistic coevolution with parasites maintains host genetic diversity: an experimental test](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3013395/)
+
+[Local adaptation, evolutionary potential and host–parasite coevolution: interactions between migration, mutation, population size and generation time](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1420-9101.2002.00402.x)
 
 ## **History**
 
@@ -93,6 +95,10 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 [Plant-Parasite Coevolution: Bridging the Gap between Genetics and Ecology](https://www.annualreviews.org/doi/abs/10.1146/annurev-phyto-072910-095301)
 
 [Local adaptation and the geometry of host–parasite coevolution.](https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1461-0248.2002.00305.x)
+
+[When Does Coevolution Promote Diversification?](https://www.journals.uchicago.edu/doi/abs/10.1086/657048)
+
+[Coevolution and the Diversification of Life](https://www.journals.uchicago.edu/doi/abs/10.1086/677928)
 
 [Local adaptation and gene-for-gene coevolution in a metapopulation model](https://royalsocietypublishing.org/doi/abs/10.1098/rspb.1996.0148)
 ## **Experimental**
