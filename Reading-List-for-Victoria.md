@@ -83,24 +83,18 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 ## **Ecological**
 [Bacteria-Phage Antagonistic Coevolution in Soil](https://science.sciencemag.org/content/332/6025/106.abstract)
 
-Lenski, R. E. & Levin, B. R. Constraints on the coevolution of bacteria and virulent phage: a
-model, some experiments, and predictions for natural communities. Am. Nat. 125, 585–602
-(1985).
+[Constraints on the coevolution of bacteria and virulent phage: a model, some experiments, and predictions for natural communities](https://www.journals.uchicago.edu/doi/pdf/10.1086/284364)
 
-Shrag, S. J. & Mittler, J. E. Host–parasite coexistence: the role of spatial refuges in stabilizing bacteria-
-phage interactions. Am. Nat. 148, 348–377 (1996).
+[Host–parasite coexistence: the role of spatial refuges in stabilizing bacteria- phage interactions.](https://www.journals.uchicago.edu/doi/pdf/10.1086/285929)
 
 [Rapid genetic change underpins antagonistic coevolution in a natural host‐pathogen metapopulation](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1461-0248.2012.01749.x)
 
 ## **Theoretical**
 [Plant-Parasite Coevolution: Bridging the Gap between Genetics and Ecology](https://www.annualreviews.org/doi/abs/10.1146/annurev-phyto-072910-095301)
 
-Gandon, S. Local adaptation and the geometry of host–parasite coevolution. Ecol. Lett. 5, 246–256
-(2002).
+[Local adaptation and the geometry of host–parasite coevolution.](https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1461-0248.2002.00305.x)
 
-Gandon, S., Capowiez, Y., Dubios, Y., Michalakis, Y. & Olivieri, I. Local adaptation and gene-for-gene
-coevolution in a metapopulation model. Proc. R. Soc. Lond. B 263, 1003–1009 (1996)
-
+[Local adaptation and gene-for-gene coevolution in a metapopulation model](https://royalsocietypublishing.org/doi/abs/10.1098/rspb.1996.0148)
 ## **Experimental**
 
 [Antagonistic Coevolution of Marine Planktonic Viruses and Their Hosts](https://www.annualreviews.org/doi/pdf/10.1146/annurev-marine-010213-135108)
