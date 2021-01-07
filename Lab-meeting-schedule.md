@@ -1,12 +1,12 @@
 # Winter 2021
 
-- 1/14:
-- 1/21:
-- 1/28:
-- 2/4:
-- 2/11:
-- 2/18:
-- 2/25:
+- 1/14: (Andy/Jeff)
+- 1/21: (Clara/Gabby)
+- 1/28: (Gilia/Matt)
+- 2/4: (Murillo/Peter)
+- 2/11: (Saurabh/Victoria)
+- 2/18: (Vince/Anastasia)
+- 2/25: (Savanah/Andy)
 - 3/4:
 - 3/11:
 
