@@ -1,6 +1,6 @@
 # Winter 2021
 
-- 1/14:
+- 1/14: [Gower et al](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
 - 1/21:
 - 1/28: (Andy/Jeff)
 - 2/4: (Clara/Gabby)
