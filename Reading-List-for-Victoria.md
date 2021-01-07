@@ -46,6 +46,7 @@ Linking genetic change to community evolution/ insights from studies of bacteria
 Local migration promotes competitive restraint in a host–pathogen ‘tragedy of the commons’
 - This paper runs and discusses an experiment on the effects of phage and E. coli evolution when there are different forms of population structure. Here there were two forms of population structure, structured (control on where well occupants moved) and unstructured (no control on where well occupants moved). The structured population developed a more stable interaction, where there were no/less extinction and a less aggressive phage dominated. When there was no structure, there was extension and a more aggressive phage existed. They also discussed population densities and reasons for why they were not exactly what they expected.  
 
+Adaptation varies through space and time in a coevolving host–parasitoid interaction
 
 # **Genetic architecture effects on the speed and pattern of coevolution**
 ## **Ecological**
