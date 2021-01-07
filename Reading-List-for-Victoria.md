@@ -74,16 +74,33 @@ Local migration promotes competitive restraint in a host–pathogen ‘tragedy o
 
 [Open questions: what are the genes underlying antagonistic coevolution?](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-018-0583-7?utm_campaign=BMCF_TrendMD_2019_BMCBiology&utm_source=TrendMD&utm_medium=cpc)
 
+Burdon, J. J. & Thrall, P. H. Spatial and temporal patterns in coevolving plant and pathogen
+associations. Am. Nat. 153, S15–S33 (2002).
 
+Thompson, J. N. & Cunningham, B. M. Geographic structure and dynamics of coevolutionary
+selection. Nature 417, 735–738 (2002).
 
 # **Genome wide genetic diversity of coevolving species (when are there increases and decrease in GD?)**
 ## **Ecological**
 [Bacteria-Phage Antagonistic Coevolution in Soil](https://science.sciencemag.org/content/332/6025/106.abstract)
 
+Lenski, R. E. & Levin, B. R. Constraints on the coevolution of bacteria and virulent phage: a
+model, some experiments, and predictions for natural communities. Am. Nat. 125, 585–602
+(1985).
+
+Shrag, S. J. & Mittler, J. E. Host–parasite coexistence: the role of spatial refuges in stabilizing bacteria-
+phage interactions. Am. Nat. 148, 348–377 (1996).
+
 [Rapid genetic change underpins antagonistic coevolution in a natural host‐pathogen metapopulation](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1461-0248.2012.01749.x)
 
 ## **Theoretical**
 [Plant-Parasite Coevolution: Bridging the Gap between Genetics and Ecology](https://www.annualreviews.org/doi/abs/10.1146/annurev-phyto-072910-095301)
+
+Gandon, S. Local adaptation and the geometry of host–parasite coevolution. Ecol. Lett. 5, 246–256
+(2002).
+
+Gandon, S., Capowiez, Y., Dubios, Y., Michalakis, Y. & Olivieri, I. Local adaptation and gene-for-gene
+coevolution in a metapopulation model. Proc. R. Soc. Lond. B 263, 1003–1009 (1996)
 
 ## **Experimental**
 
