@@ -1,14 +1,14 @@
 # Winter 2021
 
-- 1/14: (Andy/Jeff)
-- 1/21: (Clara/Gabby)
-- 1/28: (Gilia/Matt)
-- 2/4: (Murillo/Peter)
-- 2/11: (Saurabh/Victoria)
-- 2/18: (Vince/Anastasia)
-- 2/25: (Savanah/?)
-- 3/4:
-- 3/11:
+- 1/14:
+- 1/21:
+- 1/28: (Andy/Jeff)
+- 2/4: (Clara/Gabby)
+- 2/11: (Gilia/Matt)
+- 2/18: (Murillo/Peter)
+- 2/25: (Saurabh/Victoria)
+- 3/4: (Vince/Anastasia)
+- 3/11: (Savanah/?)
 
 
 # Fall 2020
