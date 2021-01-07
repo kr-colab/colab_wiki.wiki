@@ -75,11 +75,9 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 
 [Open questions: what are the genes underlying antagonistic coevolution?](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-018-0583-7?utm_campaign=BMCF_TrendMD_2019_BMCBiology&utm_source=TrendMD&utm_medium=cpc)
 
-Burdon, J. J. & Thrall, P. H. Spatial and temporal patterns in coevolving plant and pathogen
-associations. Am. Nat. 153, S15–S33 (2002).
+[Spatial and Temporal Patterns in Coevolving Plant and Pathogen Associations](https://www.journals.uchicago.edu/doi/abs/10.1086/303209)
 
-Thompson, J. N. & Cunningham, B. M. Geographic structure and dynamics of coevolutionary
-selection. Nature 417, 735–738 (2002).
+[Geographic structure and dynamics of coevolutionary selection](https://www.nature.com/articles/nature00810)
 
 # **Genome wide genetic diversity of coevolving species (when are there increases and decrease in GD?)**
 ## **Ecological**
