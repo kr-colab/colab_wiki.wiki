@@ -2,8 +2,8 @@
 
 - 1/14: [Gower et al](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
 - 1/21: [Deng et al](https://www.biorxiv.org/content/10.1101/2020.12.24.424361v1)
-- 1/28: (Andy/Jeff)
-- 2/4: (Clara/Gabby)
+- 1/28: (Andy/Clara)
+- 2/4: (Jeff/Gabby)
 - 2/11: (Gilia/Matt)
 - 2/18: (Murillo/Peter)
 - 2/25: (Saurabh/Victoria)
