@@ -98,6 +98,7 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 [Local adaptation and the geometry of host–parasite coevolution.](https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1461-0248.2002.00305.x)
 
 [When Does Coevolution Promote Diversification?](https://www.journals.uchicago.edu/doi/abs/10.1086/657048)
+- This was a really cool modeling paper that pick really good parameters. It is very similar to what I want to do (equation wise) but done in SLiM and not as population island (it might be a good idea to use some of these equations in my simulation). They go over different types on interactions and how this interaction can increase diversification (interaction is also referred as mechanism). I wonder if they incorporated "hot and cold spots" in their simulation, would they get the same results? Talked about trophic levels diversification (recent studies have this important why?). The authors of this paper say that diversification only happens when there is a cost to closer matching phenotype, what if I turn the cost off? This article points towards competition being a main force driving diversification.  
 
 [Coevolution and the Diversification of Life](https://www.journals.uchicago.edu/doi/abs/10.1086/677928)
 
