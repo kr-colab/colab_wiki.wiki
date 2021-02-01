@@ -64,6 +64,13 @@ where `f` is that second term, which we could call the average "selective filter
 ```
  f = 2 * N_e * P(Mutation is in a sample today)
 ```
+which, for example, would be if mutations are being drawn from a distribution of selection coefficient `nu(s)`, and we are only concerned with fixations,
+something like: (CHECK THIS):
+```
+P(Mutation is in a sample today) = \int_0^\infty nu(s) (1 - exp(2s)) / (1 - exp(2Ns)) ds
+```
+(Note: we've assumed that both populations are the same.)
+
 The selective filter strength depends on:
 - *(+)* direct effects of positive selection, and Ne (ie, total influx of new positive mutations) 
 - *(+)* GCbGC, and Ne (for the same reason)
