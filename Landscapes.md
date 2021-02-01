@@ -67,7 +67,8 @@ where `f` is that second term, which we could call the average "selective filter
 which, for example, would be if mutations are being drawn from a distribution of selection coefficient `nu(s)`, and we are only concerned with fixations,
 something like: (CHECK THIS):
 ```
-P(Mutation is in a sample today) = \int_0^\infty nu(s) (1 - exp(2s)) / (1 - exp(2Ns)) ds
+P(Mutation is in a sample today)
+  = \int_0^\infty nu(s) (1 - exp(2s)) / (1 - exp(2Ns)) ds
 ```
 (Note: we've assumed that both populations are the same.)
 
