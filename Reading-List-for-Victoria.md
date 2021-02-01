@@ -104,6 +104,7 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 [Coevolution and the Diversification of Life](https://www.journals.uchicago.edu/doi/abs/10.1086/677928)
 
 [Local adaptation and gene-for-gene coevolution in a metapopulation model](https://royalsocietypublishing.org/doi/abs/10.1098/rspb.1996.0148)
+- This paper created a gene-for-gene model for parasite and human coevolution and they examined gene frequencies and population densities. Gene-for-gene model is different from what I am studying (QTL), but it was still interesting to see how they dealt with population structure (by allowing migration to the next square). They found that demography had a stabilizing effect, less likely that one of the species would die (might be called buffer effect). Demography lead to high levels of polymorphisms, the ability for mutations to be re-introduced to areas, and local adaptation.  
 ## **Experimental**
 
 [Antagonistic Coevolution of Marine Planktonic Viruses and Their Hosts](https://www.annualreviews.org/doi/pdf/10.1146/annurev-marine-010213-135108)
