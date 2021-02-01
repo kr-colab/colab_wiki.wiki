@@ -51,18 +51,18 @@ Everything selection-related has both *direct* effects (on the nucleotides under
 In a model of a "clean split" of one species into two that don't have migration,
 nucleotide divergence between the two after time `T` in some region is
 ```
-  dxy(T) = pi[ancestor] + 2 * mu[eff] * T
+  dxy(T) = pi[ancestor] + mu_1[eff] * T + mu_2[eff] * T
 ```
-where `mu[eff]` is the "effective mutation rate", i.e.,
+where `mu_A[eff]` is the "effective mutation rate" in population A, i.e.,
 - the mutation rate multiplied by the probability that a new mutation is found along a lineage, or equivalently
 - the mutation rate multiplied by average relative fitness of new mutations.
 Let's call this
 ```
-  mu[eff] = mu * f
+  mu_A[eff] = mu * f_A
 ```
 where `f` is that second term, which we could call the average "selective filter" strength. *(need a better name)*
 ```
- f = 2 * N_e * P(Mutation is in a sample today)
+ f_A = 2 * N_e * P(Mutation is inherited by a sample in population A today)
 ```
 which, for example, would be if mutations are being drawn from a distribution of selection coefficient `nu(s)`, and we are only concerned with fixations,
 something like: (CHECK THIS):
