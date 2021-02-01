@@ -68,7 +68,7 @@ which, for example, would be if mutations are being drawn from a distribution of
 something like: (CHECK THIS):
 ```
 P(Mutation is in a sample today)
-  = \int_0^\infty nu(s) (1 - exp(2s)) / (1 - exp(2Ns)) ds
+  = \int_{-\infty}^\infty nu(s) (1 - exp(2s)) / (1 - exp(2Ns)) ds
 ```
 (Note: we've assumed that both populations are the same.)
 
