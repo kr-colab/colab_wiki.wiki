@@ -64,13 +64,14 @@ where `f` is that second term, which we could call the average "selective filter
 ```
  f_A = 2 * N_e * P(Mutation is inherited by a sample in population A today)
 ```
-which, for example, would be if mutations are being drawn from a distribution of selection coefficient `nu(s)`, and we are only concerned with fixations,
-something like: (CHECK THIS):
+which, for example, would be if mutations are being drawn from a distribution of selection coefficient `nu(s)`,
+and we are only concerned with fixations,
+something like:
 ```
 P(Mutation is in a sample today)
-  = \int_{-\infty}^\infty nu(s) (1 - exp(2s)) / (1 - exp(2Ns)) ds
+  = \int_{-\infty}^\infty nu(s) (1 - exp(-4 s Ne/N)) / (1 - exp(-4 s Ne)) ds
 ```
-(Note: we've assumed that both populations are the same.)
+More generally, this would be an integral over time-ago of the expected frequency of the mutation today.
 
 The selective filter strength depends on:
 - *(+)* direct effects of positive selection, and Ne (ie, total influx of new positive mutations) 
