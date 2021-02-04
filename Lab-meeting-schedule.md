@@ -3,12 +3,13 @@
 - 1/14: [Gower et al](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
 - 1/21: [Deng et al](https://www.biorxiv.org/content/10.1101/2020.12.24.424361v1)
 - 1/28: (Andy/Clara)
-- 2/4: (Jeff/Gabby)
-- 2/11: (Gilia/Matt)
-- 2/18: (Murillo/Peter)
-- 2/25: (Saurabh/Victoria)
-- 3/4: (Vince/Anastasia)
-- 3/11: (Savanah (rotation practice?))
+- 2/4: IE2 grad recruitment events
+- 2/11: (Jeff/Gabby)
+- 2/18: (Gilia/Matt)
+- 2/25: (Murillo/Peter)
+- 3/4: (Saurabh/Victoria)
+- 3/11: (Vince/Anastasia)
+- 3/18: (Savanah (rotation practice?))
 
 
 # Fall 2020
