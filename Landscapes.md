@@ -71,7 +71,12 @@ something like:
 P(Mutation is in a sample today)
   = \int_{-\infty}^\infty nu(s) (1 - exp(-4 s Ne/N)) / (1 - exp(-4 s Ne)) ds
 ```
-More generally, this would be an integral over time-ago of the expected frequency of the mutation today.
+More generally, this would be
+```
+  = \int_0^\infty E[P_t] dt
+```
+where `P_t` is the frequency after time `t` of a new mutation, where included
+in the expectation is averaging over the selection coefficient.
 
 The selective filter strength depends on:
 - *(+)* direct effects of positive selection, and Ne (ie, total influx of new positive mutations) 
