@@ -3,7 +3,7 @@
 - Jan 19 10 Natural Selection - Gabby Whole lab?
 - Jan 26 11 Genomic Analysis of Quantitative Traits - Victoria Whole lab? 
 - Feb 16th — https://www.biorxiv.org/content/10.1101/2020.04.06.028506v2
--
+- Feb 23rd - https://elifesciences.org/articles/61548
 -
 -
  
