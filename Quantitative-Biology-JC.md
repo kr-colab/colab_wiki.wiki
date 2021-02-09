@@ -2,7 +2,7 @@
 - Jan 12 9 Artificial Selection - Matt
 - Jan 19 10 Natural Selection - Gabby Whole lab?
 - Jan 26 11 Genomic Analysis of Quantitative Traits - Victoria Whole lab? 
-- 
+- Feb 9tth — https://www.biorxiv.org/content/10.1101/2020.04.06.028506v2
 -
 -
 -
