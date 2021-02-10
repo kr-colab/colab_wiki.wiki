@@ -4,7 +4,7 @@
 - Jan 26 11 Genomic Analysis of Quantitative Traits - Victoria Whole lab? 
 - Feb 16th - Wang et al "Signatures of mito-nuclear coevolution in a warbler species complex" https://www.biorxiv.org/content/10.1101/2020.04.06.028506v2
 - Feb 23rd - Zaidi et al "Demographic history mediates the effect of stratification on polygenic scores" https://elifesciences.org/articles/61548
-- Mar 2 - "Extending Approximate Bayesian Computation with Supervised Machine Learning to infer demographic history from genetic polymorphisms using DIYABC Random Forest" https://www.authorea.com/users/343084/articles/469772-extending-approximate-bayesian-computation-with-supervised-machine-learning-to-infer-demographic-history-from-genetic-polymorphisms-using-diyabc-random-forest (Jeff)
+- Mar 2 - Collins et al "Extending Approximate Bayesian Computation with Supervised Machine Learning to infer demographic history from genetic polymorphisms using DIYABC Random Forest" https://www.authorea.com/users/343084/articles/469772-extending-approximate-bayesian-computation-with-supervised-machine-learning-to-infer-demographic-history-from-genetic-polymorphisms-using-diyabc-random-forest (Jeff)
 - Mar 9 - Soni et al "A new test suggests that balancing selection maintains hundreds of non-synonymous polymorphisms in the human genome" https://www.biorxiv.org/content/10.1101/2021.02.08.430226v2
  
 # Fall 2020
