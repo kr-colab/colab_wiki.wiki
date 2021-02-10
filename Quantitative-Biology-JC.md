@@ -6,7 +6,7 @@
 - Feb 23rd - Zaidi et al "Demographic history mediates the effect of stratification on polygenic scores" https://elifesciences.org/articles/61548
 - Mar 2 - "Creating Artificial Human Genomes Using Generative
 Models" https://www.biorxiv.org/content/10.1101/769091v2.full.pdf
-- Mar 9 — https://www.biorxiv.org/content/10.1101/2021.02.08.430226v2
+- Mar 9 - Soni et al "A new test suggests that balancing selection maintains hundreds of non-synonymous polymorphisms in the human genome" https://www.biorxiv.org/content/10.1101/2021.02.08.430226v2
  
 # Fall 2020
 
