@@ -11,6 +11,9 @@
 - 3/11: (Vince/Anastasia)
 - 3/18: (Savanah (rotation practice?))
 
+# Spring 2021
+
+- 4/1: Jared Galloway (tentative)
 
 # Fall 2020
 
