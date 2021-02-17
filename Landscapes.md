@@ -53,11 +53,6 @@ nucleotide divergence between the two after time `T` in some region is
 ```
   dxy(T) = pi[ancestor] + mu_1[eff] * T + mu_2[eff] * T
 ```
-
-![eq1]
-
-[eq1]: dxy(T) = http://chart.apis.google.com/chart?cht=tx&chl=m=pi[ancestor]+mu_1[eff]*T+mu_2[eff]*T
-
 where `mu_A[eff]` is the "effective mutation rate" in population A, i.e.,
 - the mutation rate multiplied by the probability that a new mutation is found along a lineage, or equivalently
 - the mutation rate multiplied by average relative fitness of new mutations.
