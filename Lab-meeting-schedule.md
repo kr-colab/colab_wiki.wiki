@@ -13,7 +13,7 @@
 
 # Spring 2021
 
-- 4/1: Jared Galloway (tentative)
+- 4/1: Jared Galloway
 
 # Fall 2020
 
