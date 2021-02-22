@@ -6,7 +6,7 @@
 - 2/4: IE2 grad recruitment events
 - 2/11: (Jeff/Gabby)
 - 2/18: (Gilia/Matt)
-- 2/25: (Murillo/Peter)
+- 2/25: (Murillo/Peter) [Wohns et al. - A unified genealogy of modern and ancient genomes](https://www.biorxiv.org/content/10.1101/2021.02.16.431497v1)
 - 3/4: (Saurabh/Victoria)
 - 3/11: (Vince/Anastasia)
 - 3/18: (Savanah (rotation practice?))
