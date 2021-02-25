@@ -8,8 +8,8 @@
 - 2/18: (Gilia/Matt)
 - 2/25: (Murillo/Peter) [Wohns et al. - A unified genealogy of modern and ancient genomes](https://www.biorxiv.org/content/10.1101/2021.02.16.431497v1)
 - 3/4: (Saurabh/Victoria)
-- 3/11: (Vince/Anastasia)
-- 3/18: (Savanah (rotation practice?))
+- 3/11: (Savanah (rotation practice?))
+- 3/18: (Vince/Anastasia)
 
 # Spring 2021
 
