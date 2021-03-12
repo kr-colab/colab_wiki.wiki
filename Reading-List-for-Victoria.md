@@ -149,6 +149,9 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 [Gene Flow and Selection in a Cline](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1213045/)
 _ This is a modeling paper from the 70s that describes how gene flow and natural selection works when there is spatial variation. They also discuss barriers and how they might impact a population. Something I was confused by was characteristic length, because this had to do with the pattern of spatial variation and might be importing on the spatial aspect of my project. This paper made me think of local adaptation with out using the term local adaptation. The conclusions are helpful, but does cline really mean? Cline meant that there was a change in selection across space, is it the same in this paper? 
 
+# **History of Coevolution:**
+Winter term 2021 I wrote a coevolution overview for a class. In it I discussed how the term coevolution has changed through to the decades. The term coevolution originally did not have an official definition when used in papers. I have seen it used to describe population evolving in tandem and population evolving from reciprocal selection. The term paper I wrote focused on how the term was used in the 1950-1960s to how it is used today and how the definition changes when "coevolution" is used in different contexts. 
+
 # **Malaria Related Papers:**
 
 *[Plasmodium Genomics and Genetics: New Insights into Malaria Pathogenesis, Drug Resistance, Epidemiology, and Evolution](https://cmr.asm.org/content/32/4/e00019-19.abstract)
