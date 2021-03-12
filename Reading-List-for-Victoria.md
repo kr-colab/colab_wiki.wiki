@@ -77,6 +77,7 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 ## **History**
 
 [Open questions: what are the genes underlying antagonistic coevolution?](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-018-0583-7?utm_campaign=BMCF_TrendMD_2019_BMCBiology&utm_source=TrendMD&utm_medium=cpc)
+- The authors of this article say that species do not evolve, genes do. They focus on determining how genes are evolving and more importantly how are they coevolving. An important part of this article is that they answer the "why" biologist should study coevolution. - by knowing the genetic architecture and spatial components we can use population genetics to predict temporal dynamic like when mutations might occur, spread of new variants.   
 
 [Spatial and Temporal Patterns in Coevolving Plant and Pathogen Associations](https://www.journals.uchicago.edu/doi/abs/10.1086/303209)
 - This paper looked at the spatial and temporal patters of a host and pathogen (focusing on the Linum-Melampsora system). The found that in order to see patterns they need to look at different populations. They also found that different life history aspects play import roles in how systems coevolve. This article points out that theory can be used to make practical coevolution studies.  
