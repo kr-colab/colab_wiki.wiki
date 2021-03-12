@@ -116,6 +116,9 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 
 # **Spatial variation in interacting phenotypes vs random processes**
 ## **Ecological**
+[Genomic variation across landscapes: insights and applications](https://nph.onlinelibrary.wiley.com/doi/abs/10.1111/nph.13410)
+- This paper was suggested by Peter to look at how the genome evolves. Basically there is variation in how genomes evolve across landscapes which could highlight the complex interactions between phenotypes and the environment. This paper talks about "landscape genomics", but was confusing because I think here they use landscape to describe areas of the genome. Need more information about it (look [here](https://www.bibsonomy.org/user/peter.ralph/local_adaptation%20review)). 
+  
 ## **Theoretical**
 
 [Coevolution Creates Complex Mosaics across Large Landscapes](https://www.journals.uchicago.edu/doi/abs/10.1086/704157)
