@@ -2,7 +2,7 @@
 
 **Spatial popgen:**
 
-- April 6:
+- April 6: Bradburd & Ralph review, "It's about time"
 - April 13:
 - April 20:
 - April 27:
