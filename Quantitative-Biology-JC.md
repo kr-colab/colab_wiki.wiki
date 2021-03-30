@@ -3,13 +3,13 @@
 **Spatial popgen:**
 
 - April 6: Bradburd & Ralph review, ["It's about time"](https://www.annualreviews.org/doi/full/10.1146/annurev-ecolsys-110316-022659)
-- April 13: [Slatkin 1973, Gene flow and selection in a cline](https://www.genetics.org/content/75/4/733.abstract)
-- April 20: [Barton 1979, The dynamics of hybrid zones](https://www.nature.com/articles/hdy197987)
-- April 27: [Pless et al 2021, Landscape connectivity of Aedes aegypti](https://www.pnas.org/content/pnas/118/9/e2003201118.full.pdf) - Jeff
-- May 4: [Champer et al 2021, Gene drive in continuous space](https://onlinelibrary.wiley.com/doi/10.1111/mec.15788)
-- May 11: EEMS update- chris
-- May 18: [Slatkin 1978, Spatial patterns of polygenic characters](http://www.ncbi.nlm.nih.gov/pubmed/633917)
-- May 25:
+- April 13: [Slatkin 1973, Gene flow and selection in a cline](https://www.genetics.org/content/75/4/733.abstract) - Murillo
+- April 20: [Barton 1979, The dynamics of hybrid zones](https://www.nature.com/articles/hdy197987) - Matt
+- April 27: [Wilkins 2002, Coalescent in a finite linear population](https://pubmed.ncbi.nlm.nih.gov/12072481/)
+- May 4: [Pless et al 2021, Landscape connectivity of Aedes aegypti](https://www.pnas.org/content/pnas/118/9/e2003201118.full.pdf) - Jeff
+- May 11: [Champer et al 2021, Gene drive in continuous space](https://onlinelibrary.wiley.com/doi/10.1111/mec.15788)
+- May 18: EEMS update- chris
+- May 25: [Slatkin 1978, Spatial patterns of polygenic characters](http://www.ncbi.nlm.nih.gov/pubmed/633917) - Peter
 - June 1:
 
 
