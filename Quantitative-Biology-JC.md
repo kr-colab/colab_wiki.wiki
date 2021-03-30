@@ -3,7 +3,7 @@
 **Spatial popgen:**
 
 - April 6: Bradburd & Ralph review, "It's about time"
-- April 13:
+- April 13: EEMS update
 - April 20:
 - April 27:
 - May 4:
