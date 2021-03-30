@@ -1,4 +1,18 @@
+# Spring 2021
+
+- April 6:
+- April 13:
+- April 20:
+- April 27:
+- May 4:
+- May 11:
+- May 18:
+- May 25:
+- June 1:
+
+
 # Winter 2021
+
 - Jan 12 9 Artificial Selection - Matt
 - Jan 19 10 Natural Selection - Gabby Whole lab?
 - Jan 26 11 Genomic Analysis of Quantitative Traits - Victoria Whole lab? 
