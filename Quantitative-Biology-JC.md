@@ -7,7 +7,7 @@
 - April 20: [Barton 1979, The dynamics of hybrid zones](https://www.nature.com/articles/hdy197987)
 - April 27:
 - May 4: [Champer et al 2021, Gene drive in continuous space](https://onlinelibrary.wiley.com/doi/10.1111/mec.15788)
-- May 11: EEMS update
+- May 11: EEMS update [chris]
 - May 18:
 - May 25:
 - June 1:
