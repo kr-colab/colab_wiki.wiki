@@ -13,8 +13,16 @@
 
 # Spring 2021
 
-- 4/1: Jared Galloway
-
+- 4/1: 
+- 4/8: 
+- 4/15: 
+- 4/22: 
+- 4/29: 
+- 5/6:
+- 5/13:
+- 5/20:
+- 5/27:
+- 6/03:
 # Fall 2020
 
 Struggles and/or research updates:
