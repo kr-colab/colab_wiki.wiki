@@ -6,10 +6,10 @@
 - 4/15: probgen
 - 4/22: Jeff / Peter
 - 4/29: Vince / Clara
-- 5/6: Anastasia / Murillo
+- 5/6: Saurabh / Murillo
 - 5/13: Victoria practice (MAYBE WILL MOVE THIS)
 - 5/20: Gabby practice (MAYBE WILL MOVE THIS)
-- 5/27: Saurabh / Andy
+- 5/27: Anastasia / Andy
 - 6/3: Gilia rotation practice / Matt
 
 # Winter 2021
