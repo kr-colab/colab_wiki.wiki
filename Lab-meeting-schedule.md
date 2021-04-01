@@ -12,6 +12,7 @@
 - 5/27: Gabby practice (MAYBE WILL MOVE THIS)
 - 6/3: Gilia rotation practice / Matt
 - 6/10: Anastasia / Andy
+- 6/17: Chris
 
 # Winter 2021
 
