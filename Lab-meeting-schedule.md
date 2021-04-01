@@ -1,3 +1,17 @@
+
+# Spring 2021
+
+- 4/1: 
+- 4/8: stdpopsim hackathon
+- 4/15: probgen
+- 4/22: 
+- 4/29: 
+- 5/6:
+- 5/13:
+- 5/20:
+- 5/27:
+- 6/03: Gilia rotation practice
+
 # Winter 2021
 
 - 1/14: [Gower et al](https://www.biorxiv.org/content/10.1101/2020.09.18.301069v2)
@@ -11,18 +25,6 @@
 - 3/11: (Savanah (rotation practice?))
 - 3/18: (Vince/Anastasia)
 
-# Spring 2021
-
-- 4/1: 
-- 4/8: stdpopsim hackathon
-- 4/15: probgen
-- 4/22: 
-- 4/29: 
-- 5/6:
-- 5/13:
-- 5/20:
-- 5/27:
-- 6/03:
 # Fall 2020
 
 Struggles and/or research updates:
