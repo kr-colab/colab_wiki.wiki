@@ -4,13 +4,13 @@
 - 4/1: 
 - 4/8: stdpopsim hackathon
 - 4/15: probgen
-- 4/22: 
-- 4/29: 
-- 5/6:
-- 5/13:
-- 5/20:
-- 5/27:
-- 6/03: Gilia rotation practice
+- 4/22: Jeff / Peter
+- 4/29: Vince / Clara
+- 5/6: Anastasia / Murillo
+- 5/13: Victoria practice (MAYBE WILL MOVE THIS)
+- 5/20: Gabby practice (MAYBE WILL MOVE THIS)
+- 5/27: Saurabh / Andy
+- 6/3: Gilia rotation practice / Matt
 
 # Winter 2021
 
