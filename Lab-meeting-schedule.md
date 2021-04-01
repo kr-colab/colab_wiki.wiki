@@ -1,7 +1,7 @@
 
 # Spring 2021
 
-- 4/1: 
+- 4/1: april fools, just making decisions!
 - 4/8: stdpopsim hackathon
 - 4/15: probgen
 - 4/22: Jeff / Peter
