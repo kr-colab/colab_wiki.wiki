@@ -6,7 +6,7 @@
 - 4/15: probgen
 - 4/22: Jeff / Peter
 - 4/29: Vince / Clara
-- 5/6: Victoria practice (MAYBE WILL MOVE THIS)
+- 5/6: Victoria practice
 - 5/13: Bob Week
 - 5/20: Saurabh / Murillo
 - 5/27: Gabby practice (MAYBE WILL MOVE THIS)
