@@ -143,6 +143,9 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 [Supervised Machine Learning for Population Genetics: A New Paradigm](https://www.sciencedirect.com/science/article/pii/S0168952517302251)
 - Super cool and easy to read paper that makes me think all of my problems can be solved by machine learning. On more realistic side it gives good examples of where machine learning had been successfully implemented in population genetics. This article states and explains the benefit of using machine learning techniques versus other statistical methods. Specifically, discussion how results from simulations can be used to make inferences on empirical data. 
 
+[S/HIC: Robust Identification of Soft and Hard Sweeps Using Machine Learning](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1005928)
+- Authors use summary statics to train a classifier to classify 5 things (sweeps and neutral models). This is a good paper to understand the methods behind training and using supervise machine learning. Their goal was to detect and identify different types of sweeps. I think I can use parts of their methods to find genes under coevolution. 
+
 # **Theory Based Papers:**
 
 [Reciprocal Selection at the Phenotypic Interface of Coevolution1 ](https://academic.oup.com/icb/article/43/3/408/623047)
