@@ -71,6 +71,7 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 [Interspecific genetics of speciation phenotypes: song and preference coevolution in Hawaiian crickets](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1420-9101.2012.02531.x)
 
 [Antagonistic coevolution with parasites maintains host genetic diversity: an experimental test](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3013395/)
+- This paper focused on running an experiment based off of Haldane's theory (the potential for parasites to drive host diversity). In this paper the researchers used a host, Tribolium castaneum and a microsporidian parasite, Nosema whitei, to test the effects of drift and parasite selection. They found that when there was coevolution with the parasites there was more heterozygosity in the population than just drift alone. There was also a lower than expect amount of differentiation between the different replicas. In other words the might be balancing selection when the host is coevolving with the parasite. This experiment sets up the idea that specific interactions between two species might have a specific result (two of the same species coevolving at completely isolated places can coevolve in the same way). Where they able to look at the genetics of the parasite? - I don't think so 
 
 [Local adaptation, evolutionary potential and host–parasite coevolution: interactions between migration, mutation, population size and generation time](https://onlinelibrary.wiley.com/doi/full/10.1046/j.1420-9101.2002.00402.x)
 
