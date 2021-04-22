@@ -84,6 +84,7 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 - This paper looked at the spatial and temporal patters of a host and pathogen (focusing on the Linum-Melampsora system). The found that in order to see patterns they need to look at different populations. They also found that different life history aspects play import roles in how systems coevolve. This article points out that theory can be used to make practical coevolution studies.  
 
 [Geographic structure and dynamics of coevolutionary selection](https://www.nature.com/articles/nature00810)
+- This was a short paper detailing the interaction of a moth (parasitic/pollinator) and a herbaceous plant. They investigated conflicting information that in some areas this moth was a pollinator in other areas this moth was a parasite and found that whether the moth was a parasite or pollinator depended on the community context. The authors describe the interaction as mutualistic, commensal or antagonistic and that it differs geographically. By observing these moths and plants in different contexts the authors concluded that species that are geographically structures will coevolve towards spatial mosaics. This paper made me hesitant to believe the conclusion because there were no movement of species. If I was going to design an experiment I would like to do a transplant experiment to see if the interaction was species dependent.   
 
 # **Genome wide genetic diversity of coevolving species (when are there increases and decrease in GD?)**
 ## **Ecological**
