@@ -131,6 +131,7 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 [The measurement of coevolution in the wild](https://onlinelibrary.wiley.com/doi/abs/10.1111/ele.13231)
 
 [Identifying coevolving loci using interspecific genetic correlations](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5587482/)
+- This paper used covariance to determine if two genes were coevolving. To do this they first have a set of candidate gene. Then they calculate the frequency of the genes and then calculate the spatial covariance between the hose and parasite gene. They focused on trying to find which genes seem to covary more than others. The method they proposed worked, they were able to tell if genes were coevolving. However, their method does not work when there are hot and cold spots (places where the genes are and are not locally adapted) and if the genes are polygenic. It was a well explained methods peer that would be good to use as a model.
 
 ## **Experimental**
 
