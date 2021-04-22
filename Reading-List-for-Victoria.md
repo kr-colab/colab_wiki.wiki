@@ -162,7 +162,7 @@ _ This is a modeling paper from the 70s that describes how gene flow and natural
 # **Papers about sigma, the high and low population structure:**
 
 [Isolation By Distance ](https://www.genetics.org/content/genetics/28/2/114.full.pdf)
--Side note cool hand drawn figures. 
+-Side note cool hand drawn figures. Write is describing how to statically tell how different populations are from each other. Write shows that there are different levels of inbreeding between different motifs (small and large dispersal). He also tied these things to the total population size.  
 
 [Isolation by Distance under Diverse Systems of Mating](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1209315/)
 - This paper by Wright explores the effects of neighborhood size though different mating systems. This paper also tries to relate the population size to the neighborhood size though different math equations. He found that an effect N was equivalent to 2*sigma (circle radius). It is really cool how Wright goes through each scenario by describing and drawing a picture. This paper also talks about the difference between groups of 20 (great differentiation among large subgroups and neighborhoods) and 200 (moderate differentiation among large subgroups and neighborhoods). 
