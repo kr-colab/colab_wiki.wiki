@@ -8,8 +8,8 @@
 - 4/29: Vince / Clara
 - 5/6: Victoria practice
 - 5/13: Bob Week
-- 5/20: Saurabh / Murillo
-- 5/27: Gabby practice (MAYBE WILL MOVE THIS)
+- 5/20: Gabby practice
+- 5/27: Saurabh / Murillo
 - 6/3: Gilia rotation practice / Matt
 - 6/10: Anastasia / Andy
 - 6/17: Chris
