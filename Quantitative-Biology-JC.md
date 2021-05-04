@@ -8,7 +8,7 @@
 - April 27: [Wilkins 2002, Coalescent in a finite linear population](https://pubmed.ncbi.nlm.nih.gov/12072481/) - Vince
 - May 4: [Pless et al 2021, Landscape connectivity of Aedes aegypti](https://www.pnas.org/content/pnas/118/9/e2003201118.full.pdf) - Jeff
 - May 11: [Champer et al 2021, Gene drive in continuous space](https://onlinelibrary.wiley.com/doi/10.1111/mec.15788) - Gilia
-- May 18: [Marcus et al 2020, EEMS update](https://www.biorxiv.org/content/10.1101/2020.08.07.242214v1.full) - chris (interested in trading dates)
+- May 18: [Marcus et al 2020, EEMS update](https://www.biorxiv.org/content/10.1101/2020.08.07.242214v1.full) - chris 
 - May 25: [Slatkin 1978, Spatial patterns of polygenic characters](http://www.ncbi.nlm.nih.gov/pubmed/633917) - Peter
 - June 1:
 
