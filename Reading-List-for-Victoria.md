@@ -8,7 +8,7 @@
 | [Machine Learning](#machine-learning)| 5 |
 | [Theory Based Papers](#theory-based-papers)| 2 |
 | [Sigma Papers](#papers-about-sigma-the-high-and-low-population-structure)|3 |
-| [History of Coevolution](#historyof-coevolution)| summary |
+| [History of Coevolution](#history-of-coevolution)| summary |
 | [Malaria Related Papers](#malaria-related-papers)| 9 |
 | [Coevolution Paper Sugestion](#more-coevolution-paper-suggestions)| 4 |
 | [Peters Suggestions](#peters-papers)| 2 |
