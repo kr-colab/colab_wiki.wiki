@@ -1,10 +1,10 @@
 | Section     | Papers |
 | ----------- | ----------- |
-|<h3 id="N&S-id">Newt & Snake</h3> | 12   |
+|[Newt & Snake](#newt-and-snake-papers:)| 12   |
 | <h3 id="BS-id">Brendan Sugested Papers</h3>   | 3        |
 
 
-# **Newt and Snake Papers:** {#N&S-id}
+# **Newt and Snake Papers:** 
 
 [Phenotypic Mismatches Reveal Escape from Arms-Race Coevolution](https://journals.plos.org/plosbiology/article/related?id=10.1371/journal.pbio.0060060)
 - This paper is a huge ecology co-evolution natural variation experiment. The collected newts and snakes and measured their poison and resistance (of a toxin) and found that there where areas that matched and mismatched in phenotype matching. This experiment makes me want to do a phenotype matching simulation, where there is a selection mosaic and reciprocal selection interactions. It reminds me of local adaptation that has become maladaptive.
