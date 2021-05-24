@@ -1,7 +1,7 @@
 | Section     | Papers |
 | ----------- | ----------- |
-|[Newt & Snake](#newt-and-snake-papers:)| 12   |
-| <h3 id="BS-id">Brendan Sugested Papers</h3>   | 3        |
+|[Newt & Snake](#newt-and-snake-papers)| 12   |
+|[Brendan Sugested Papers](#brendan-sugested-papers)   | 3        |
 
 
 # **Newt and Snake Papers:** 
@@ -44,7 +44,7 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 
 [Newts are Toxic, but They were Pressured into it: Butch Brodie’s Studies of Co-Evolutionary Arms Races](https://www.tandfonline.com/doi/abs/10.1080/03721426.2013.10887186)
 
-# **Brendan Sugested Papers:** {#BS-id}
+# **Brendan Sugested Papers:** 
 
 Linking genetic change to community evolution/ insights from studies of bacteria and bacteriophage
 - This paper was a review on the coevolutionary experts done with bacteria (E.coli) and phages. It talked a lot about the cost of certain resistance mutations and how populations were controlled by a balance of different states (resistant, sensitive, phage). This was especially true with limited resources. There was a case for coevolutionary arms race and a case where the phage could not evolve past the bacterias resistance. A drawback from these experiments is time, it would be cool to follow these experiments for even longer than what they ran for. Like in the other paper density plays a large role (resource levels). Something that was unique in this paper was the emphasis on how differences in interaction have dramatic effects on the community.   
