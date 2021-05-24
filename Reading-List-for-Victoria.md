@@ -1,4 +1,10 @@
-# **Newt and Snake Papers:**
+| Section     | Papers |
+| ----------- | ----------- |
+|<h3 id="N&S-id">Newt & Snake</h3> | 12   |
+| <h3 id="BS-id">Brendan Sugested Papers</h3>   | 3        |
+
+
+# **Newt and Snake Papers:** {#N&S-id}
 
 [Phenotypic Mismatches Reveal Escape from Arms-Race Coevolution](https://journals.plos.org/plosbiology/article/related?id=10.1371/journal.pbio.0060060)
 - This paper is a huge ecology co-evolution natural variation experiment. The collected newts and snakes and measured their poison and resistance (of a toxin) and found that there where areas that matched and mismatched in phenotype matching. This experiment makes me want to do a phenotype matching simulation, where there is a selection mosaic and reciprocal selection interactions. It reminds me of local adaptation that has become maladaptive.
@@ -38,7 +44,7 @@ Predators usurp prey defenses? Toxicokinetics of tetrodotoxin in common garter s
 
 [Newts are Toxic, but They were Pressured into it: Butch Brodie’s Studies of Co-Evolutionary Arms Races](https://www.tandfonline.com/doi/abs/10.1080/03721426.2013.10887186)
 
-# **Brendan Sugested Papers:**
+# **Brendan Sugested Papers:** {#BS-id}
 
 Linking genetic change to community evolution/ insights from studies of bacteria and bacteriophage
 - This paper was a review on the coevolutionary experts done with bacteria (E.coli) and phages. It talked a lot about the cost of certain resistance mutations and how populations were controlled by a balance of different states (resistant, sensitive, phage). This was especially true with limited resources. There was a case for coevolutionary arms race and a case where the phage could not evolve past the bacterias resistance. A drawback from these experiments is time, it would be cool to follow these experiments for even longer than what they ran for. Like in the other paper density plays a large role (resource levels). Something that was unique in this paper was the emphasis on how differences in interaction have dramatic effects on the community.   
