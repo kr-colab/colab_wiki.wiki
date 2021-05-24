@@ -2,15 +2,18 @@
 | ----------- | ----------- |
 |[Newt & Snake](#newt-and-snake-papers)| 12   |
 |[Brendan Sugested Papers](#brendan-sugested-papers)   | 3        |
-| []()| |
-| []()| |
-| []()| |
-| []()| |
-| []()| |
-| []()| |
-| []()| |
-| []()| |
-| []()| || []()| |
+| [Genetic-Architecture](#genetic-architecture-effects-on-the-speed-and-pattern-of-coevolution)| 13 |
+| [Genetic Diversity](#genome-wide-genetic-diversity-of-coevolving-species-when-are-there-increases-and-decrease-in-gd)| 11 |
+| [Spatial variation](#spatial-variation-in-interacting-phenotypes-vs-random-processes-or-coevolution-along-the-genome)| 6 |
+| [Machine Learning](#machine-learning)| 5 |
+| [Theory Based Papers](#theory-based-papers)| 2 |
+| [Sigma Papers](#papers-about-sigma-the-high-and-low-population-structure)|3 |
+| [History of Coevolution](#historyof-coevolution)| summary |
+| [Malaria Related Papers](#malaria-related-papers)| 9 |
+| [Coevolution Paper Sugestion](#more-coevolution-paper-suggestions)| 4 |
+| [Peters Suggestions](#peters-papers)| 2 |
+| [Other Papers](#papers)| 33 |
+| [Ethics](#ethics)| 1 |
 
 
 # **Newt and Snake Papers:** 
