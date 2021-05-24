@@ -2,6 +2,10 @@
 | ----------- | ----------- |
 |[Newt & Snake](#newt-and-snake-papers)| 12   |
 |[Brendan Sugested Papers](#brendan-sugested-papers)   | 3        |
+| []()| |
+| []()| |
+| []()| |
+| []()| |
 
 
 # **Newt and Snake Papers:** 
