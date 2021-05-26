@@ -9,10 +9,10 @@
 - 5/6: Victoria practice
 - 5/13: Bob Week
 - 5/20: Gabby practice
-- 5/27: Saurabh / Murillo
+- 5/27: Saurabh
 - 6/3: Gilia rotation practice / Matt
 - 6/10: Anastasia / Andy
-- 6/17: Chris
+- 6/17: Chris / Murillo
 
 # Winter 2021
 
