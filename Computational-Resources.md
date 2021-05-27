@@ -8,6 +8,13 @@ talapas is the HPC cluster here on campus. you can read about it [here](https://
 
 We maintain a large partition of the cluster for ourselves. Currently we have 12 nodes that we have priority on that can be using the `kern` queue on the scheduler. We also have a large storage partition on the talapas system that is accessibled from `/projects/kernlab`. Make yourself a directory there to store your work. Also there is a bunch of shared data available in that volume-- please feel free to take a look around.
 
+To run a job, you'll need to specify the account and the partition, for instance by setting these
+at the top of your sbatch script to
+```
+#SBATCH --account=kernlab
+#SBATCH --partition=kern
+```
+
 # sesame
 
 sesame is the development server for the group. It's a monsterous machine, which is meant for you to write code on as well as do analysis on. It has 80 Intel Xeon Gold 6148 CPU cores running at 2.40GHz, ~400Gb of RAM, and 2 GeForce RTX 2070 GPUs with 8Gb of memory each.
