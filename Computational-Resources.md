@@ -60,7 +60,7 @@ which python3
 # should say /projects/haldane/plr/miniconda3/envs/treestuff/bin/python3
 ```
 You'll know you're in your new environment because the prompt will say `(treestuff)` at the start.
-You can run `conda deactivate treestuff` to turn it off.
+You can run `conda deactivate` to turn it off.
 *Note:* `which python` will give you the same thing, but typing `python3` instead of `python` is a good habit,
 since in some systems, `python` defaults to `python2`.
 
