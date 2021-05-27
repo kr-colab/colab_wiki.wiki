@@ -22,3 +22,59 @@ You can log in to it at deep.uoregon.edu.
 
 ## SSH Keys
 Moving files between all these machines becomes a PITA if you have to constantly type your password. The solution-- set up your SSH keys! A simple walk through of that can be found [here](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
+
+# Setting up your python environment on Talapas
+
+One way to make sure you've got the python libraries you need,
+especially if you need up-to-date tskit, for instance, is to use conda.
+First, you need to install your own conda. You can get the link to a different installer script
+from [this page](https://docs.conda.io/en/latest/miniconda.html#linux-installers).
+You also need to decide where to install it to - I'm installing it under `/projects/haldane/plr/miniconda3`:
+```
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh -p /projects/haldane/plr/miniconda3
+```
+You'll have to say `yes` to the license, as well as saying `yes` to
+```
+Do you wish the installer to initialize Miniconda3 by running conda init? [yes|no]
+```
+Why should you install your *own* conda? Isn't this the point of having shared computing infrastructure?
+Well, it turns out that all this stuff is so fragile that you'll have to "turn it all off and turn it back on again"
+before too long, meaning to `rm -rf /projects/haldane/plr/miniconda3` and re-install it from scratch.
+
+Then, navigate to the folder your project is in,
+and set up an environment:
+this will be a python3.8 environment called `treestuff`:
+```
+conda create -n treestuff python=3.8
+```
+I'm saying python 3.8 because we need at least 3.7 and I don't know what the default would be.
+
+Ok, now you can "activate" your virtual environment, meaning tell the computer to start using
+the `python` associated which this new environment (and it's packages) you've made!
+And, you should *verify* that you're *actually using the `python3` from the environment that you just installed
+by checking the location of the program that is called when you run `python3`:
+```
+conda activate treestuff
+which python3
+# should say /projects/haldane/plr/miniconda3/envs/treestuff/bin/python3
+```
+*Note:* `which python` will give you the same thing, but typing `python3` instead of `python` is a good habit,
+since in some systems, `python` defaults to `python2`.
+
+Now, install packages that you need. You *could* install these via conda,
+but it sometimes works better to just install them with pip, like for instance:
+```
+python3 -m pip install tskit msprime pyslim
+```
+
+Great! What about SLiM? That's available through the modules on talapas:
+```
+module use /projects/apps/shared/modulefiles/
+module load gcc SLiM
+```
+Then, you should check the version of SLiM:
+```
+slim -v
+```
+and if it's out of date, let Peter know to update it.
