@@ -59,6 +59,8 @@ conda activate treestuff
 which python3
 # should say /projects/haldane/plr/miniconda3/envs/treestuff/bin/python3
 ```
+You'll know you're in your new environment because the prompt will say `(treestuff)` at the start.
+You can run `conda deactivate treestuff` to turn it off.
 *Note:* `which python` will give you the same thing, but typing `python3` instead of `python` is a good habit,
 since in some systems, `python` defaults to `python2`.
 
@@ -67,6 +69,8 @@ but it sometimes works better to just install them with pip, like for instance:
 ```
 python3 -m pip install tskit msprime pyslim
 ```
+
+## SLiM on talapas
 
 Great! What about SLiM? That's available through the modules on talapas:
 ```
