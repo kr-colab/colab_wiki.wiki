@@ -13,7 +13,7 @@
 | [Malaria Related Papers](#malaria-related-papers)| 9 |
 | [Coevolution Paper Sugestion](#more-coevolution-paper-suggestions)| 4 |
 | [Peters Suggestions](#peters-papers)| 2 |
-| [Other Papers](#papers)| 33 |
+| [Other Papers](#papers)| 34 |
 | [Ethics](#ethics)| 1 |
 
 
@@ -291,6 +291,9 @@ Multiple reciprocal adaptations and rapid genetic change upon experimental coevo
 
 [The evolution within us](https://royalsocietypublishing.org/doi/10.1098/rstb.2014.0235) 
 - Review of B-cell adaptations (based on contrasting methods to explain B-cell patterns). There is a potential for B-cells to be co-evolving with pathogens/vaccines maybe? More adaptive immune response. There is a box of interesting pop-gen questions/directions
+
+[THE EVOLUTIONARY INTERACTION AMONG SPECIES: Selection, Escalation, and Coevolution](https://www.annualreviews.org/doi/abs/10.1146/annurev.es.25.110194.001251?journalCode=ecolsys.1)
+- This paper is a review that focuses on trying to tell the difference between coevolution and escalation. I always thought they there could be coevolution escalation. This review talked about the different models of the time and how they mostly focus on population dynamics and less on the interaction itself. The author gave great coevolution examples that might be helpful to think about after the newts and snakes. After reading this paper what is the difference between escalation and coevolution selection?  
 
 [Toward a more trait-centered approach to diffuse (co)evolution](https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2004.01228.x)
 - Diffuse evolution relies on selection pressure caused by the presence or absence of a species. This review paper gave examples of traits that changed with the absence/presence of species while discussing that fitness measurements alone do not explain evolution. Defined rules for when diffuse evolution occurs. 
