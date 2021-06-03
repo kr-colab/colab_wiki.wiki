@@ -85,6 +85,7 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 [Cooperative Coevolution: An Architecture for Evolving Coadapted Subcomponents](https://www.mitpressjournals.org/doi/abs/10.1162/106365600568086)
 
 [ANTAGONISTIC COEVOLUTION MEDIATED BY PHENOTYPIC DIFFERENCES BETWEEN QUANTITATIVE TRAITS](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00158.x)
+- This is a theory paper that focused on phenotypes that were out competing other phenotypes (not trait matching). There is discussion on wether stabilizing selection or coevolution selection is stronger and their outcomes. In this paper when coevolution selection is stronger than stabilizing selection,  the phenotypes becomes cyclic, which leads to maintained diversity. They ran simulations to test their model, by breaking it down into different categories with different assumptions. This paper is full of predictions about the type of coevolution that I am looking. at and would be cool to compare my results to (since I might look at the strength of selection). I liked the part where they point out that trait mismatching can occur without deneflow, genetic drift or extinction/recolonization. 
 
 ## **Experimental**
 [Interspecific genetics of speciation phenotypes: song and preference coevolution in Hawaiian crickets](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1420-9101.2012.02531.x)
