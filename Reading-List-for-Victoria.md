@@ -109,6 +109,7 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 # **Genome wide genetic diversity of coevolving species (when are there increases and decrease in GD?)**
 ## **Ecological**
 [Bacteria-Phage Antagonistic Coevolution in Soil](https://science.sciencemag.org/content/332/6025/106.abstract)
+- This article was focusing on taking the bacteria-phage interaction out of the test tube and into the soil. By placing the interaction in soil the researchers add complexity to their experiment (taking in past, current and future selfs). They wanted to make the link between coevolution of bacteria and phage and the diversity of the micro biome and I am not sure that it made since (to me). Also 3d graphs are difficult to read. They showed that bacteria and phage were evolving, but stated that it was not an arms race potentially because there were cycles in resistance/infectivity because of the bacteria and virus have to be better than their past self. However, if there is a cost to having certain levels of resistance/infectivity I could see the possibility of cycling. It would be cool to run this experiment long term and see if there is a repeat of the cycle or to genotype the bacteria and phages to see how they change and if there is aa cost to resistance/infectivity.
 
 [Constraints on the coevolution of bacteria and virulent phage: a model, some experiments, and predictions for natural communities](https://www.journals.uchicago.edu/doi/pdf/10.1086/284364)
 
