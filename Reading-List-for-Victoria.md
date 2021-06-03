@@ -133,6 +133,8 @@ Adaptation varies through space and time in a coevolving host–parasitoid inter
 
 [Antagonistic Coevolution of Marine Planktonic Viruses and Their Hosts](https://www.annualreviews.org/doi/pdf/10.1146/annurev-marine-010213-135108)
 
+- Different paper than what I typically read.  It talked about coevolution in the ocean, which is cool if you were going to model it there would be and added complexity, depth. The background was helpful in thinking about antagonistic coevolution while also highlighting how virus effect ocean beings (part of the carbon and nitrogen cycle). The main goal of this article was to figure out the signatures od coevolution and discuss what they might look like in the ocean. This article made me feel like there was going to be more diffuse rather than pairwise coevolution. In the end they mostly reviewed different coevolution systems and talked about how it could potentially be implemented in a marine environment. 
+
 [Coevolution in Temporally Variable Environments](https://www.journals.uchicago.edu/doi/abs/10.1086/376582)
 - This paper was a bit hard for me to understand. I think the authors were examining how the fluctuation between different interaction types (antagonistic and mutualism) effected the dynamics of coevolution, the term is conditional mutualism. They show that the they can get patterns that are predicted by the geographic mosaic theory without gene flow. The focused on the geometric mean, and depending on its value or sign that would indicate that the interaction was mutualistic or antagonistic. 
 
