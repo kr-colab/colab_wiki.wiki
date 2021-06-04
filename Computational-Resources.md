@@ -77,6 +77,9 @@ but it sometimes works better to just install them with pip, like for instance:
 python3 -m pip install tskit msprime pyslim
 ```
 
+To run slurm jobs using your new conda environment, you need to activate it *before* running `sbatch`;
+then your slurm jobs will inherit the environment.
+
 ## SLiM on talapas
 
 Great! What about SLiM? That's available through the modules on talapas:
