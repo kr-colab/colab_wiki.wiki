@@ -1,3 +1,7 @@
+# Summer 2021
+
+- 7/1: [Evolution of phenotypic variance provides insights into the genetic basis of adaption
+](https://www.biorxiv.org/content/10.1101/2021.01.19.427260v2)
 
 # Spring 2021
 
