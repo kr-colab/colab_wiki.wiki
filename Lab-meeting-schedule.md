@@ -1,7 +1,12 @@
 # Summer 2021
 
+SMBE talks and miscellaneous stuff.
+
 - 7/1: [Evolution of phenotypic variance provides insights into the genetic basis of adaption
 ](https://www.biorxiv.org/content/10.1101/2021.01.19.427260v2)
+- 7/15: SMBE Talks - Linked selection 1
+- 7/22: SMBE Talks - Linked selection 2
+
 
 # Spring 2021
 
