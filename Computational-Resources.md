@@ -92,3 +92,8 @@ Then, you should check the version of SLiM:
 slim -v
 ```
 and if it's out of date, let Peter know to update it.
+
+
+# Lab Printer
+
+The IP is: `10.128.42.12`.
