@@ -24,7 +24,7 @@ like this (use your own directory names of course). Let's imagine it's called `r
 rsync -zavP /projects/kernlab/adkern/ /uocloud/kernlab/adkern/
 ```
 and to run this I will have to log in to dtn01 and run it directly with something like `./rsyncScript.sh`. that's a pain to have to 
-do again and again so instead i'll set up a `cron` job to do this for me. To do this I will edit the `crontab` file and add my job
+do again and again so instead i'll set up a `cron` job to do this for me. To do this I will edit the `crontab` file and add my job. Note this has to be done on dtn01 so that the uocloud mount is available
 
 ```
 crontab -e
