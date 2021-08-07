@@ -1,3 +1,4 @@
+
 # Summer 2021
 
 SMBE talks and miscellaneous stuff.
@@ -6,7 +7,9 @@ SMBE talks and miscellaneous stuff.
 ](https://www.biorxiv.org/content/10.1101/2021.01.19.427260v2)
 - 7/15: SMBE Talks - Linked selection 1
 - 7/22: SMBE Talks - Linked selection 2
-
+- 8/5: Conor Walker, Cambridge / EMBL-EBI
+- 8/12: Matt Gibson, Indiana University
+- 9/8: Jordon Anderson, Duke University
 
 # Spring 2021
 
