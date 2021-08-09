@@ -10,6 +10,7 @@ SMBE talks and miscellaneous stuff.
 - 8/5: Conor Walker, Cambridge / EMBL-EBI
 - 8/12: Matt Gibson, Indiana University
 - 9/8: Jordon Anderson, Duke University
+- 9/16: Scott Small, Notre Dame
 
 # Spring 2021
 
