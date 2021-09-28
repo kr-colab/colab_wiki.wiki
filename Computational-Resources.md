@@ -35,6 +35,88 @@ For repetitive jobs such as replicates of a simulation or processing of multiple
 
 If you are using `snakemake` to manage your analyses, then you could allow `snakemake` to adapt the amount of resources it uses by using the parameter `attempt` (see [here](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html?highlight=attempt#resources)).
 
+## Why is the cluster so busy?
+
+It's useful to be able to query the state of the cluster to know what's going on. A few important tools here are `squeue`, `sinfo`, and
+`seff` (already mentioned above). For instance, if we want to see every job that is queued or running on the `kern` paritition we
+can use
+
+```
+$ squeue -p kern
+             JOBID PARTITION     NAME     USER    STATE NODELIST(REASON) MIN_CPUS MIN_MEMORY TIME_LIMIT TIME_LEFT
+          16313194 kern,kern      loc crehmann  PENDING (Resources) 28 4600M 1-00:00:00 1-00:00:00
+          16313267 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313268 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313269 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313439 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313440 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313441 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313444 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313445 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313446 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313498 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313499 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313743 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16313744 kern,kern      loc crehmann  PENDING (Priority) 28 4600M 1-00:00:00 1-00:00:00
+          16312903      kern      loc crehmann  RUNNING n201 28 4600M 1-00:00:00 21:49:15
+          16312904      kern      loc crehmann  RUNNING n248 28 4600M 1-00:00:00 21:49:15
+          16312905      kern      loc crehmann  RUNNING n202 28 4600M 1-00:00:00 21:49:15
+          16312906      kern      loc crehmann  RUNNING n249 28 4600M 1-00:00:00 21:49:15
+          16312907      kern      loc crehmann  RUNNING n203 28 4600M 1-00:00:00 21:49:15
+          16312908      kern      loc crehmann  RUNNING n250 28 4600M 1-00:00:00 21:49:15
+          16312901      kern branch_e murillor  RUNNING n201 2 72000M 5-00:00:00 4-21:49:15
+          16312902      kern branch_e murillor  RUNNING n201 2 72000M 5-00:00:00 4-21:49:15
+          16312926      kern      loc crehmann  RUNNING n212 28 4600M 1-00:00:00 21:49:15
+          16294871      kern  repeats gcoffing  RUNNING n208 28 376000M 10-00:00:00 6-05:26:26
+          16313002      kern      loc crehmann  RUNNING n206 28 4600M 1-00:00:00 22:22:02
+          16313001      kern      loc crehmann  RUNNING n253 28 4600M 1-00:00:00 22:19:21
+          16313000      kern      loc crehmann  RUNNING n259 28 4600M 1-00:00:00 22:16:15
+          16313120      kern      loc crehmann  RUNNING n245 28 4600M 1-00:00:00 23:57:15
+          16313041      kern      loc crehmann  RUNNING n211 28 4600M 1-00:00:00 22:49:15
+          16313040      kern      loc crehmann  RUNNING n254 28 4600M 1-00:00:00 22:44:50
+...
+``` 
+This shows us what jobs are running and what resources they have requested. If want a node level
+look at the partition we can instead use `sinfo` which can be asked to dump a lot of different
+information about what each node is up to. Definitely look at the man page associated with it 
+(`man sinfo`).
+
+```
+$ sinfo -p kern -N -o "%.6D %.11T %.4c %.8z %.6m %.8d %.6w %.8f %20E %e %C"
+ NODES       STATE CPUS    S:C:T MEMORY TMP_DISK WEIGHT AVAIL_FE REASON               FREE_MEM CPUS(A/I/O/T)
+     1       mixed   40   2:20:1 376000        0      1 skylake, none                 248821 34/6/0/40
+     1       mixed   40   2:20:1 376000        0      1 skylake, none                 261190 28/12/0/40
+     1       mixed   40   2:20:1 376000        0      1 skylake, none                 295132 28/12/0/40
+     1       mixed   40   2:20:1 376000        0      1 skylake, none                 278201 28/12/0/40
+     1       mixed   40   2:20:1 376000        0      1 skylake, none                 288869 28/12/0/40
+     1       mixed   40   2:20:1 376000        0      1 skylake, none                 277102 28/12/0/40
+     1       mixed   40   2:20:1 376000        0      1 skylake, none                 301950 28/12/0/40
+     1       mixed   40   2:20:1 376000        0      1 skylake, none                 338210 28/12/0/40
+     1       mixed   40   2:20:1 376000        0      1 skylake, none                 286082 28/12/0/40
+     1       mixed   40   2:20:1 376000        0      1 skylake, none                 299499 28/12/0/40
+     1        idle   40   2:20:1 184000        0      1 skylake, none                 110710 0/40/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 108891 28/12/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 139256 30/10/0/40
+     1        idle   40   2:20:1 184000        0      1 skylake, none                 126819 0/40/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 126255 28/12/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 138630 28/12/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 113164 28/12/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 118285 28/12/0/40
+     1   allocated   40   2:20:1 184000        0      1 skylake, none                 75518 40/0/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 93520 28/12/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 121998 28/12/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 106448 28/12/0/40
+     1        idle   40   2:20:1 184000        0      1 skylake, none                 159558 0/40/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 160153 28/12/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 160959 28/12/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 162019 28/12/0/40
+     1       mixed   40   2:20:1 184000        0      1 skylake, none                 161690 28/12/0/40
+```
+
+this is telling me what each of our 27 nodes in the kern partition are doing currently. Most importantly,
+I can see in the last two columns the ammount of free RAM on each node as well as the current state of CPU
+allocation.
+
 # sesame
 
 sesame is the development server for the group. It's a monsterous machine, which is meant for you to write code on as well as do analysis on. It has 80 Intel Xeon Gold 6148 CPU cores running at 2.40GHz, ~400Gb of RAM, and 2 GeForce RTX 2070 GPUs with 8Gb of memory each.
