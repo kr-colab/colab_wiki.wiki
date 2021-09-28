@@ -15,6 +15,26 @@ at the top of your sbatch script to
 #SBATCH --partition=kern
 ```
 
+## Resource allocation
+
+talapas uses [SLURM](https://slurm.schedmd.com/overview.html) to manage job scheduling and resources allocation.
+SLURM decides which jobs to run and in which order to run them.
+As a user, you have to specify how much resources (e.g., number of cpus, ram memory) your jobs will need.
+It is important that you allocate the right amount of resources to your jobs, otherwise those resources will be wasted (i.e., they will be allocated in vain to your job and prevent other jobs from using it).
+It can be tricky to figure out exactly how much ram (in particular) your job will need.
+To avoid waste, you can always start supplying a conservative amount of resources to your jobs and increase if they fail.
+A good starting point could be to allocate 4Gb of RAM for every 1 CPU.
+
+Once your job is finalized, you can check how much resources exactly it used by running `seff <job-id>`.
+If you notice your jobs are using way less resources than what you allocated, revise accordingly.
+For repetitive jobs such as replicates of a simulation or processing of multiple, similar sized genomic data, you could:
+
+- run your simulation/pipeline two or three times with a bit more resources than you think it will need
+- upon finalization, check how much ram and cpus your jobs used with `seff`
+- adjust the resources allocated with some excess margin (e.g., by allocating 20% more RAM than the mean amount of ram your test jobs used).
+
+If you are using `snakemake` to manage your analyses, then you could allow `snakemake` to adapt the amount of resources it uses by using the parameter `attempt` (see [here](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html?highlight=attempt#resources)).
+
 # sesame
 
 sesame is the development server for the group. It's a monsterous machine, which is meant for you to write code on as well as do analysis on. It has 80 Intel Xeon Gold 6148 CPU cores running at 2.40GHz, ~400Gb of RAM, and 2 GeForce RTX 2070 GPUs with 8Gb of memory each.
