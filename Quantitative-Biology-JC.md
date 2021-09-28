@@ -1,7 +1,7 @@
 # Fall 2021
 
 - September 28: Planning
-- October 5: [Deep Unsupervised Learning using Nonequilibrium Thermodynamics](https://arxiv.org/abs/1503.03585)
+- October 5: [Deep Unsupervised Learning using Nonequilibrium Thermodynamics](https://arxiv.org/abs/1503.03585)-- Matt
 - October 12: [Traffic Graph Convolutional Recurrent Neural Network: A Deep Learning Framework for Network-Scale Traffic Learning and Forecasting](https://arxiv.org/abs/1802.07007)-- Andy
 - October 19: [Diffusion Models Beat GANs on Image Synthesis](https://arxiv.org/abs/2105.05233)
 - October 26: [Topographic VAEs learn Equivariant Capsules](https://arxiv.org/abs/2109.01394)
