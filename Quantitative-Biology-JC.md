@@ -2,7 +2,7 @@
 
 - September 28: Planning
 - October 5: [Deep Unsupervised Learning using Nonequilibrium Thermodynamics](https://arxiv.org/abs/1503.03585)
-- October 12: [Traffic Graph Convolutional Recurrent Neural Network: A Deep Learning Framework for Network-Scale Traffic Learning and Forecasting](https://arxiv.org/abs/1802.07007)
+- October 12: [Traffic Graph Convolutional Recurrent Neural Network: A Deep Learning Framework for Network-Scale Traffic Learning and Forecasting](https://arxiv.org/abs/1802.07007)-- Andy
 - October 19: [The Specious Art of Single-Cell](https://www.biorxiv.org/content/10.1101/2021.08.25.457696v1)
 - October 26: [Topographic VAEs learn Equivariant Capsules](https://arxiv.org/abs/2109.01394)
 - November 2: [Deep Unsupervised Learning using Nonequilibrium Thermodynamics](https://arxiv.org/abs/1503.03585)
