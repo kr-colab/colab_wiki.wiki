@@ -10,7 +10,6 @@
 - November 16: [Modelling complex population structure using F-statistics and Principal Component Analysis](https://www.biorxiv.org/content/10.1101/2021.07.13.452141v1)-- Saurabh
 - November 23: [A spatially aware likelihood test to detect sweeps from haplotype distributions](https://www.biorxiv.org/content/10.1101/2021.05.12.443825v1) -- Murillo
 - November 30: 
-- Extra: [LAI-Net: Local-ancestry inference with neural networks](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9053662)-- Chris
 
 # Spring 2021
 
