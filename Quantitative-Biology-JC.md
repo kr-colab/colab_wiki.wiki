@@ -5,7 +5,7 @@
 - October 12: [Traffic Graph Convolutional Recurrent Neural Network: A Deep Learning Framework for Network-Scale Traffic Learning and Forecasting](https://arxiv.org/abs/1802.07007)-- Andy
 - October 19: [Diffusion Models Beat GANs on Image Synthesis](https://arxiv.org/abs/2105.05233)
 - October 26: [Topographic VAEs learn Equivariant Capsules](https://arxiv.org/abs/2109.01394)
-- November 2: [Probabilistic Deep Learning with Probabilistic Neural Networks and Deep Probabilistic Models](https://arxiv.org/abs/2106.00120)
+- November 2: [Probabilistic Deep Learning with Probabilistic Neural Networks and Deep Probabilistic Models](https://arxiv.org/abs/2106.00120) -- Anastasia
 - November 9: [The Specious Art of Single-Cell](https://www.biorxiv.org/content/10.1101/2021.08.25.457696v1)-- Victoria
 - November 16: [Modelling complex population structure using F-statistics and Principal Component Analysis](https://www.biorxiv.org/content/10.1101/2021.07.13.452141v1)-- Saurabh
 - November 23: [A spatially aware likelihood test to detect sweeps from haplotype distributions](https://www.biorxiv.org/content/10.1101/2021.05.12.443825v1) -- Murillo
