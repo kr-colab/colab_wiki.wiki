@@ -3,9 +3,9 @@
 - 9/30: Chris
 - 10/7: Saurabh
 - 10/14: Andy
-- 10/21: Peter/Murillo
+- 10/21: Angel Rivera-Colón
 - 10/28: Victoria/Gabby
-- 11/4: 
+- 11/4: Peter/Murillo
 - 11/11: Gilia/Anastasia
 - 11/18: Vince/Matt
 - 11/25: (Thanksgiving)
