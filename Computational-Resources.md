@@ -184,17 +184,15 @@ then your slurm jobs will inherit the environment.
 
 ## SLiM on talapas
 
-Great! What about SLiM? That's available through the modules on talapas:
+Great! What about SLiM? You could install & build it locally, but easiest (?) is to install from conda:
 ```
-module use /projects/apps/shared/modulefiles/
-module load gcc SLiM
-```
-Then, you should check the version of SLiM:
-```
+conda activate treestuff
+conda install SLiM
+which slim
+# /projects/haldane/plr/miniconda3/envs/treestuff/bin/slim
 slim -v
+# SLiM version 3.6, built Mar  3 2021 21:33:40
 ```
-and if it's out of date, let Peter know to update it.
-
 
 # Lab Printer
 
