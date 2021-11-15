@@ -6,10 +6,11 @@
 - 10/21: Angel Rivera-Colón
 - 10/28: Victoria/Gabby
 - 11/4: Peter/Murillo
-- 11/11: Gilia/Anastasia
-- 11/18: Vince/Matt
+- 11/11 (Veteran's day)
+- 11/18: Gilia/Anastasia
 - 11/25: (Thanksgiving)
-- 12/2: Clare/Mandie 
+- 12/2: Mandie/Vince
+- 12/2: Clare/Matt 
 
 # Summer 2021
 
