@@ -10,7 +10,7 @@
 - 11/18: Gilia/Anastasia
 - 11/25: (Thanksgiving)
 - 12/2: Mandie/Vince
-- 12/2: Clare/Matt 
+- 12/9: Clare/Matt 
 
 # Summer 2021
 
