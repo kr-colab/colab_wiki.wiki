@@ -1,3 +1,10 @@
+# Winter 2022
+
+- 1/6:
+- 1/13:
+- 1/20: [Jiseon Min](https://scholar.google.com/citations?user=R-r_yMEAAAAJ&hl=en) (postdoc candidate)
+- 1/27:
+
 # Fall 2021
 
 - 9/30: Chris
