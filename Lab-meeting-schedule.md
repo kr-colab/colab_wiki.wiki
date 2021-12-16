@@ -1,7 +1,7 @@
 # Winter 2022
 
 - 1/6: [Jiseon Min](https://scholar.google.com/citations?user=R-r_yMEAAAAJ&hl=en) (postdoc candidate)
-- 1/13:
+- 1/13: [R. Nicolas Lou](https://scholar.google.com/citations?user=KEzIV50AAAAJ&hl=en) (postdoc candidate)
 - 1/20:
 - 1/27:
 
