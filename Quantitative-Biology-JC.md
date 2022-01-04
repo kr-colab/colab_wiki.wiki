@@ -1,6 +1,14 @@
 # Winter 2022
 
 - January 4: Planning
+- January 11:
+- January 18:
+- January 25:
+- February 1:
+- February 8:
+- February 15:
+- February 22:
+- March 1:
 
 
 # Fall 2021
