@@ -3,7 +3,7 @@
 - January 4: Planning
 - January 11:
 - January 18:
-- January 25:[Mutation saturation for fitness effects at human CpG sites](https://elifesciences.org/articles/71513)-- Andy
+- January 25: [Mutation saturation for fitness effects at human CpG sites](https://elifesciences.org/articles/71513)-- Andy
 - February 1:
 - February 8:
 - February 15:
