@@ -1,3 +1,8 @@
+# Winter 2022
+
+- January 4: Planning
+
+
 # Fall 2021
 
 - September 28: Planning
