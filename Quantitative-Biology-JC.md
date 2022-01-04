@@ -1,7 +1,7 @@
 # Winter 2022
 
 - January 4: Planning, Goal: Pick your favorite journal and select a recently published mathy paper 
-- January 11:
+- January 11: [The population genetics of collateral resistance and sensitivity](https://elifesciences.org/articles/73250)-- Victoria
 - January 18:
 - January 25: [Mutation saturation for fitness effects at human CpG sites](https://elifesciences.org/articles/71513)-- Andy
 - February 1:
