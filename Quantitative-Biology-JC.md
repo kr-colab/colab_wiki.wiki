@@ -1,6 +1,6 @@
 # Winter 2022
 
-- January 4: Planning
+- January 4: Planning, Goal: Pick your favorite journal and select a recently published mathy paper 
 - January 11:
 - January 18:
 - January 25: [Mutation saturation for fitness effects at human CpG sites](https://elifesciences.org/articles/71513)-- Andy
