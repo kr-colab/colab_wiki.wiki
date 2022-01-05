@@ -4,7 +4,7 @@
 - January 11: [The population genetics of collateral resistance and sensitivity](https://elifesciences.org/articles/73250) -- Victoria
 - January 18:
 - January 25: [Mutation saturation for fitness effects at human CpG sites](https://elifesciences.org/articles/71513) -- Andy
-- February 1:
+- February 1: [Contemporary Ne estimation using temporally spaced data with linked loci](https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.13412) -- Chris
 - February 8: [Assortative mating and epistatic mating-trait architecture induce complex movement of the crow hybrid zon](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.14386) -- Aidan
 - February 15:
 - February 22:
