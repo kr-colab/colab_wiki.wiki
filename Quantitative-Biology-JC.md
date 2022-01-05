@@ -5,7 +5,7 @@
 - January 18:
 - January 25: [Mutation saturation for fitness effects at human CpG sites](https://elifesciences.org/articles/71513) -- Andy
 - February 1:
-- February 8:[Assortative mating and epistatic mating-trait architecture induce complex movement of the crow hybrid zon](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.14386) -- Aidan
+- February 8: [Assortative mating and epistatic mating-trait architecture induce complex movement of the crow hybrid zon](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.14386) -- Aidan
 - February 15:
 - February 22:
 - March 1:
