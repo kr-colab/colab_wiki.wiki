@@ -1,11 +1,11 @@
 # Winter 2022
 
 - January 4: Planning, Goal: Pick your favorite journal and select a recently published mathy paper 
-- January 11: [The population genetics of collateral resistance and sensitivity](https://elifesciences.org/articles/73250)-- Victoria
+- January 11: [The population genetics of collateral resistance and sensitivity](https://elifesciences.org/articles/73250) -- Victoria
 - January 18:
-- January 25: [Mutation saturation for fitness effects at human CpG sites](https://elifesciences.org/articles/71513)-- Andy
+- January 25: [Mutation saturation for fitness effects at human CpG sites](https://elifesciences.org/articles/71513) -- Andy
 - February 1:
-- February 8:
+- February 8:[Assortative mating and epistatic mating-trait architecture induce complex movement of the crow hybrid zon](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.14386) -- Aidan
 - February 15:
 - February 22:
 - March 1:
