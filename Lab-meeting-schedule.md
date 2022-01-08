@@ -3,7 +3,7 @@
 - 1/6: [Jiseon Min](https://scholar.google.com/citations?user=R-r_yMEAAAAJ&hl=en) (postdoc candidate)
 - 1/13: [R. Nicolas Lou](https://scholar.google.com/citations?user=KEzIV50AAAAJ&hl=en) (postdoc candidate)
 - 1/20: [Anubhab Khan](https://scholar.google.com/citations?user=MwmMp0oAAAAJ&hl=en) (postdoc candidate)
-- 1/27: [Silas Tittes](https://scholar.google.com/citations?hl=en&user=LxGAurUAAAAJ)
+- 1/27: [Silas Tittes](https://scholar.google.com/citations?hl=en&user=LxGAurUAAAAJ) (Staff Scientist)
 - 2/3: [Abhilesh Dhawanjewar](https://scholar.google.com/citations?user=KmALIboAAAAJ&hl=en) (postdoc candidate)
 - 2/10: discussion about postdoc candidates and other hiring
 - 2/17:
