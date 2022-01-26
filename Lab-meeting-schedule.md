@@ -5,8 +5,8 @@
 - 1/20: [Anubhab Khan](https://scholar.google.com/citations?user=MwmMp0oAAAAJ&hl=en) (postdoc candidate)
 - 1/27: [Silas Tittes](https://scholar.google.com/citations?hl=en&user=LxGAurUAAAAJ) (Staff Scientist)
 - 2/3: [Abhilesh Dhawanjewar](https://scholar.google.com/citations?user=KmALIboAAAAJ&hl=en) (postdoc candidate)
-- 2/10: discussion about postdoc candidates and other hiring
-- 2/17:
+- 2/10: [Arnaud Becheler](https://scholar.google.com/citations?user=zEwT-zUAAAAJ&hl=en) (postdoc candidate)
+- 2/17: discussion about postdoc candidates and other hiring
 - 2/24:
 - 3/3:
 - 3/10: rotation practice talks (Clara, Mandy, Rebecca)
