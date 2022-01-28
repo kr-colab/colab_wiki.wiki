@@ -8,7 +8,7 @@
 - 2/10: [Arnaud Becheler](https://scholar.google.com/citations?user=zEwT-zUAAAAJ&hl=en) (postdoc candidate)
 - 2/17: discussion about postdoc candidates and other hiring
 - 2/24:
-- 3/3:
+- 3/3: Nathan Villiger
 - 3/10: rotation practice talks (Clara, Mandy, Rebecca)
 
 # Fall 2021
