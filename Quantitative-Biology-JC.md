@@ -7,9 +7,9 @@
 - February 1: [Contemporary Ne estimation using temporally spaced data with linked loci](https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.13412) -- Chris
 - February 8: [Assortative mating and epistatic mating-trait architecture induce complex movement of the crow hybrid zon](https://onlinelibrary.wiley.com/doi/full/10.1111/evo.14386) -- Aidan
 - February 15: [The estimates of effective population size based on linkage disequilibrium are virtually unaffected by natural selection](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1009764) -- Anastasia
-- February 22: [G = E: What GWAS Can Tell Us about the Environment
+- February 22: [Properties and unbiased estimation of F- and D-statistics in samples containing related and inbred individuals](https://academic.oup.com/genetics/article/220/1/iyab090/6321956) -- Saurabh
+- March 1: [G = E: What GWAS Can Tell Us about the Environment
 ](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1005765) -- Murillo
-- March 1:
 - March 8:
 
 
