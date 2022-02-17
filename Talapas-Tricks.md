@@ -44,3 +44,9 @@ Below is `cluster_talapas.json`, which in this example sets the default configur
     }
 }
 ```
+
+## Alternative to cluster configuration JSON
+
+Alternatively, you can use a [profile](https://snakemake.readthedocs.io/en/stable/executing/cli.html#profiles) specifically configured to work with Talapas and our lab's partitions.
+The two main advantages to this is that you won't have to use long snakemake calls as above and the profile is better suited to deal with changes in job status (job cancellation, etc.).
+See [this repository](https://github.com/kr-colab/talapas_slurm_profile) with further instructions.
