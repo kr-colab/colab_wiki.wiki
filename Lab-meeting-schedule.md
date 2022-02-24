@@ -1,6 +1,6 @@
 # Spring 2022
 
-- 4/7: Chris
+- 4/7: Chris/[someone else too] 
 
 # Winter 2022
 
