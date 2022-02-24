@@ -1,3 +1,7 @@
+# Spring 2022
+
+- 4/7: Chris
+
 # Winter 2022
 
 - 1/6: [Jiseon Min](https://scholar.google.com/citations?user=R-r_yMEAAAAJ&hl=en) (postdoc candidate)
