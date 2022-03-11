@@ -117,6 +117,12 @@ this is telling me what each of our 27 nodes in the kern partition are doing cur
 I can see in the last two columns the ammount of free RAM on each node as well as the current state of CPU
 allocation.
 
+## Hack to give your jobs more time
+
+```
+$ squeue -u <YOUR_USERNAME>  --long | awk '{print $1}' | xargs -n1 -I{} scontrol update jobid={} TimeLimit=0-1:00:0. # new time limit
+```
+
 # sesame
 
 sesame is the development server for the group. It's a monsterous machine, which is meant for you to write code on as well as do analysis on. It has 80 Intel Xeon Gold 6148 CPU cores running at 2.40GHz, ~400Gb of RAM, and 2 GeForce RTX 2070 GPUs with 8Gb of memory each.
