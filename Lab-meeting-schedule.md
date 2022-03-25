@@ -1,7 +1,7 @@
 # Spring 2022
 
 - 4/7: Chris/(someone else too)
-- 4/21: CJ / Jeff(?) https://en.wikipedia.org/wiki/Industrial_Revolution
+- 4/21: CJ / Jeff(?) (former postdocs)
 
 # Winter 2022
 
