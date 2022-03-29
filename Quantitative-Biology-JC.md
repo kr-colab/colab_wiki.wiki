@@ -1,15 +1,16 @@
 # Spring 2022
 
+John Maynard-Smith's "[Evolutionary Genetics](https://cdn.preterhuman.net/texts/science_and_technology/nature_and_biology/Genetics/Evolutionary%20Genetics%202d%20ed%20-%20MAYNARD%20SMITH.pdf), 2nd ed"
 - March 29: organizational
-- April 5:
-- April 12:
-- April 19:
-- April 26:
-- May 3:
-- May 10:
-- May 17:
-- May 24:
-- May 31:
+- April 5: Chapter 4, Murillo
+- April 12: Chapter 5, Aidan
+- April 19: Chapter 7, Matt
+- April 26: Chapter 8, Saurabh
+- May 3: Chapter 9, Gilia
+- May 10: Chapter 10, Clara
+- May 17: Chapter 11, Andy
+- May 24: Chapter 12, Chris
+- May 31: Chapter 13, Anastasia
 
 # Winter 2022
 
