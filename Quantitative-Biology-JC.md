@@ -1,5 +1,16 @@
 # Spring 2022
 
+- March 29: organizational
+- April 5:
+- April 12:
+- April 19:
+- April 26:
+- May 3:
+- May 10:
+- May 17:
+- May 24:
+- May 31:
+
 # Winter 2022
 
 - January 4: Planning, Goal: Pick your favorite journal and select a recently published mathy paper 
