@@ -1,3 +1,5 @@
+# Spring 2022
+
 # Winter 2022
 
 - January 4: Planning, Goal: Pick your favorite journal and select a recently published mathy paper 
