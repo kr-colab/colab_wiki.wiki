@@ -1,7 +1,7 @@
 # Spring 2022
 
 - 4/7: Chris/(someone else too)
-- 4/21: CJ / Jeff (former postdocs)
+- 4/21: CJ / Jeff (former postdocs) -- the view of science from industry?
 
 # Winter 2022
 
