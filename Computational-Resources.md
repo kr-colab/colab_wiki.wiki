@@ -8,6 +8,7 @@ sesame is the development server for the group. It's a monsterous machine, which
 
 You can log in to sesame at sesame.uoregon.edu
 
+Specs: 80 cores, 1TB of RAM, and 4 GPUs.
 
 # Talapas
 
@@ -25,6 +26,13 @@ at the top of your sbatch script to
 ## Partitions
 The `kernlab account` currently has two different partitions: `kern` and `kerngpu`.
 
+`kern` represents CPU-only nodes. Specs: 27 nodes, each with 40 cores and 192GB to 385GB of RAM.
+
+`kerngpu` is for reserving the lab's GPUs: one V100 node, and three A100 nodes. 
+
+V100 (n244). Individual node specs: 40 CPUs, 385GB RAM. 4 GPUs, 32510MiB RAM on GPU.
+
+A100 (n271-n273). Individual node specs: 64 CPUs, 1TB RAM. 3 GPUs, 40536MiB RAM on GPU.
 
 ## Resource allocation
 
