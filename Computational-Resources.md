@@ -28,8 +28,7 @@ The `kernlab account` currently has two different partitions: `kern` and `kerngp
 
 `kern` represents CPU-only nodes. Specs: 27 nodes, each with 40 cores and 192GB to 385GB of RAM.
 
-`kerngpu` is for reserving the lab's GPUs: one V100 node, and three A100 nodes. Add the slurm flag `#SBATCH --gres=gpu:1` to make the GPU available for your job.
-
+`kerngpu` is for reserving the lab's GPUs: one V100 node, and three A100 nodes. 
 
 V100 (n244). Individual node specs: 40 CPUs, 385GB RAM. 4 GPUs, 32510MiB RAM.
 
@@ -40,6 +39,10 @@ Use the following steps to load the custom env for an A100 job:
 * add to job script: `module load miniconda; conda activate <custom env> `
 
 Note: if you train using specific software + hardware on an A100, be sure to do your test step also on an A100 node after loading up the same software versions from training.
+
+Additional points for using `kerngpu`:
+* Add the slurm flag `#SBATCH --gres=gpu:1` to make the GPU available for your job.
+* Request a particular node within the `kerngpu` partition, e.g. sbatch -w n244 <job_script>
 
 ## Resource allocation
 
