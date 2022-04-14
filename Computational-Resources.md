@@ -2,6 +2,18 @@ We have a ton of computer power in the lab but sometimes it's a lot to keep trac
 The goal with this page is to make a guide to those resources, both to help newcomers to the group
 and to help old folks remember what we have.
 
+# Sesame
+
+sesame is the development server for the group. It's a monsterous machine, which is meant for you to write code on as well as do analysis on. It has 80 Intel Xeon Gold 6148 CPU cores running at 2.40GHz, ~400Gb of RAM, and 2 GeForce RTX 2070 GPUs with 8Gb of memory each.
+
+You can log in to sesame at sesame.uoregon.edu
+
+
+# Deep [deep is decommissioned currently]
+deep is a standalone GPU server. It has 40 CPU cores running Intel Xeon E5-2640 and 2.40Ghz, ~264Gb RAM, and 4 NVIDIA Titan Xp GPUs which each have 12Gb of memory. deep is meant for running deep learning stuff, thus the name, but you can run CPU jobs on it as well. deep has a volume for storage that you can access at `/data0`. Just make yourself a directory there.
+
+You can log in to it at deep.uoregon.edu. 
+
 # Talapas
 
 talapas is the HPC cluster here on campus. you can read about it [here](https://hpcf.uoregon.edu/)
@@ -123,21 +135,6 @@ allocation.
 $ squeue -u <YOUR_USERNAME>  --long | awk '{print $1}' | xargs -n1 -I{} scontrol update jobid={} TimeLimit=0-1:00:0. # new time limit
 ```
 
-# sesame
-
-sesame is the development server for the group. It's a monsterous machine, which is meant for you to write code on as well as do analysis on. It has 80 Intel Xeon Gold 6148 CPU cores running at 2.40GHz, ~400Gb of RAM, and 2 GeForce RTX 2070 GPUs with 8Gb of memory each.
-
-You can log in to sesame at sesame.uoregon.edu
-
-
-# deep
-deep is a standalone GPU server. It has 40 CPU cores running Intel Xeon E5-2640 and 2.40Ghz, ~264Gb RAM, and 4 NVIDIA Titan Xp GPUs which each have 12Gb of memory. deep is meant for running deep learning stuff, thus the name, but you can run CPU jobs on it as well. deep has a volume for storage that you can access at `/data0`. Just make yourself a directory there.
-
-You can log in to it at deep.uoregon.edu. 
-
-## SSH Keys
-Moving files between all these machines becomes a PITA if you have to constantly type your password. The solution-- set up your SSH keys! A simple walk through of that can be found [here](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
-
 # Setting up your python environment on Talapas
 
 One way to make sure you've got the python libraries you need,
@@ -200,6 +197,8 @@ slim -v
 # SLiM version 3.6, built Mar  3 2021 21:33:40
 ```
 
-# Lab Printer
+# SSH Keys
+Moving files between all these machines becomes a PITA if you have to constantly type your password. The solution-- set up your SSH keys! A simple walk through of that can be found [here](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
 
-The IP is: `10.128.42.12`.
+# Lab Printer
+The IP is: `10.128.42.12`. 
