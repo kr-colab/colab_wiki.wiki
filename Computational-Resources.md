@@ -22,6 +22,10 @@ at the top of your sbatch script to
 #SBATCH --partition=kern
 ```
 
+## Partitions
+The `kernlab account` currently has two different partitions: `kern` and `kerngpu`.
+
+
 ## Resource allocation
 
 talapas uses [SLURM](https://slurm.schedmd.com/overview.html) to manage job scheduling and resources allocation.
