@@ -130,7 +130,7 @@ allocation.
 $ squeue -u <YOUR_USERNAME>  --long | awk '{print $1}' | xargs -n1 -I{} scontrol update jobid={} TimeLimit=0-1:00:0. # new time limit
 ```
 
-# Setting up your python environment on Talapas
+## Setting up your python environment on Talapas
 
 One way to make sure you've got the python libraries you need,
 especially if you need up-to-date tskit, for instance, is to use conda.
