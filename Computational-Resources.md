@@ -28,7 +28,8 @@ The `kernlab account` currently has two different partitions: `kern` and `kerngp
 
 `kern` represents CPU-only nodes. Specs: 27 nodes, each with 40 cores and 192GB to 385GB of RAM.
 
-`kerngpu` is for reserving the lab's GPUs: one V100 node, and three A100 nodes. 
+`kerngpu` is for reserving the lab's GPUs: one V100 node, and three A100 nodes. Add the slurm flag `#SBATCH --gres=gpu:1` to make the GPU available for your job.
+
 
 V100 (n244). Individual node specs: 40 CPUs, 385GB RAM. 4 GPUs, 32510MiB RAM.
 
