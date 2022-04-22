@@ -3,7 +3,7 @@
 - 4/7: Chris/(someone else too)
 - 4/21: CJ / Jeff (former postdocs) -- the view of science from industry?
 - 4/28: Saurabh/Matt
-- 5/19: Victoria(poster)/
+- 5/19: Victoria(poster)/Clara(poster)
 - 5/26: Anastasia(PEQG)/ Murillo (PEQG)
 - 5/??: Gilia Proposal Talk 
 
