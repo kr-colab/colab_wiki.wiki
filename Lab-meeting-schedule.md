@@ -8,7 +8,7 @@
 - 5/19: Victoria(poster)/Clara(poster)
 - 5/26: Anastasia(PEQG)/ Murillo (PEQG)
 - 5/??: Gilia Proposal Talk 
-- 6/2: Chris Practice Talk (PEQG)
+- 6/2: 
 
 # Winter 2022
 
