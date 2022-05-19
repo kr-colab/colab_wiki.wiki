@@ -4,7 +4,7 @@
 - 4/21: CJ / Jeff (former postdocs) -- the view of science from industry?
 - 4/28: Saurabh/Matt
 - 5/5: Peter
-- 5/12: 
+- 5/12: Andy (present Chicago talk)
 - 5/19: Victoria(poster ideas)/Clara(poster)
 - 5/26: Anastasia(PEQG)/ Murillo (PEQG)
 - 5/??: Gilia Proposal Talk 
