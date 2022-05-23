@@ -146,6 +146,12 @@ this is telling me what each of our 27 nodes in the kern partition are doing cur
 I can see in the last two columns the ammount of free RAM on each node as well as the current state of CPU
 allocation.
 
+Whether your jobs get run on the cluster when it is busy depends on how much resources they are requesting - bigger jobs,
+particularly ones with a long wall time,
+won't get run very often by the scheduler.
+You can get information about how effeciently your jobs have done in the past
+with the `reportseff` command, available [as a python package](https://pypi.org/project/reportseff/) that you need to install.
+
 ## Hack to give your jobs more time
 
 ```
