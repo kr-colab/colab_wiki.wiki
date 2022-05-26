@@ -6,9 +6,9 @@
 - 5/5: Peter (present Spatial stuff from collaboration with Alison)
 - 5/12: Andy (present Chicago talk)
 - 5/19: Victoria(poster ideas)/Clara(poster)
-- 5/26: Anastasia(PEQG)/ Murillo (PEQG)
-- 5/??: Gilia Proposal Talk 
-- 6/2: 
+- 5/26: Anastasia (PEQG)/ Murillo (PEQG)
+- 5/27: Gilia Proposal Talk 
+- 6/2: Vince
 
 # Winter 2022
 
