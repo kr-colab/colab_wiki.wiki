@@ -230,3 +230,22 @@ The IP is: `10.128.42.12`.
 [deep is decommissioned currently] deep is a standalone GPU server. It has 40 CPU cores running Intel Xeon E5-2640 and 2.40Ghz, ~264Gb RAM, and 4 NVIDIA Titan Xp GPUs which each have 12Gb of memory. deep is meant for running deep learning stuff, thus the name, but you can run CPU jobs on it as well. deep has a volume for storage that you can access at `/data0`. Just make yourself a directory there.
 
 You can log in to it at deep.uoregon.edu. 
+
+# Using R spatial packages on talapas
+
+The talapas folks don't want to install GDAL, PROJ, etcetera, so they're hoping we'll all install the R packages that need those libraries
+using conda. Here's how to do that. (Peter got this to actually work on 7 June 2022.)
+
+1. initialize `module load miniconda` (maybe this would work with your own conda also?)
+
+2. make an environment, here called `rspatial`:
+```
+CONDA_OVERRIDE_CUDA="11.3"  conda create -q -n rspatial --override-channels -c conda-forge -c defaults jupyterlab r-irkernel ipywidgets nodejs widgetsnbextension r-sf r-raster r-stars r-sp r-rgdal
+```
+I don't know what the CUDA thing is doing, and probably the jupyterlab stuff isn't necessary?
+
+3. activate the environment: `conda activate rspatial`
+
+4. additional R libraries can be installed as usual with `install.packages("xyz")`, but this will put the packages in your `R_LIBS_USER` directory, so *don't* install any spatial packages that might compile against the underlying libraries that way. To install additional spatial libraries use conda, like `conda install r-tigris`.
+
+5. do stuff!
