@@ -220,6 +220,15 @@ slim -v
 # SLiM version 3.6, built Mar  3 2021 21:33:40
 ```
 
+## Setting up Tensorflow to work with GPUs on talapas
+
+```
+conda create -n tf-gpu -c conda-forge -c anaconda tensorflow-gpu
+conda activate tf-gpu
+module load cuda/11.2.0
+```
+First step creates a new virtual environment. Step 2 loads it. Step 3 loads the cuda stuff needed for a run. Any cluster job should include that call to `module load cuda/XX.XX.XX`
+
 # SSH Keys
 Moving files between all these machines becomes a PITA if you have to constantly type your password. The solution-- set up your SSH keys! A simple walk through of that can be found [here](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
 
@@ -250,10 +259,3 @@ I don't know what the CUDA thing is doing, and probably the jupyterlab stuff isn
 
 5. do stuff!
 
-## Setting up Tensorflow to work with GPUs on talapas
-```
-conda create -n tf-gpu -c conda-forge -c anaconda tensorflow-gpu
-conda activate tf-gpu
-module load cuda/11.2.0
-```
-First step creates a new virtual environment. Step 2 loads it. Step 3 loads the cuda stuff needed for a run. Any cluster job should include that call to `module load cuda/XX.XX.XX`
