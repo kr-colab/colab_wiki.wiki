@@ -249,3 +249,11 @@ I don't know what the CUDA thing is doing, and probably the jupyterlab stuff isn
 4. additional R libraries can be installed as usual with `install.packages("xyz")`, but this will put the packages in your `R_LIBS_USER` directory, so *don't* install any spatial packages that might compile against the underlying libraries that way. To install additional spatial libraries use conda, like `conda install r-tigris`.
 
 5. do stuff!
+
+## Setting up Tensorflow to work with GPUs on talapas
+```
+conda create -n tf-gpu -c conda-forge -c anaconda tensorflow-gpu
+conda activate tf-gpu
+module load cuda/11.2.0
+```
+First step creates a new virtual environment. Step 2 loads it. Step 3 loads the cuda stuff needed for a run. Any cluster job should include that call to `module load cuda/XX.XX.XX`
