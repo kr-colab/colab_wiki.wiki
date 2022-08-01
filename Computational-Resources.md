@@ -44,6 +44,20 @@ Additional points for using `kerngpu`:
 * Add the slurm flag `#SBATCH --gres=gpu:1` to make the GPU available for your job.
 * Request a particular node within the `kerngpu` partition, e.g. sbatch -w n244 <job_script>
 
+# Permissions for shared directories
+
+By default, your `umask` is `0022`, which means that new files you create will not be writeable by others in the same group.
+To work on a shared directory, therefore, you need to run `umask 0002`, or else others won't be able to edit or remove
+the files you've created.
+An easy way to do this is to put `umask 0022` in your `~/.bashrc`.
+
+Furthermore, you might need to configure git to behave well as a shared repository
+(otherwise, other people will get permissions errors when doing `git fetch`, for instance).
+To do this, run
+`git config core.sharedRepository group`,
+or edit your `.git/config` to include the line `sharedRepository = true` under the `[core]` section.
+
+
 ## Resource allocation
 
 talapas uses [SLURM](https://slurm.schedmd.com/overview.html) to manage job scheduling and resources allocation.
