@@ -1,3 +1,15 @@
+# Fall 2022
+
+- 9/22: tbd or Silas
+- 9/29: tbd or Silas
+- 10/06: tbd or Silas
+- 10/13: tbd or Silas
+- 10/20: tbd or Silas
+- 10/27: tbd or Silas
+- 11/03: Anita Lerch (Univ Notre Dame; CKMR)  
+- 11/10:
+- 11/17:
+
 # Spring 2022
 
 - 4/7: Chris/(someone else too)
