@@ -7,7 +7,7 @@
 - 10/20: Chris
 - 10/27: Scott; An. funestus manuscript
 - 11/03: Anita Lerch (Univ Notre Dame; CKMR)  
-- 11/10:
+- 11/10: Murillo
 - 11/17:
 - 12/08 (09?): Dan Schrider
 
