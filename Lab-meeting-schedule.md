@@ -4,7 +4,7 @@
 - 9/29: tbd
 - 10/06: tbd
 - 10/13: tbd
-- 10/20: tbd
+- 10/20: Chris
 - 10/27: Scott; An. funestus manuscript
 - 11/03: Anita Lerch (Univ Notre Dame; CKMR)  
 - 11/10:
