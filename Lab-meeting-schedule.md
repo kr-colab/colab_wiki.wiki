@@ -1,5 +1,7 @@
 # Fall 2022
 
+Thursdays at 1pm.
+
 - 9/22: Organizing the lab meeting schedule
 - 9/29: tbd
 - 10/06: tbd
