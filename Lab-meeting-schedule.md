@@ -1,6 +1,6 @@
 # Fall 2022
 
-- 9/22: tbd
+- 9/22: Organizing the lab meeting schedule
 - 9/29: tbd
 - 10/06: tbd
 - 10/13: tbd
@@ -8,7 +8,7 @@
 - 10/27: Scott; An. funestus manuscript
 - 11/03: Anita Lerch (Univ Notre Dame; CKMR)  
 - 11/10: Murillo and Clara
-- 11/17: Nate
+- 11/17: Nate and Jiseon
 - 12/08 (09?): Dan Schrider
 
 # Spring 2022
