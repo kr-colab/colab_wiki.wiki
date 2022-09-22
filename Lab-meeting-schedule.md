@@ -1,13 +1,14 @@
 # Fall 2022
 
 Thursdays at 1pm.
+Presentation order is determined by _Rochambeau_ (rock-paper-scissors).
 
 - 9/22: Organizing the lab meeting schedule
-- 9/29: tbd
-- 10/06: tbd
-- 10/13: tbd
-- 10/20: Chris (practice talk for TWS)/Saurabh
-- 10/27: Scott; An. funestus manuscript
+- 9/29: Overview of KR colab research and Gabby
+- 10/06: Andy (stdpopsim analysis) and Matt
+- 10/13: Scott; An. funestus manuscript
+- 10/20: Saurabh and Jordan
+- 10/27: Chris and Gilia (practice for TWS)
 - 11/03: Anita Lerch (Univ Notre Dame; CKMR)  
 - 11/10: Murillo and Clara
 - 11/17: Nate and Jiseon
