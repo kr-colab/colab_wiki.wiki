@@ -57,6 +57,8 @@ To do this, run
 `git config core.sharedRepository group`,
 or edit your `.git/config` to include the line `sharedRepository = true` under the `[core]` section.
 
+Additionally, `getfacl` and `setfacl` are helpful for viewing and changing specific user's permissions on talapas,
+which can be read about further [here](https://hpcrcf.atlassian.net/servicedesk/customer/portal/1/article/1457586177).
 
 ## Resource allocation
 
