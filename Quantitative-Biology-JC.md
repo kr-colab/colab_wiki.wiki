@@ -1,3 +1,19 @@
+# Fall 2022
+"Machine Learn with pytorch and scikit-learn"
+https://github.com/rasbt/machine-learning-book
+-9/27: organization
+-10/4: Andy Chp. 11
+-10/11: Jordan R. Chp. 12
+-10/18: Matt Chp. 13
+-10/25: Jordan A. Chp. 14
+-11/1: ??? Chp. 15
+-11/8: Silas Chp. 16
+-11/15: Gilia Chp. 17
+-11/22: ?? Chp. 18
+-11/29: ?? Chp. 19
+-12/6: pizza party
+
+
 # Spring 2022
 
 John Maynard-Smith's "[Evolutionary Genetics](https://cdn.preterhuman.net/texts/science_and_technology/nature_and_biology/Genetics/Evolutionary%20Genetics%202d%20ed%20-%20MAYNARD%20SMITH.pdf), 2nd ed"
