@@ -12,7 +12,7 @@ https://github.com/rasbt/machine-learning-book
 - 11/8: Silas Chp. 16
 - 11/15: Gilia Chp. 17
 - 11/22: Chris Chp. 18
-- 11/29: ?? Chp. 19
+- 11/29: Nate Chp. 19
 - 12/6: pizza party
 
 
