@@ -3,6 +3,8 @@
 "Machine Learn with pytorch and scikit-learn"
 https://github.com/rasbt/machine-learning-book
 
+PDF can be downloaded from slack [here](https://kr-colab.slack.com/archives/CR3RULMBK/p1659193599357629)
+
 - 9/27: organization
 - 10/4: Andy Chp. 11
 - 10/11: Jordan R. Chp. 12
