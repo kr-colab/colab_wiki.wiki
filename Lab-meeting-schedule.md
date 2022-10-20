@@ -9,9 +9,9 @@ Presentation order is determined by _Rochambeau_ (rock-paper-scissors).
 - 10/13: Georgia and Scott about the An. funestus manuscript
 - 10/20: Saurabh and Jordan
 - 10/27: Chris and Gilia (practice for TWS)
-- 11/03: Anita Lerch (Univ Notre Dame; CKMR)  
+- 11/03: Nate and Jiseon 
 - 11/10: Murillo and Clara
-- 11/17: Nate and Jiseon
+- 11/17: Anita Lerch (Univ Notre Dame; CKMR) 
 - 12/08 (09?): Dan Schrider
 
 # Spring 2022
