@@ -12,7 +12,7 @@ PDF can be downloaded from slack [here](https://kr-colab.slack.com/archives/CR3R
 - 10/25: Jordan A. Chp. 14
 - 11/1: ??? Chp. 15
 - 11/8: Silas Chp. 16
-- 11/15: Gilia Chp. 17
+- 11/15: Chp. 17
 - 11/22: Chris Chp. 18
 - 11/29: Nate Chp. 19
 - 12/6: pizza party
