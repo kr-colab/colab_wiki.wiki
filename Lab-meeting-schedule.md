@@ -1,5 +1,17 @@
 # Winter 2023
 
+- 1/12:
+- 1/19:
+- 1/26:
+- 2/2:
+- 2/9:
+- 2/16:
+- 2/23:
+- 3/2:
+- 3/9: Clara proposal practice
+- 3/16:
+- 3/23:
+
 # Fall 2022
 
 Thursdays at 1pm.
