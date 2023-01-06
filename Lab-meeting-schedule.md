@@ -2,7 +2,7 @@
 
 - 1/12:
 - 1/19:
-- 1/26:
+- 1/26: CJ visit to talk about cell-free DNA methods
 - 2/2:
 - 2/9:
 - 2/16:
