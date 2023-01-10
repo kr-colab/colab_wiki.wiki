@@ -1,3 +1,19 @@
+# Winter 2023
+
+Read some awesome popgen together
+
+- 1/10: Planning
+- 1/17: Andy [Spatial coalescent connectivity through multi-generation dispersal modelling predicts gene flow across marine phyla](https://www.nature.com/articles/s41467-022-33499-z)
+- 1/24: Nate [Modeling the spatiotemporal spread of beneficial alleles using ancient genomes](https://elifesciences.org/articles/73767)
+- 1/31: Peter
+- 2/7: Jordan 
+- 2/14: Chris
+- 2/21: Saurabh
+- 2/28: Silas
+- 3/7: Titas
+- 3/14: Jiseon
+
+
 # Fall 2022
 
 "Machine Learn with pytorch and scikit-learn"
