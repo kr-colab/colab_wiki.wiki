@@ -6,7 +6,7 @@
 - 2/2:
 - 2/9:
 - 2/16:
-- 2/23:
+- 2/23: Jordan -- MINT +?
 - 3/2:
 - 3/9: Clara proposal practice
 - 3/16:
