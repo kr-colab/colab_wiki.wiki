@@ -6,7 +6,7 @@ Read some awesome popgen together
 - 1/17: Andy [Spatial coalescent connectivity through multi-generation dispersal modelling predicts gene flow across marine phyla](https://www.nature.com/articles/s41467-022-33499-z)
 - 1/24: Nate [Modeling the spatiotemporal spread of beneficial alleles using ancient genomes](https://elifesciences.org/articles/73767)
 - 1/31: Peter
-- 2/7: Jordan 
+- 2/7: Jordan [Simple scaling laws control the genetic architectures of human complex traits](https://www.biorxiv.org/content/10.1101/2022.10.04.509926v1) 
 - 2/14: Chris
 - 2/21: Saurabh
 - 2/28: Silas
