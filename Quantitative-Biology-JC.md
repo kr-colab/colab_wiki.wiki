@@ -7,7 +7,8 @@ Read some awesome popgen together
 - 1/24: Nate [Modeling the spatiotemporal spread of beneficial alleles using ancient genomes](https://elifesciences.org/articles/73767)
 - 1/31: Peter
 - 2/7: Jordan [Simple scaling laws control the genetic architectures of human complex traits](https://www.biorxiv.org/content/10.1101/2022.10.04.509926v1) 
-- 2/14: Chris
+- 2/14: Chris [Information-based summary statistics for spatial genetic
+structure inference](https://onlinelibrary.wiley.com/doi/pdf/10.1111/1755-0998.13606)
 - 2/21: Saurabh
 - 2/28: Silas
 
