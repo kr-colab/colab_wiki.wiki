@@ -9,7 +9,7 @@
 - 2/23: Jordan -- MINT +?
 - 3/2:
 - 3/9: Clara proposal practice
-- 3/16:
+- 3/16: Jordan R. rotation talk practice
 - 3/23:
 
 # Fall 2022
