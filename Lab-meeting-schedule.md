@@ -1,16 +1,17 @@
 # Winter 2023
 
-- 1/12:
-- 1/19: Georgia + someone else
+- 1/12: Planning
+- 1/19: Murillo + Georgia
 - 1/26: CJ visit to talk about cell-free DNA methods
-- 2/2:
-- 2/9:
+- 2/2: Saurabh -- how to win 💪🏼 
+- 2/9: Jiseon + Silas + dunder kings
 - 2/16: Nate and Gilia
 - 2/23: Jordan -- MINT +? and Victoria
-- 3/2: Chris & Gabby
-- 3/9: Clara proposal practice
-- 3/16: Jordan R. rotation talk practice
-- 3/23:
+- 3/X Clara extra special space proposal practice
+- 3/2: Chris & Gabby 
+- 3/9: ( PROBGEN 3/8 🚨 )
+- 3/16: Jordan R. and Titas
+- 3/23: Anastasia + Scott?
 
 # Fall 2022
 
