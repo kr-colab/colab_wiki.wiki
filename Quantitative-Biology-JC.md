@@ -10,7 +10,8 @@ Read some awesome popgen together
 - 2/14: Chris [Information-based summary statistics for spatial genetic
 structure inference](https://onlinelibrary.wiley.com/doi/pdf/10.1111/1755-0998.13606)
 - 2/21: Saurabh
-- 2/28: Silas
+- 2/28: Silas [Ultra-fast genome-wide inference of pairwise coalescence times
+](https://www.biorxiv.org/content/10.1101/2023.01.06.522935v1.full)
 
 ( beware of probgen around now 🚨🚨 )
 - 3/7: Titas
