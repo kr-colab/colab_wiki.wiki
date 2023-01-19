@@ -2,6 +2,7 @@ Conference spreadsheet: [here](https://docs.google.com/spreadsheets/d/1m2puZQ4x0
 
 
 # Winter 2023
+Thursdays at 1pm. Presentation order is determined by Rochambeau (rock-paper-scissors).
 
 - 1/12: Planning
 - 1/19: Georgia
