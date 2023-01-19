@@ -4,9 +4,9 @@ Conference spreadsheet: [here](https://docs.google.com/spreadsheets/d/1m2puZQ4x0
 # Winter 2023
 
 - 1/12: Planning
-- 1/19: Murillo + Georgia
+- 1/19: Georgia
 - 1/26: CJ visit to talk about cell-free DNA methods
-- 2/2: Saurabh -- how to win 💪🏼 
+- 2/2: Saurabh -- how to win 💪🏼  + Murillo
 - 2/9: Jiseon + Silas + dunder kings
 - 2/16: Nate and Gilia
 - 2/23: Jordan -- MINT +? and Victoria
