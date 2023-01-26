@@ -14,7 +14,7 @@ structure inference](https://onlinelibrary.wiley.com/doi/pdf/10.1111/1755-0998.1
 ](https://www.biorxiv.org/content/10.1101/2023.01.06.522935v1.full)
 
 ( beware of probgen around now 🚨🚨 )
-- 3/7: Titas
+- 3/7: Titas [A saturated map of common genetic variants associated with human height](https://www.nature.com/articles/s41586-022-05275-y) 
 - 3/14: Jiseon
 
 
