@@ -7,8 +7,8 @@ Read some awesome popgen together
 - 1/24: Nate [Modeling the spatiotemporal spread of beneficial alleles using ancient genomes](https://elifesciences.org/articles/73767)
 - 1/31: Peter [IS THE POPULATION SIZE OF A SPECIES RELEVANT TO ITS EVOLUTION?](https://doi.org/10.1111/j.0014-3820.2001.tb00732.x)
 - 2/7: Jordan [Simple scaling laws control the genetic architectures of human complex traits](https://www.biorxiv.org/content/10.1101/2022.10.04.509926v1) 
-- 2/14: Chris [Information-based summary statistics for spatial genetic
-structure inference](https://onlinelibrary.wiley.com/doi/pdf/10.1111/1755-0998.13606)
+- 2/14: Chris [A spatially aware likelihood test to detect sweeps from
+haplotype distributions](https://www.biorxiv.org/content/10.1101/2021.05.12.443825v1.full.pdf+html)
 - 2/21: Saurabh
 - 2/28: Silas [Ultra-fast genome-wide inference of pairwise coalescence times
 ](https://www.biorxiv.org/content/10.1101/2023.01.06.522935v1.full)
