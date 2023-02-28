@@ -13,7 +13,7 @@ Read some awesome popgen together
 ](https://www.biorxiv.org/content/10.1101/2023.01.06.522935v1.full)
 
 ( beware of probgen around now 🚨🚨 )
-- 3/7: Titas [A saturated map of common genetic variants associated with human height](https://www.nature.com/articles/s41586-022-05275-y) 
+- 3/7: Titas [Population analysis of Legionella pneumophila reveals a basis for resistance to complement mediated killing](https://www.nature.com/articles/s41467-021-27478-z) 
 - 3/14: Jiseon
 
 
