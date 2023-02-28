@@ -11,9 +11,9 @@ Thursdays at 1pm. Presentation order is determined by Rochambeau (rock-paper-sci
 - 2/9: Jiseon + Silas + dunder kings
 - 2/16: Nate and Gilia
 - 2/23: Jordan -- MINT +? and Victoria
-- 3/X Clara extra special space proposal practice
-- 3/2: Chris & Gabby 
+- 3/2: Chris 
 - 3/9: ( PROBGEN 3/8 🚨 )
+- 3/14 Clara extra special space proposal practice
 - 3/16: Jordan R. and Titas
 - 3/23: Anastasia + Scott?
 
