@@ -14,7 +14,8 @@ Read some awesome popgen together
 
 ( beware of probgen around now 🚨🚨 )
 - 3/7: Titas [Population analysis of Legionella pneumophila reveals a basis for resistance to complement mediated killing](https://www.nature.com/articles/s41467-021-27478-z) 
-- 3/14: Jiseon
+- 3/14: Jiseon [On convolutional neural networks for selection inference: revealing the lurking role of preprocessing, and the surprising effectiveness of summary statistics]
+(https://www.biorxiv.org/content/10.1101/2023.02.26.530156v1.full.pdf)
 
 
 # Fall 2022
