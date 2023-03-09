@@ -273,5 +273,3 @@ I don't know what the CUDA thing is doing, and probably the jupyterlab stuff isn
 4. additional R libraries can be installed as usual with `install.packages("xyz")`, but this will put the packages in your `R_LIBS_USER` directory, so *don't* install any spatial packages that might compile against the underlying libraries that way. To install additional spatial libraries use conda, like `conda install r-tigris`.
 
 5. do stuff!
-
-[https://zoom.us/w/94231158732?tk=HntM2OT673hhaX2VNhLLsmoRX7zdrWTriPRrLSkDjeU.DQMAAAAV8J1fzBZNb09DZVY4NlRkaS12eFJBM1l0QjBRAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA](https://urldefense.com/v3/__https://zoom.us/w/94231158732?tk=HntM2OT673hhaX2VNhLLsmoRX7zdrWTriPRrLSkDjeU.DQMAAAAV8J1fzBZNb09DZVY4NlRkaS12eFJBM1l0QjBRAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA__;!!C5qS4YX3!CW8QZo1dOkoWC6QIK5rBOL52loGCKLX6g6JOB0PVKalblTuif11HcNrMMougMQfzJTI3DnzjKB7TpRXM$)
