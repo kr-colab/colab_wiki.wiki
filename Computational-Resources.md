@@ -85,8 +85,42 @@ Job Wall-clock time: 00:00:26
 Memory Utilized: 0.00 MB (estimated maximum)
 Memory Efficiency: 0.00% of 4.88 GB (4.88 GB/node)
 ```
-If you notice your jobs are using way less resources than what you allocated, revise accordingly.
-For repetitive jobs such as replicates of a simulation or processing of multiple, similar sized genomic data, you could:
+Note that if your job is still running, it will look like:
+
+```
+(mint_dev) seff 24893494
+Job ID: 24893494
+Array Job ID: 24893494_1
+Cluster: slurm_cluster
+User/Group: jander28/talapas
+State: RUNNING
+Cores: 1
+CPU Utilized: 00:00:00
+CPU Efficiency: 0.00% of 00:00:18 core-walltime
+Job Wall-clock time: 00:00:18
+Memory Utilized: 0.00 MB (estimated maximum)
+Memory Efficiency: 0.00% of 10.00 GB (10.00 GB/node)
+WARNING: Efficiency statistics may be misleading for RUNNING jobs.
+```
+
+Hence the memory statistics will not be reliable. But once its finished, it looks like:
+
+```
+(mint_dev) seff 24893494
+Job ID: 24893494
+Array Job ID: 24893494_1
+Cluster: slurm_cluster
+User/Group: jander28/talapas
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:56
+CPU Efficiency: 52.34% of 00:01:47 core-walltime
+Job Wall-clock time: 00:01:47
+Memory Utilized: 2.84 GB
+Memory Efficiency: 28.45% of 10.00 GB
+```
+
+This is a case where I am over-allocating memory. I should reduce my requirements for future runs if possible (e.g. if not running on a GPU). For repetitive jobs such as replicates of a simulation or processing of multiple, similar sized genomic data, you could:
 
 - run your simulation/pipeline two or three times with a bit more resources than you think it will need
 - upon finalization, check how much ram and cpus your jobs used with `seff`
