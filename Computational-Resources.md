@@ -70,7 +70,21 @@ It can be tricky to figure out exactly how much ram (in particular) your job wil
 To avoid waste, you can always start supplying a conservative amount of resources to your jobs and increase if they fail.
 A good starting point could be to allocate 4Gb of RAM for every 1 CPU.
 
-Once your job is finalized, you can check how much resources exactly it used by running `seff <job-id>`.
+Once your job is finalized, you can check exactly how much resources it used and how it terminated by running `seff <job-id>`;
+for instance:
+```
+$ seff 24893286
+Job ID: 24893286
+Cluster: slurm_cluster
+User/Group: plr/talapas
+State: FAILED (exit code 1)
+Cores: 1
+CPU Utilized: 00:00:04
+CPU Efficiency: 15.38% of 00:00:26 core-walltime
+Job Wall-clock time: 00:00:26
+Memory Utilized: 0.00 MB (estimated maximum)
+Memory Efficiency: 0.00% of 4.88 GB (4.88 GB/node)
+```
 If you notice your jobs are using way less resources than what you allocated, revise accordingly.
 For repetitive jobs such as replicates of a simulation or processing of multiple, similar sized genomic data, you could:
 
