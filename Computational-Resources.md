@@ -321,3 +321,24 @@ I don't know what the CUDA thing is doing, and probably the jupyterlab stuff isn
 4. additional R libraries can be installed as usual with `install.packages("xyz")`, but this will put the packages in your `R_LIBS_USER` directory, so *don't* install any spatial packages that might compile against the underlying libraries that way. To install additional spatial libraries use conda, like `conda install r-tigris`.
 
 5. do stuff!
+
+# Conda environments in interactive iPython sessions on Talapas
+
+Interactive jobs can be launched on Talapas using [Open OnDemand](https://hpcrcf.atlassian.net/wiki/spaces/TCP/pages/922746881/Open+OnDemand). 
+These servers launch from a preexisting list of Python installs.
+To make a conda environment available in your interactive job, use [iPyKernel](https://ipython.readthedocs.io/en/stable/install/kernel_install.html):
+
+1. activate your target environment `conda activate myenvironment`
+
+2. install iPyKernel into this conda environment `conda install ipykernel` (can also install using pip)
+
+3. make the environment a kernel! `python -m ipykernel install --user --name myenvironment --display-name "My Python Environment"`
+
+This environment will now be available as a Jupyter kernel that you can choose in the session:
+
+<img width="500" alt="Switching Jupyter notebook kernels" src="https://user-images.githubusercontent.com/66445895/227289534-06ff0560-4fb9-4da2-bdeb-46a09e85fee1.png">
+<img width="500" alt="Dropdown kernel menu with custom kernels" src="https://user-images.githubusercontent.com/66445895/227289544-553091ab-b00c-476c-9be5-4f9ec63b5174.png">
+
+
+
+
