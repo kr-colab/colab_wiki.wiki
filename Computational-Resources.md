@@ -272,6 +272,32 @@ python3 -m pip install tskit msprime pyslim
 To run slurm jobs using your new conda environment, you need to activate it *before* running `sbatch`;
 then your slurm jobs will inherit the environment.
 
+## Using your conda environments with "Open OnDemand" juypter sessions on Talapas
+
+If you'd like to use talapas' jupyter notebooks but in one of your conda environments, there's two options (as of 3/23/23):
+First, you can create a kernel:
+```
+conda activate <your environment>
+conda install ipykernel
+python -m ipykernel install --user --name <name of kernel> --display-name "a descriptive name"
+```
+Then, in a running jupyter notebook you should see a little kernel name at the upper right, and clicking on it, get a list of kernels,
+including the one you've just made.
+
+However, sometimes just the kernel doesn't cut it, since you don't get the modifications to $PATH that conda also makes
+and might be important for finding additional software the python modules depend on.
+To actually *use* your conda environments you can (at time of writing)
+create a `~/.bashrc-ondemand` file that gets run when you start an Open OnDemand session,
+so one like this will get *your* conda going instead of the usual talapas one:
+```
+module unload miniconda
+<anything-needed-to-enable-your-conda>
+conda activate <your environment name>
+conda list  # to check your work
+```
+You can "check your work" by looking at the logs available via the long link "Session ID" link or looking somewhere like
+`~/ondemand/data/sys/dashboard/batch_connect/sys/jupyter/output/482b7e04-bd1a-415c-a2b7-3e11f29af869` (where that last string is the session ID).
+
 ## SLiM on talapas
 
 Great! What about SLiM? You could install & build it locally, but easiest (?) is to install from conda:
