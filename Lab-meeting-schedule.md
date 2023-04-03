@@ -1,8 +1,9 @@
 Conference spreadsheet: [here](https://docs.google.com/spreadsheets/d/1m2puZQ4x0zoZmuvbCc8A1-7IqeXV_1hFPUVwH-Pou8M/edit#gid=0)
+# Spring 2023
+Thursdays at 1pm. Presentation order is determined by Rochambeau (rock-paper-scissors).
 
 
 # Winter 2023
-Thursdays at 1pm. Presentation order is determined by Rochambeau (rock-paper-scissors).
 
 - 1/12: Planning
 - 1/19: Georgia
