@@ -2,6 +2,8 @@ Conference spreadsheet: [here](https://docs.google.com/spreadsheets/d/1m2puZQ4x0
 # Spring 2023
 Thursdays at 1pm. Presentation order is determined by Rochambeau (rock-paper-scissors).
 
+- 4/20 [Walid Mawass](https://www.masellab.org/people/walid-mawass) (current postdoc with Joanna Masel at U. Arizona)
+
 
 # Winter 2023
 
