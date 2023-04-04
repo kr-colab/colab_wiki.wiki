@@ -3,7 +3,7 @@
 - 4/11 Jordan A. [Deep Learning Based Text Classification: A Comprehensive Review](https://arxiv.org/pdf/2004.03705.pdf)
 - 4/18 Andy [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 - 4/25 [Improving Language Understanding by Generative Pre-Training](https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/language-unsupervised/language_understanding_paper.pdf)
-- 5/2 
+- 5/2 [ProtVec](https://arxiv.org/abs/1503.05140)
 - 5/9 Jordan R. [DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome](https://academic.oup.com/bioinformatics/article/37/15/2112/6128680)
 - 5/16 Silas [DNA language models are powerful zero-shot predictors of non-coding variant effects](https://www.biorxiv.org/content/10.1101/2022.08.22.504706v1)
 - 5/23 Chris [Domain-adaptive neural networks improve supervised machine learning based on simulated population genetic data](https://www.biorxiv.org/content/10.1101/2023.03.01.529396v1)
