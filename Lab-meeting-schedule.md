@@ -5,12 +5,12 @@ Thursdays at 1pm. Presentation order is determined by Rochambeau (rock-paper-sci
 - 4/6 Organization
 - 4/13 Nathan and Andy
 - 4/20 [Walid Mawass](https://www.masellab.org/people/walid-mawass) (current postdoc with Joanna Masel at U. Arizona)
-- 4/27 Peter + Jiseon
+- 4/27 Peter and Jiseon
 - 5/4 M'Lint
 - 5/11 Nate and Gilia
 - 5/18 Gabby and Anastasia
-- 5/25 Scott and Murillo
-- 6/1 Clara and Jasmin
+- 5/25 Scott and Murillo (?)
+- 6/1 Clara and Jasmin (?)
 - 6/8 Chris and Victoria
 
 # Winter 2023
