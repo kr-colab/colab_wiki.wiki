@@ -408,4 +408,4 @@ it's from
 ```
 and is actually *taking precedence* over the conda-installed packages that would end up in the last directory in `sys.path`.)
 
-4. Note that executables like `jupyter` are just a thin wrapper around something like `import jupyter_core`, and so even if `which jupyter` shows something in your conda directory, the jupyter package that it loads might be elsewhere (yes this can happen).
+4. Note that executables like `jupyter` are just a thin wrapper around something like `import jupyter_core`, and so even if `which jupyter` shows something in your conda directory, the jupyter package that it loads might be elsewhere (yes [this happens](https://github.com/conda-forge/python-feedstock/issues/171)).
