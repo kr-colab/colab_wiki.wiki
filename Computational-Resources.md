@@ -2,6 +2,8 @@ We have a ton of computer power in the lab but sometimes it's a lot to keep trac
 The goal with this page is to make a guide to those resources, both to help newcomers to the group
 and to help old folks remember what we have.
 
+**Warning:** below there's a lot of information about `conda`. HOWEVER, at time of writing (4/6/23) no-one uses conda because it's unusably slow; everyone uses [mamba](https://mamba.readthedocs.io/en/latest/installation.html) instead.
+
 # Sesame
 
 sesame is the development server for the group. It's a monsterous machine, which is meant for you to write code on as well as do analysis on. It has 80 Intel Xeon Gold 6148 CPU cores running at 2.40GHz, ~400Gb of RAM, and 2 GeForce RTX 2070 GPUs with 8Gb of memory each.
