@@ -365,6 +365,29 @@ This environment will now be available as a Jupyter kernel that you can choose i
 <img width="500" alt="Switching Jupyter notebook kernels" src="https://user-images.githubusercontent.com/66445895/227289534-06ff0560-4fb9-4da2-bdeb-46a09e85fee1.png">
 <img width="500" alt="Dropdown kernel menu with custom kernels" src="https://user-images.githubusercontent.com/66445895/227289544-553091ab-b00c-476c-9be5-4f9ec63b5174.png">
 
+# Debugging your python
 
+If your python breaks, especially if it won't load a package that you're sure you've installed, there's a good chance that it's because
+it's not looking for packages where you think it should be. For a handy guide of where python keeps its packages, see [this diagram](https://xkcd.com/1987/).
 
+But seriously, here's some things to look at to see if they all match up (e.g., is the python you're running really the one from your conda environment?)
 
+1. What version of python?
+```
+$ which python
+/home/peter/mambaforge/envs/psf/bin/python
+```
+
+2. Where are those packages installed from, and by who?
+```
+$ pip list -v
+Package                            Version     Location                                                     Installer
+---------------------------------- ----------- ------------------------------------------------------------ ---------
+aioeasywebdav                      2.4.0       /home/peter/mambaforge/envs/psf/lib/python3.10/site-packages conda
+aiofiles                           22.1.0      /home/peter/mambaforge/envs/psf/lib/python3.10/site-packages conda
+aiohttp                            3.7.4.post0 /home/peter/mambaforge/envs/psf/lib/python3.10/site-packages conda
+aiosqlite                          0.18.0      /home/peter/mambaforge/envs/psf/lib/python3.10/site-packages conda
+alabaster                          0.7.12      /home/peter/.local/lib/python3.10/site-packages              pip
+```
+
+3. Note that executables like `jupyter` are just a thin wrapper around something like `import jupyter_core`, and so even if `which jupyter` shows something in your conda directory, the jupyter package that it loads might be elsewhere (yes this can happen).
