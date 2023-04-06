@@ -392,4 +392,20 @@ aiosqlite                          0.18.0      /home/peter/mambaforge/envs/psf/l
 alabaster                          0.7.12      /home/peter/.local/lib/python3.10/site-packages              pip
 ```
 
-3. Note that executables like `jupyter` are just a thin wrapper around something like `import jupyter_core`, and so even if `which jupyter` shows something in your conda directory, the jupyter package that it loads might be elsewhere (yes this can happen).
+3. Where does python look for modules? We can see this in `sys.path`; earlier entries take precedence.
+```
+$ python
+>>> import sys
+>>> sys.path
+['', '/home/peter/mambaforge/envs/psf/lib/python310.zip', '/home/peter/mambaforge/envs/psf/lib/python3.10', '/home/peter/mambaforge/envs/psf/lib/python3.10/lib-dynload', '/home/peter/.local/lib/python3.10/site-packages', '/home/peter/mambaforge/envs/psf/lib/python3.10/site-packages']
+```
+(Note that one of those entries is *not* in the conda environment;
+it's from
+```
+>>> import site
+>>> site.USER_SITE
+'/home/peter/.local/lib/python3.10/site-packages'
+```
+and is actually *taking precedence* over the conda-installed packages that would end up in the last directory in `sys.path`.)
+
+4. Note that executables like `jupyter` are just a thin wrapper around something like `import jupyter_core`, and so even if `which jupyter` shows something in your conda directory, the jupyter package that it loads might be elsewhere (yes this can happen).
