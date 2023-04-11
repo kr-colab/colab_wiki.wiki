@@ -2,7 +2,7 @@
 
 - 4/11 Jordan A. [Deep Learning Based Text Classification: A Comprehensive Review](https://arxiv.org/pdf/2004.03705.pdf)
 - 4/18 Chris [Domain-adaptive neural networks improve supervised machine learning based on simulated population genetic data](https://www.biorxiv.org/content/10.1101/2023.03.01.529396v1)
-                *** NOTE: everything shifted a week, since the original scheduling ***
+-                 *** NOTE: everything shifted a week, since the original scheduling ***
 - 4/25 Andy [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 - 5/2 [Improving Language Understanding by Generative Pre-Training](https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/language-unsupervised/language_understanding_paper.pdf)
 - 5/9 [ProtVec](https://arxiv.org/abs/1503.05140)
