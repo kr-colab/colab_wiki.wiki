@@ -46,7 +46,7 @@ Additional points for using `kerngpu`:
 * Add the slurm flag `#SBATCH --gres=gpu:1` to make the GPU available for your job.
 * Request a particular node within the `kerngpu` partition, e.g. sbatch -w n244 <job_script>
 
-# Permissions for shared directories
+## Permissions for shared directories
 
 By default, your `umask` is `0022`, which means that new files you create will not be writeable by others in the same group.
 To work on a shared directory, therefore, you need to run `umask 0002`, or else others won't be able to edit or remove
@@ -62,7 +62,7 @@ or edit your `.git/config` to include the line `sharedRepository = true` under t
 Additionally, `getfacl` and `setfacl` are helpful for viewing and changing specific user's permissions on talapas,
 which can be read about further [here](https://hpcrcf.atlassian.net/servicedesk/customer/portal/1/article/1457586177).
 
-## Resource allocation
+## Resource allocation: examining jobs using slurm
 
 talapas uses [SLURM](https://slurm.schedmd.com/overview.html) to manage job scheduling and resources allocation.
 SLURM decides which jobs to run and in which order to run them.
@@ -129,6 +129,33 @@ This is a case where I am over-allocating memory. I should reduce my requirement
 - adjust the resources allocated with some excess margin (e.g., by allocating 20% more RAM than the mean amount of ram your test jobs used).
 
 If you are using `snakemake` to manage your analyses, then you could allow `snakemake` to adapt the amount of resources it uses by using the parameter `attempt` (see [here](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html?highlight=attempt#resources)).
+
+## Finding job IDs of recent jobs
+
+To see info about finished jobs, you can use `seff -j <jobid>` as above;
+however, how do you find out the jobid?
+For this you can use `sacct` (which also can tell you info about the jobs).
+For instance, to see some info about all the jobs that you started in the last hour, do
+```
+sacct -X --start now-1hours -o jobid,jobname,state,exitcode,elapsed
+```
+For instance, here I see one interactive job, one killed due to OOM, and two running jobs:
+```
+$ sacct -X --start now-1hours -o jobid,jobname,state,exitcode,elapsed
+JobID           JobName      State ExitCode    Elapsed 
+------------ ---------- ---------- -------- ---------- 
+25704322     smk-test_+ OUT_OF_ME+    0:125   01:08:18 
+25704325           bash    RUNNING      0:0   01:18:41 
+25704326     smk-test_+    RUNNING      0:0   00:34:37 
+25704327     smk-cross+    RUNNING      0:0   00:10:38 
+25704328     smk-cross+    RUNNING      0:0   00:10:38 
+```
+
+To get info about usage, you need to remove the `-X`, e.g.:
+```
+sacct -X --start now-1hours -o jobid,jobname,state,maxrss,avecpu,exitcode,elapsed
+```
+To see a list of available fields, see `man sacct`.
 
 ## Why is the cluster so busy?
 
