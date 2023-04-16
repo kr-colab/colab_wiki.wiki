@@ -137,8 +137,9 @@ however, how do you find out the jobid?
 For this you can use `sacct` (which also can tell you info about the jobs).
 For instance, to see some info about all the jobs that you started in the last hour, do
 ```
-sacct -X --start now-1hours -o jobid,jobname,state,exitcode,elapsed
+sacct -X --start now-1hours -o jobid,jobname%30,state,exitcode,elapsed
 ```
+(The `%30` is to be able to see the full jobname.)
 For instance, here I see one interactive job, one killed due to OOM, and two running jobs:
 ```
 $ sacct -X --start now-1hours -o jobid,jobname,state,exitcode,elapsed
