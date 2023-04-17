@@ -51,7 +51,7 @@ Additional points for using `kerngpu`:
 By default, your `umask` is `0022`, which means that new files you create will not be writeable by others in the same group.
 To work on a shared directory, therefore, you need to run `umask 0002`, or else others won't be able to edit or remove
 the files you've created.
-An easy way to do this is to put `umask 0022` in your `~/.bashrc`.
+An easy way to do this is to put `umask 0002` in your `~/.bashrc`.
 
 Furthermore, you might need to configure git to behave well as a shared repository
 (otherwise, other people will get permissions errors when doing `git fetch`, for instance).
