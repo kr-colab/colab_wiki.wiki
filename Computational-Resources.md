@@ -246,7 +246,7 @@ won't get run very often by the scheduler.
 You can get information about how effeciently your jobs have done in the past
 with the `reportseff` command, available [as a python package](https://pypi.org/project/reportseff/) that you need to install.
 
-## Hack to give your jobs more time
+## Hack to give your jobs more time (this doesn't work)
 
 ```
 $ squeue -u <YOUR_USERNAME>  --long | awk '{print $1}' | xargs -n1 -I{} scontrol update jobid={} TimeLimit=0-1:00:0. # new time limit
@@ -341,6 +341,14 @@ slim -v
 ```
 
 ## Setting up Tensorflow to work with GPUs on talapas
+
+To enable your account to download `tensorflow-gpu`, you need to first run:
+```
+export CONDA_OVERRIDE_CUDA=11.5.1
+module load cuda/11.5.1
+```
+
+Then you can install:
 
 ```
 conda create -n tf-gpu -c conda-forge -c anaconda tensorflow-gpu
