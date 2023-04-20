@@ -445,3 +445,16 @@ it's from
 and is actually *taking precedence* over the conda-installed packages that would end up in the last directory in `sys.path`.)
 
 4. Note that executables like `jupyter` are just a thin wrapper around something like `import jupyter_core`, and so even if `which jupyter` shows something in your conda directory, the jupyter package that it loads might be elsewhere (yes [this happens](https://github.com/conda-forge/python-feedstock/issues/171)).
+
+# handy code to autoselect a GPU on e.g. Poppy
+
+```python
+import os
+import gpustat
+
+stats = gpustat.GPUStatCollection.new_query()
+ids = map(lambda gpu: int(gpu.entry['index']), stats)
+ratios = map(lambda gpu: float(gpu.entry['memory.used'])/float(gpu.entry['memory.total']), stats)
+bestGPU = min(zip(ids, ratios), key=lambda x: x[1])[0]
+os.environ['CUDA_VISIBLE_DEVICES'] = str(bestGPU)
+```
