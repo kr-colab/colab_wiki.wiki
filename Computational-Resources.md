@@ -252,7 +252,75 @@ with the `reportseff` command, available [as a python package](https://pypi.org/
 $ squeue -u <YOUR_USERNAME>  --long | awk '{print $1}' | xargs -n1 -I{} scontrol update jobid={} TimeLimit=0-1:00:0. # new time limit
 ```
 
+## Using VSCode on talapas and connecting a jupyter notebook to an allocated node  
+
+This section assumes you have some familiarity with VSCode,
+but hopefully makes enough sense if you're brand new to it.
+
+Install the Remote-SSH from the extensions tab 
+(vertical bar on the left looks like 2X2 of block squares with one disconnected). 
+
+<img width="338" alt="Screenshot 2023-04-21 at 6 48 26 AM" src="https://user-images.githubusercontent.com/5741919/233640023-ee498569-5026-4506-a2fc-15010dd8d386.png">
+
+Next add a new remote host to your local computer's ssh config file. 
+On unix this can be made or found at `~/.ssh.config`,
+
+```
+Host talapas
+    HostName talapas-ln1.uoregon.edu
+    User your-talapas-username-here
+```
+
+Remote-SSH should have made a "Remote Explorer" tab on the left vertical bar
+and you should now have a "talapas" option under the `>Remote >SSH` menu
+(if not, try clicking the refresh button next to ">Remote", quitting and reopening VSCode, or asking a friend).
+On that menu, to the right of talapas, you can click on the `->` to connect in your current window or the `+` square to open VSCode on talapas in a new window.
+
+<img width="336" alt="Screenshot 2023-04-21 at 6 57 41 AM" src="https://user-images.githubusercontent.com/5741919/233641828-fed0de46-181b-4d55-953d-41e383febbba.png">
+
+Great, you can now use VSCode as you normally would, but on talapas 😎  
+But you're on the headnode, so can't do heavy computing.
+We can run a Jupyter notebook in VSCode on a talapas node with a few extra steps. 
+
+Use your favorite command to start a new interactive session in `top` or `tmux` (or whatever to keep it running without you connected)
+
+```bash
+tmux new -s nb
+
+#4Gb for 8 hours, smoll
+srun -v --account kernlab --partition kern --pty --mem 4G --time 8:00:00 bash -ili;
+```
+
+Note which node you were allocated in your bash prompt (mine currently shows `stittes@n286 kernlab$`)
+
+Now add/edit a second Host in your local computer's ssh config
+
+```
+Host talapas_nb
+    HostName n286
+    User your-talapas-username-here
+    ProxyJump your-talapas-username-here@talapas-ln1.uoregon.edu
+```
+
+It's important that your `HostName` node matches the one you were allocated with your srun command.
+Talapas will not allow you to ssh on to a node you don't have allocated,
+so next steps will fail if the `HostName` doesn't match an existing allocation.
+
+As above, you should now have a `talapas_nb` on your Remote Explorer that you can connect to as you would any other remote host. 
+
+You can now create a new jupyter notebook that is allocated on a node! 
+
+<img width="609" alt="Screenshot 2023-04-21 at 7 16 37 AM" src="https://user-images.githubusercontent.com/5741919/233645571-f0a9c77d-1032-4751-8dae-fdde0057f2df.png">
+
+[You might prefer the OnDemand approach](#Using-your-conda-environments-with-"Open-OnDemand"-juypter-sessions-on-Talapas), 
+but if you already like VSCode this is a nice option .
+It also makes it simpler to use your conda environments (just "select Kernel" from top right on window)
+
+<img width="338" alt="Screenshot 2023-04-21 at 7 26 42 AM" src="https://user-images.githubusercontent.com/5741919/233647682-b7de879f-a8b8-422b-af51-fe1e156d07cd.png">
+
+
 ## Setting up your python environment on Talapas
+
 
 One way to make sure you've got the python libraries you need,
 especially if you need up-to-date tskit, for instance, is to use conda.
