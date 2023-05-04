@@ -3,7 +3,7 @@ Conference spreadsheet: [here](https://docs.google.com/spreadsheets/d/1m2puZQ4x0
 Thursdays at 1pm. Presentation order is determined by Rochambeau (rock-paper-scissors).
 
 - 4/6 Organization
-- 4/13 Nathan and Andy
+- 4/13 Nathan and Peter
 - 4/20 [Walid Mawass](https://www.masellab.org/people/walid-mawass) (current postdoc with Joanna Masel at U. Arizona)
 - 4/27 Jiseon and Chris
 - 5/4 M'Lint
@@ -11,7 +11,7 @@ Thursdays at 1pm. Presentation order is determined by Rochambeau (rock-paper-sci
 - 5/18 Gabby and Anastasia
 - 5/25 Scott and Murillo (?)
 - 6/1 Clara and Jasmin (?)
-- 6/8 Victoria and Peter
+- 6/8 Victoria and Andy
 
 # Winter 2023
 
