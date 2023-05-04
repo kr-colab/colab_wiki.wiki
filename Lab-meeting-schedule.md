@@ -11,7 +11,7 @@ Thursdays at 1pm. Presentation order is determined by Rochambeau (rock-paper-sci
 - 5/18 Gabby and Anastasia
 - 5/25 Scott and Murillo (?)
 - 6/1 Clara and Jasmin (?)
-- 6/8 Victoria and Andy
+- 6/8 Victoria and Caleb and Andy
 
 # Winter 2023
 
