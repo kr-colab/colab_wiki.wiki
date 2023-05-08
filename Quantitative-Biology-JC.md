@@ -4,7 +4,7 @@
 - 4/18 Chris [Domain-adaptive neural networks improve supervised machine learning based on simulated population genetic data](https://www.biorxiv.org/content/10.1101/2023.03.01.529396v1)
 - 4/25 Andy [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 - 5/2 [Improving Language Understanding by Generative Pre-Training](https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/language-unsupervised/language_understanding_paper.pdf)
-- 5/9 [Temporal Graph Networks for Deep Learning on Dynamic Graphs](https://arxiv.org/abs/2006.10637)
+- 5/9 Murillo [Temporal Graph Networks for Deep Learning on Dynamic Graphs](https://arxiv.org/abs/2006.10637)
 - 5/16 Jordan R. [DNABERT: pre-trained Bidirectional Encoder Representations from Transformers model for DNA-language in genome](https://academic.oup.com/bioinformatics/article/37/15/2112/6128680)
 - 5/30 Silas [DNA language models are powerful zero-shot predictors of non-coding variant effects](https://www.biorxiv.org/content/10.1101/2022.08.22.504706v1)
 - 6/6 David "The Hoff" Hasselhoff [The frontier of simulation-based inference](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7720103/pdf/pnas.201912789.pdf)
