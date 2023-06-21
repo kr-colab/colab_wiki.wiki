@@ -5,7 +5,7 @@ latest population genetics papers!
 - 6/29 M'Jordan -- Baboon Wavelets, the final frontier -- https://www.biorxiv.org/content/10.1101/2023.05.25.542345v2
 - 7/6 Murillo -- [Reconstructing cell type evolution across species through cell phylogenies of single-cell RNAseq data
 ](https://www.biorxiv.org/content/10.1101/2023.05.18.541372v2)
-- 7/13
+- 7/13 Nate -- [Genes, Genealogies, Geography of Quebec](https://www.biorxiv.org/content/10.1101/2022.07.20.500680v1)
 
 # Spring 2023
 (spring/summer conference spreadsheet: [here](https://docs.google.com/spreadsheets/d/1m2puZQ4x0zoZmuvbCc8A1-7IqeXV_1hFPUVwH-Pou8M/edit#gid=0))
