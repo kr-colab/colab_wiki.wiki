@@ -2,7 +2,7 @@
 latest population genetics papers!
 
 - 6/22 Andy -- https://www.biorxiv.org/content/10.1101/2023.04.27.538386v1
-- 6/29
+- 6/29 M'Jordan -- Not sure yet, maybe space bears (https://www.nature.com/articles/s42003-023-04514-w#Sec14)
 - 7/6
 - 7/13
 
