@@ -1,6 +1,10 @@
 # Summer 2023
-(reading papers?)
+latest population genetics papers!
 
+- 6/22 Andy -- https://www.biorxiv.org/content/10.1101/2023.04.27.538386v1
+- 6/29
+- 7/6
+- 7/13
 
 # Spring 2023
 (spring/summer conference spreadsheet: [here](https://docs.google.com/spreadsheets/d/1m2puZQ4x0zoZmuvbCc8A1-7IqeXV_1hFPUVwH-Pou8M/edit#gid=0))
