@@ -6,10 +6,11 @@ latest population genetics papers!
 - 7/6 Murillo -- [Reconstructing cell type evolution across species through cell phylogenies of single-cell RNAseq data
 ](https://www.biorxiv.org/content/10.1101/2023.05.18.541372v2)
 - 7/13 SMBE feedback
-- 7/20 Jiseon -- [On the origin and structure of haplotype blocks](https://onlinelibrary.wiley.com/doi/10.1111/mec.16793)
+- 7/20 skip
 - smbe??
 - 8/03 Scott -- [TRAILS: tree reconstruction of ancestry using incomplete lineage sorting](https://www.biorxiv.org/content/10.1101/2023.06.22.546039v2)
 - 8/10 Nate -- [Genes, Genealogies, Geography of Quebec](https://www.biorxiv.org/content/10.1101/2022.07.20.500680v1)
+- 8/17 Jiseon -- [On the origin and structure of haplotype blocks](https://onlinelibrary.wiley.com/doi/10.1111/mec.16793)
 
 # Spring 2023
 (spring/summer conference spreadsheet: [here](https://docs.google.com/spreadsheets/d/1m2puZQ4x0zoZmuvbCc8A1-7IqeXV_1hFPUVwH-Pou8M/edit#gid=0))
