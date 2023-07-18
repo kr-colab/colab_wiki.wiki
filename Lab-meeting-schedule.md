@@ -7,6 +7,7 @@ latest population genetics papers!
 ](https://www.biorxiv.org/content/10.1101/2023.05.18.541372v2)
 - 7/13 SMBE feedback
 - 7/20 skip
+- 7/27 Chris --[predicting genetic diversity from satellite images](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13775) (re-schedule this one as needed )
 - smbe??
 - 8/03 Scott -- [TRAILS: tree reconstruction of ancestry using incomplete lineage sorting](https://www.biorxiv.org/content/10.1101/2023.06.22.546039v2)
 - 8/10 Nate -- [Genes, Genealogies, Geography of Quebec](https://www.biorxiv.org/content/10.1101/2022.07.20.500680v1)
