@@ -12,7 +12,7 @@ latest population genetics papers!
 - 8/03 skip (sorry)
 - 8/10 Nate -- [Genes, Genealogies, Geography of Quebec](https://www.biorxiv.org/content/10.1101/2022.07.20.500680v1)
 - 8/17 Jiseon -- [On the origin and structure of haplotype blocks](https://onlinelibrary.wiley.com/doi/10.1111/mec.16793)
-- 9/7 Chris --[predicting genetic diversity from satellite images](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13775) (re-schedule this one as needed )
+- 9/7 Chris --[predicting genetic diversity from satellite images](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13775)
 - 9/24 Scott -- [TRAILS: tree reconstruction of ancestry using incomplete lineage sorting](https://www.biorxiv.org/content/10.1101/2023.06.22.546039v2)
 
 
