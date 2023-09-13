@@ -14,7 +14,7 @@ latest population genetics papers!
 - 8/17 Jiseon -- [On the origin and structure of haplotype blocks](https://onlinelibrary.wiley.com/doi/10.1111/mec.16793)
 - 9/7 Chris --[predicting genetic diversity from satellite images](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13775)
 - 9/14 Scott -- [TRAILS: tree reconstruction of ancestry using incomplete lineage sorting](https://www.biorxiv.org/content/10.1101/2023.06.22.546039v2)
-- 9/21 Jordan R. -- 
+- 9/21 Jordan R. -- research update! 
 
 
 # Spring 2023
