@@ -1,6 +1,6 @@
 # Fall 2023
 
--10/12 Matt Hahn -- poolseq recombination something something
+- 10/12 [Matt Hahn](https://hahnlab.sitehost.iu.edu/) -- poolseq recombination something something
 
 
 # Summer 2023
