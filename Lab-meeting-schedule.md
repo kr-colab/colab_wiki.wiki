@@ -1,5 +1,8 @@
 # Fall 2023
 
+-10/12 Matt Hahn -- poolseq recombination something something
+
+
 # Summer 2023
 latest population genetics papers!
 
