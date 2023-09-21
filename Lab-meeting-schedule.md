@@ -1,5 +1,6 @@
 # Fall 2023
 
+- 9/28 Make schedule + Scott et al introduce "computers"
 - 10/12 [Matt Hahn](https://hahnlab.sitehost.iu.edu/) -- poolseq recombination something something
 
 
