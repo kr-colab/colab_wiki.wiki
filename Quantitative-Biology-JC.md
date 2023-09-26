@@ -1,13 +1,14 @@
 # Fall 2023
+Protein structure prediction / function / methodologies / ramifications? 💪 
 - 9/26 Organizational
-- 10/3
-- 10/10
-- 10/17
-- 10/24
-- 10/31
-- 11/7
-- 11/14
-- 11/21
+- 10/3 Jordan R. [AlphaFold](https://www.nature.com/articles/s41586-021-03819-2)
+- 10/10 Bruce [FoldSeek](https://www.nature.com/articles/s41587-023-01773-0)
+- 10/17 Nate [FoldTree](https://www.biorxiv.org/content/10.1101/2023.09.19.558401v1.full.pdf) Not fast or accurate!
+- 10/24 Clara [PrimateAI](https://www.nature.com/articles/s41588-018-0167-z) -fold 
+- 10/31 Chris [PrimateAI-3D!!](https://www.science.org/doi/10.1126/science.abn8197)
+- 11/7 Andy [LINSIGHT](https://www.nature.com/articles/ng.3810)
+- 11/14 TBD Deep mutation scanning?
+- 11/21 TBD ACTUAL SCHOOL 🧑‍🎓 🚫 🦃 
 - 11/28 PIZZA PARTY 🍕 🍻 
 
 # Spring 2023
@@ -46,7 +47,7 @@ Read some awesome popgen together
 
 # Fall 2022
 
-"Machine Learn with pytorch and scikit-learn"
+"Machine Learning with pytorch and scikit-learn"
 https://github.com/rasbt/machine-learning-book
 
 PDF can be downloaded from slack [here](https://kr-colab.slack.com/archives/CR3RULMBK/p1659193599357629)
