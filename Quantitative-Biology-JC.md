@@ -1,3 +1,15 @@
+# Fall 2023
+- 9/26 Organizational
+- 10/3
+- 10/10
+- 10/17
+- 10/24
+- 10/31
+- 11/7
+- 11/14
+- 11/21
+- 11/28 PIZZA PARTY 🍕 🍻 
+
 # Spring 2023
 
 - 4/11 Jordan A. [Deep Learning Based Text Classification: A Comprehensive Review](https://arxiv.org/pdf/2004.03705.pdf)
