@@ -1,8 +1,17 @@
 # Fall 2023
 
-- 9/28 Make schedule + Scott et al introduce "computers"
-- 10/12 [Matt Hahn](https://hahnlab.sitehost.iu.edu/) -- poolseq recombination something something
-
+- 9/28: Make schedule + Scott et al introduce "computers"
+- 10/5: Nate (tsupdate) and Silas (octop*)
+- 10/12: [Matt Hahn](https://hahnlab.sitehost.iu.edu/) -- poolseq recombination something something
+- 10/14 Eclipse!!!
+- 10/19: Angel (barnacles) & Bob (?)
+- 10/26: Clara (sweeps) & M'Jordan (m'things)
+- 11/2: Jiseon (pgiNN) & Chris (mapNN)
+- 11/9: Victoria (cichlids) & Bruce (uncertainness)
+- 11/16: Anastasia (worms) & Scott (mosquitos)
+- Sunday 11/18 (?): Labsgiving at Andy's
+- 11/30: Gilia (spaghetti) & Caleb (coevolution)
+- 12/7: Jordan (ecolocator) & Peter (unimportant things)
 
 # Summer 2023
 latest population genetics papers!
