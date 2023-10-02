@@ -299,7 +299,7 @@ Now add/edit a second Host in your local computer's ssh config
 Host talapas_nb
     HostName n286
     User your-talapas-username-here
-    ProxyJump your-talapas-username-here@talapas-ln1.uoregon.edu
+    ProxyJump your-talapas-username-here@login.talapas.uoregon.edu
 ```
 
 It's important that your `HostName` node matches the one you were allocated with your srun command.
