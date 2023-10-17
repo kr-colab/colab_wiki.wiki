@@ -4,8 +4,8 @@
 - 10/5: Nate (tsupdate) and Silas (octop*)
 - 10/12: [Matt Hahn](https://hahnlab.sitehost.iu.edu/) -- poolseq recombination something something
 - 10/14 Eclipse!!!
-- 10/19: Angel (barnacles) & Bob (?)
-- 10/26: Clara (sweeps) & M'Jordan (m'things)
+- 10/19: Angel (barnacles) & M'Jordan (m'jobs)
+- 10/26: Clara (sweeps) & Bob (?) 
 - 11/2: Jiseon (pgiNN) & Chris (mapNN)
 - 11/9: Victoria (cichlids) & Bruce (uncertainness)
 - 11/16: Anastasia (worms) & Scott (mosquitos)
