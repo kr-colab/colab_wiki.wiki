@@ -7,7 +7,7 @@ Protein structure prediction / function / methodologies / ramifications? 💪
 - 10/24 Clara [PrimateAI](https://www.nature.com/articles/s41588-018-0167-z) -fold 
 - 10/31 Chris [PrimateAI-3D!!](https://www.science.org/doi/10.1126/science.abn8197)
 - 11/7 Andy [LINSIGHT](https://www.nature.com/articles/ng.3810)
-- 11/14 TBD Deep mutation scanning?
+- 11/14 Angel [Deep mutation scanning](https://doi.org/10.1186/s13059-017-1272-5)
 - 11/21 TBD ACTUAL SCHOOL 🧑‍🎓 🚫 🦃 
 - 11/28 PIZZA PARTY 🍕 🍻 
 
