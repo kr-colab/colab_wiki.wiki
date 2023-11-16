@@ -8,10 +8,10 @@
 - 10/26: Clara (sweeps) & Bob (?) 
 - 11/2: Jiseon (pgiNN) & Chris (mapNN)
 - 11/9: Victoria (cichlids) & Bruce (uncertainness)
-- 11/16: Anastasia (worms) & Scott (mosquitos)
 - Sunday 11/18 (?): Labsgiving at Andy's 🦃 
-- 11/30: Gilia (spaghetti) & Caleb (coevolution)
-- 12/7: Jordan (ecolocator) & Peter (unimportant things)
+- 11/30: Anastasia (worms) & Scott (mosquitos)
+- 12/7: Gilia (spaghetti) & Caleb (coevolution)
+- 12/14: Jordan (ecolocator) & Peter (unimportant things)
 
 # Summer 2023
 latest population genetics papers!
