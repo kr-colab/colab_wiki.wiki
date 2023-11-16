@@ -1,3 +1,6 @@
+# Winter 2024
+
+
 # Fall 2023
 
 - 9/28: Make schedule + Scott et al introduce "computers"
