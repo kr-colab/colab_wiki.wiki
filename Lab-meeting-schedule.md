@@ -10,7 +10,7 @@
 - 11/9: Victoria (cichlids) & Bruce (uncertainness)
 - Sunday 11/18 (?): Labsgiving at Andy's 🦃 
 - 11/30: Anastasia (worms) & Scott (mosquitos)
-- 12/7: *in PAC 301* Gilia (spaghetti) & Caleb (coevolution)
+- 12/7: Gilia (spaghetti) & Caleb (coevolution)
 - 12/14: Jordan (ecolocator) & Peter (unimportant things)
 
 # Summer 2023
