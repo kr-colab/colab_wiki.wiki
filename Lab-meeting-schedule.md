@@ -1,4 +1,16 @@
 # Winter 2024
+- 1/11: Make schedule + Jordan (LCC talk practice)
+- 1/18:
+- 1/25:
+- 2/1:
+- 2/8:
+- 2/15:
+- 2/22:
+- 2/29:
+- 3/7:
+- 3/14:
+- 3/21:
+- 3/28: SPRANG BREAK 🌞 :feelsgood: 
 
 
 # Fall 2023
