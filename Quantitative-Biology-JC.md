@@ -1,3 +1,12 @@
+# Winter 2023
+Recent popgen/ARG methods and theory
+- [Scaling DTWF likelihoods to Biobank](https://pubmed.ncbi.nlm.nih.gov/37724741/)
+- [ARGNeedle](https://www.nature.com/articles/s41588-023-01379-x)
+- [Genealogical likelihood](???)
+- [SINGER](???)
+- [CLUES2](???)
+- [ARG sparse LD estimators](???)
+
 # Fall 2023
 Protein structure prediction / function / methodologies / ramifications? 💪 
 - 9/26 Organizational
