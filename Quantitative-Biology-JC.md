@@ -6,6 +6,7 @@ Recent popgen/ARG methods and theory
 - [SINGER](???)
 - [CLUES2](???)
 - [ARG sparse LD estimators](???)
+- PBWT something something
 
 # Fall 2023
 Protein structure prediction / function / methodologies / ramifications? 💪 
