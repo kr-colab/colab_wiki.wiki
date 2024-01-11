@@ -1,15 +1,15 @@
 # Winter 2024
 - 1/11: Make schedule + Jordan (LCC talk practice)
-- 1/18:
-- 1/25:
-- 2/1:
-- 2/8:
-- 2/15:
-- 2/22:
-- 2/29:
-- 3/7:
-- 3/14:
-- 3/21:
+- 1/18: Peter (OSU prep) 
+- 1/25: Clara (Practice talk) + Nate (ancient samps.)
+- 2/1: Jiseon (??) 
+- 2/8: Jeff Ross-Ibarra 
+- 2/15: Chris (job and other cool things)
+- 2/22: Victoria (??) + Murillo? (practice defense)
+- 2/29: Gilia (ckmr) + Gabby (octos)
+- 3/7: Silas (Mint)
+- 3/14: Caleb (coevolution and grad school tea)
+- 3/21: Scott (TELLseq) + Angel (barnacles)
 - 3/28: SPRANG BREAK 🌞 :feelsgood: 
 
 
