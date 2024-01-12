@@ -4,7 +4,7 @@ Recent popgen/ARG methods and theory
 - 1/23: Jiseon [ARGNeedle](https://www.nature.com/articles/s41588-023-01379-x)
 - 1/30: [Scaling DTWF likelihoods to Biobank](https://pubmed.ncbi.nlm.nih.gov/37724741/)
 - 2/6: Murillo [Genealogical likelihood](https://www.biorxiv.org/content/10.1101/2023.10.10.561787v1)
-- 2/13: [CLUES2](https://www.biorxiv.org/content/10.1101/2023.12.16.572012v1.full.pdf+html)
+- 2/13: Angel [CLUES2](https://www.biorxiv.org/content/10.1101/2023.12.16.572012v1.full.pdf+html)
 - 2/20: Jordan R. [Sparse models of LD](https://www.nature.com/articles/s41588-023-01487-8)
 - 2/27: [SINGER](???)
 - 3/5: [PBWT? TreeWAS?](???)
