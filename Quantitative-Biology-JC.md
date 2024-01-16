@@ -1,13 +1,14 @@
 # Winter 2023
 Recent popgen/ARG methods and theory
-- 1/16: M'Nate[ARGWeaver](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1004342)
-- 1/23: Jiseon [ARGNeedle](https://www.nature.com/articles/s41588-023-01379-x)
-- 1/30: [Scaling DTWF likelihoods to Biobank](https://pubmed.ncbi.nlm.nih.gov/37724741/)
+- 1/23: M'Nate[ARGWeaver](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1004342)
+- 1/30: Jiseon [ARGNeedle](https://www.nature.com/articles/s41588-023-01379-x)
 - 2/6: Murillo [Genealogical likelihood](https://www.biorxiv.org/content/10.1101/2023.10.10.561787v1)
 - 2/13: Angel [CLUES2](https://www.biorxiv.org/content/10.1101/2023.12.16.572012v1.full.pdf+html)
 - 2/20: Jordan R. [Sparse models of LD](https://www.nature.com/articles/s41588-023-01487-8)
-- 2/27: [SINGER](???)
-- 3/5: [PBWT? TreeWAS?](???)
+- 2/27: [Scaling DTWF likelihoods to Biobank](https://pubmed.ncbi.nlm.nih.gov/37724741/)
+- 3/5: [SINGER](???)
+- 3/12: [PBWT? TreeWAS?](???)
+
 
 # Fall 2023
 Protein structure prediction / function / methodologies / ramifications? 💪 
