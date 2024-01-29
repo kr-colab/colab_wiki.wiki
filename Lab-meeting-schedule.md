@@ -5,7 +5,7 @@
 - 2/1: Jiseon (??) 
 - 2/8: Jeff Ross-Ibarra 
 - 2/15: Chris (will lead a paper, but someone else should take the slot)
-- 2/22: Victoria (??) + Murillo? (practice defense)
+- 2/22: Victoria (TAGC practice) + Murillo? (practice defense)
 - 2/29: Gilia (ckmr) + Gabby (octos)
 - 3/7: TAGC conference
 - 3/14: Caleb (coevolution and grad school tea) + Silas (Mint)
