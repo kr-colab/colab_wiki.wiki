@@ -6,7 +6,7 @@
 - 2/8: Jeff Ross-Ibarra 
 - 2/15: Chris (will lead a paper, but someone else should take the slot)
 - 2/22: Bianca pdoc talk
-- 2/29: Gilia (ckmr) + Gabby (octos)
+- 2/29: ~~Gilia (ckmr) + Gabby (octos)~~ Rex Jiang, Postdoc candidate
 - 3/7: TAGC conference
 - 3/14: Caleb (coevolution and grad school tea) + Silas (Mint)
 - 3/21: Scott (TELLseq) + Angel (barnacles)
