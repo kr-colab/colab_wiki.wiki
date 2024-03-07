@@ -15,7 +15,7 @@ bumped from Winter:
 - 2/22: Bianca pdoc talk
 - 2/29: ~~Gilia (ckmr) + Gabby (octos)~~ Rex Jiang, Postdoc candidate
 - 3/7: TAGC conference
-- 3/14: Caleb (coevolution and grad school tea) + Sam Champer (Mint)
+- 3/14: Caleb (coevolution and grad school tea) + Sam Champer
 - 3/21: Yun Deng
 - 3/28: SPRANG BREAK 🌞 :feelsgood: 
 
