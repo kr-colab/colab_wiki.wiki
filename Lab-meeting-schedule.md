@@ -1,4 +1,11 @@
+# Spring 2024
+
+bumped from Winter:
+- Silas (mint)
+- Scott (TELLseq) + Angel (barnacles)
+
 # Winter 2024
+
 - 1/11: Make schedule + Jordan (LCC talk practice)
 - 1/18: Peter (OSU prep) 
 - 1/25: Clara (Practice talk) + Nate (ancient samps.)
@@ -8,8 +15,8 @@
 - 2/22: Bianca pdoc talk
 - 2/29: ~~Gilia (ckmr) + Gabby (octos)~~ Rex Jiang, Postdoc candidate
 - 3/7: TAGC conference
-- 3/14: Caleb (coevolution and grad school tea) + Silas (Mint)
-- 3/21: Scott (TELLseq) + Angel (barnacles)
+- 3/14: Caleb (coevolution and grad school tea) + Sam Champer (Mint)
+- 3/21: Yun Deng
 - 3/28: SPRANG BREAK 🌞 :feelsgood: 
 
 
