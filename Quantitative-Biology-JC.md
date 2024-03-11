@@ -7,7 +7,7 @@ Recent popgen/ARG methods and theory
 - 2/20: Murillo [Genealogical likelihood](https://www.biorxiv.org/content/10.1101/2023.10.10.561787v1)
 - 2/27: [Scaling DTWF likelihoods to Biobank](https://pubmed.ncbi.nlm.nih.gov/37724741/)
 - 3/5: ???
-- 3/12: ???
+- 3/12: Andy [Tree sequences as a general-purpose tool for population genetic inference](https://www.biorxiv.org/content/10.1101/2024.02.20.581288v1)
 
 
 # Fall 2023
