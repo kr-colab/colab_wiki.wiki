@@ -1,7 +1,7 @@
 # Spring 2024
 
 bumped from Winter:
-- 4/4 Lab expectations / formalize schedule?
+- 4/4 Gabby (cephneuro practice talk) + lab expectations/formalize schedule? 
 - Silas (mint)
 - Scott (TELLseq) + Angel (barnacles)
 
