@@ -1,3 +1,16 @@
+# Spring 2024
+- 4/2: ORGANIZATION
+- 4/9: SCOTT << COUSINS, SCALLY, DURBIN - COBRAA
+- 4/16: ANGEL << Black walnut
+- 4/23: NATE << SCHUR - TREE BASED PBWT
+- 4/: JISEON << GRUNDLER - A GEOGRAPHIC BLAH BLAH HUMAN HISTORY
+- 5/: JORDON << SPEIDEL - F STATS ON TREES
+- 5/: ANDY << MATTHESION - GAN FOR OUTLIER DETECTION
+- 5/: TREE2VEC, DIFFERENTIABLE PHYLOGENETICS
+- 5/: HUANG, BALDING - IBD TREESEQUENCES
+- ?/?: SCOTT << mosquito stuff
+- ?/?: TERHORST - PSMC SCORE FUNCTION FAST
+
 # Winter 2023
 Recent popgen/ARG methods and theory
 - 1/23: M'Nate[ARGWeaver](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1004342)
