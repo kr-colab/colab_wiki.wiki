@@ -1,7 +1,7 @@
 # Spring 2024
 - 4/2: ORGANIZATION
 - 4/9: SCOTT << COUSINS, SCALLY, DURBIN - COBRAA
-- 4/16: ANGEL << Black walnut
+- 4/16: ANGEL << [Groh et al. Structural Polymorphism in Walnuts](https://doi.org/10.1101/2023.12.23.573205)
 - 4/23: NATE << SCHUR - TREE BASED PBWT
 - 4/: JISEON << GRUNDLER - A GEOGRAPHIC BLAH BLAH HUMAN HISTORY
 - 5/: JORDON << SPEIDEL - F STATS ON TREES
