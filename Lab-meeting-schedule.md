@@ -3,7 +3,8 @@
 bumped from Winter:
 - 4/4 Gabby (cephneuro practice talk) + lab expectations/formalize schedule? 
 - 4/11 Silas (mint)
-- 4/18 Scott (TELLseq) + Angel (barnacles)
+- 4/18 Jordan (practice proposal presentation)
+- 4/25 Scott (TELLseq) + Angel (barnacles)
 
 # Winter 2024
 
