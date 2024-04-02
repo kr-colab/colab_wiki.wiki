@@ -1,15 +1,14 @@
 # Spring 2024
 - 4/2: ORGANIZATION
-- 4/9: SCOTT << COUSINS, SCALLY, DURBIN - COBRAA
-- 4/16: ANGEL << [Groh et al. Structural Polymorphism in Walnuts](https://doi.org/10.1101/2023.12.23.573205)
-- 4/23: NATE << SCHUR - TREE BASED PBWT
-- 4/: JISEON << GRUNDLER - A GEOGRAPHIC BLAH BLAH HUMAN HISTORY
-- 5/: JORDON << SPEIDEL - F STATS ON TREES
-- 5/: ANDY << MATTHESION - GAN FOR OUTLIER DETECTION
-- 5/: TREE2VEC, DIFFERENTIABLE PHYLOGENETICS
-- 5/: HUANG, BALDING - IBD TREESEQUENCES
-- ?/?: SCOTT << mosquito stuff
-- ?/?: TERHORST - PSMC SCORE FUNCTION FAST
+- 4/9: SCOTT << COUSINS - ADMIXTURE PSMC >> https://www.biorxiv.org/content/10.1101/2024.03.24.586479v1
+- 4/16: ANGEL << GROH - BLACK WALNUT >> https://www.biorxiv.org/content/10.1101/2023.12.23.573205v2
+- 4/23: NATE << SHCHUR - TREE CONSISTENT PBWT >> https://www.biorxiv.org/content/10.1101/542035v1
+- 4/30: JISEON << GRUNDLER - GEOGRAPHY HUMAN HISTORY >> https://www.biorxiv.org/content/10.1101/2024.03.27.586858v1
+- 5/7: JORDON << SPEIDEL - F STATS ON TREES >>
+- 5/14: ANDY << MATTHESION - GAN FOR OUTLIER DETECTION >>
+- 5/21: ???? << TERHORST - PSMC SCORE FUNCTION >> https://www.biorxiv.org/content/10.1101/2024.03.25.586640v1
+- 5/28: SCOTT << ODARO - MOSSIE KNOCKDOWN >> https://www.biorxiv.org/content/10.1101/2024.03.13.584754v1
+- ?/??: ???? << HUANG - IBD TREESEQUENCES >> https://www.biorxiv.org/content/10.1101/2024.03.07.583855v1
 
 # Winter 2023
 Recent popgen/ARG methods and theory
