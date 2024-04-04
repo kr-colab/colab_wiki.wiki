@@ -2,9 +2,16 @@
 
 bumped from Winter:
 - 4/4 Gabby (cephneuro practice talk) + lab expectations/formalize schedule? 
-- 4/11 Silas (mint)
+- 4/11 Silas (m'lint) + Gilia
 - 4/18 Jordan (practice proposal presentation)
-- 4/25 Scott (TELLseq) + Angel (barnacles)
+- 4/25 Jana (bees) + Angel (barnacles)
+- 5/2 Andy (Lab expectations)
+- 5/9 Nate (Something) + Peter
+- 5/16 Scott (TELL[all]seq) + Jiseon (popgenSBI?)
+- 5/23 Clara (Spacey sweepy goodness) + Andy
+- 5/30 Anastasia (gene reg. networks) 
+- 6/6 Field day (picnic, water baloons, archery thing, gun range, axe throwing)
+- 6/13 Caleb (coevo and celebration)
 
 # Winter 2024
 
