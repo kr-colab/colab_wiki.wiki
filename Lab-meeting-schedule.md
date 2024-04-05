@@ -10,7 +10,7 @@ bumped from Winter:
 - 5/16 Scott (TELL[all]seq) + Jiseon (popgenSBI?)
 - 5/23 Clara (Spacey sweepy goodness) + Andy
 - 5/30 Anastasia (gene reg. networks) 
-- 6/6 Field day (picnic, water baloons, archery thing, gun range, axe throwing)
+- 6/6 Field day (picnic, water baloons, archery thing, gun range, axe throwing, Enchanted Forest)
 - 6/13 Caleb (coevo and celebration)
 
 # Winter 2024
