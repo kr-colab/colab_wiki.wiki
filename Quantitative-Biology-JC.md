@@ -2,7 +2,7 @@
 - 4/2: ORGANIZATION
 - 4/9: Scoot :: Cousins - Deep human population structure (https://www.biorxiv.org/content/10.1101/2024.03.24.586479v1)
 - 4/16: Angel :: Groh - Black walnut (https://www.biorxiv.org/content/10.1101/2023.12.23.573205v2)
-- 4/23: Nate :: Shchur - Tree consistent PBWT (https://www.biorxiv.org/content/10.1101/542035v1)
+- 4/23: Nate :: Shchur - Coalescence rates and migration (https://www.biorxiv.org/content/10.1101/2022.06.17.496540v1.full)
 - 4/30: Jiseon :: Grundler - Geographic human history (https://www.biorxiv.org/content/10.1101/2024.03.27.586858v1)
 - 5/7: Jordon :: Speidel - F-stats on trees (https://www.biorxiv.org/content/10.1101/2024.03.15.585102v1)
 - 5/14: Andy :: Riley - GAN for outlier detection (https://www.biorxiv.org/content/10.1101/2023.03.07.531546v2)
