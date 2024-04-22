@@ -4,7 +4,7 @@
 - 4/16: Angel :: Groh - Black walnut (https://www.biorxiv.org/content/10.1101/2023.12.23.573205v2)
 - 4/23: Nate :: Shchur - Tree consistent PBWT (https://www.biorxiv.org/content/10.1101/542035v1)
 - 4/30: Jiseon :: Grundler - Geographic human history (https://www.biorxiv.org/content/10.1101/2024.03.27.586858v1)
-- 5/7: Jordon :: Speidel - F-stats on trees (link?)
+- 5/7: Jordon :: Speidel - F-stats on trees (https://www.biorxiv.org/content/10.1101/2024.03.15.585102v1)
 - 5/14: Andy :: Riley - GAN for outlier detection (https://www.biorxiv.org/content/10.1101/2023.03.07.531546v2)
 - 5/21: ???? :: Terhorst - Fast PSMC score function (https://www.biorxiv.org/content/10.1101/2024.03.25.586640v1)
 - 5/28: Scoot :: Odaro - mosquito DDT resistance knockdown (https://www.biorxiv.org/content/10.1101/2024.03.13.584754v1)
