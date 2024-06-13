@@ -11,7 +11,8 @@ bumped from Winter:
 - 5/23 Clara (Spacey sweepy goodness) + Andy
 - 5/30 Anastasia (gene reg. networks) 
 - 6/6 Laurits Skov
-- 6/13 Caleb (coevo and celebration)
+- 6/13 ~~Caleb~~ (coevo and celebration and performing his civic duties)
+- 6/27 Angel and Clara (SMBE practice talk)
 
 # Winter 2024
 
