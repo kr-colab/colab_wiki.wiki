@@ -1,3 +1,7 @@
+# Summer 2024
+- 6/17 1-3 PM BIOLOGY GRADUATION! Congrats Murillo Victoria and Gabby
+- 6/27 Angel and Clara (SMBE practice talks)
+
 # Spring 2024
 
 bumped from Winter:
@@ -12,8 +16,6 @@ bumped from Winter:
 - 5/30 Anastasia (gene reg. networks) 
 - 6/6 Laurits Skov
 - 6/13 ~~Caleb~~ (coevo and celebration and performing his civic duties)
-- 6/17 1-3 PM BIOLOGY GRADUATION! Congrats Murillo Victoria and Gabby
-- 6/27 Angel and Clara (SMBE practice talk)
 
 # Winter 2024
 
