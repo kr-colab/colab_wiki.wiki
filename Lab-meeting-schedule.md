@@ -2,6 +2,7 @@
 - 6/17 1-3 PM BIOLOGY GRADUATION! Congrats Murillo Victoria and Gabby
 - 6/20 Andy will blather excitedly about pytorch lightning (unless there is real SCIENCE)
 - 6/27 Angel and Clara (SMBE practice talks)
+- 7/25 Silas has half baked ideas about roadkill and dispersal evolution
 - 8/1 Alex (SPUR practice talk)
 
 # Spring 2024
