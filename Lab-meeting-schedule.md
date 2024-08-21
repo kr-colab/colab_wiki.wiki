@@ -4,6 +4,7 @@
 - 6/27 Angel and Clara (SMBE practice talks)
 - 7/25 Silas has half baked ideas about roadkill and dispersal evolution
 - 8/1 Alex (SPUR practice talk)
+- 8/22 [Gregor Gorjanc](https://www.ed.ac.uk/roslin/highlanderlab/members/gregor-gorjanc) about what he does
 
 # Spring 2024
 
