@@ -5,7 +5,7 @@
 - 7/25 Silas has half baked ideas about roadkill and dispersal evolution
 - 8/1 Alex (SPUR practice talk)
 - 8/22 [Gregor Gorjanc](https://www.ed.ac.uk/roslin/highlanderlab/members/gregor-gorjanc) about what he does
-
+- 9/12 Sonia Cebrián Camisón (Dispersion and spatial genetic population structure in Culex mosquitoes)
 # Spring 2024
 
 bumped from Winter:
