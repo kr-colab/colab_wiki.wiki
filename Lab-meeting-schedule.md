@@ -1,4 +1,23 @@
+
+# Fall 2024
+
+- 9/26 Andy SOTL address
+- 10/3 🍎 🍯 board games?
+- 10/10 Angel?
+- 10/17 Manon Curaudeau / Gilia (practice talk for TWS)
+- 10/24 Silas / Clara? 
+- 10/31 Nate (phyloseminar practice)
+- 11/7 Thomas / Peter
+- 11/14 Jordan R. / Gabby 
+- 11/21 Scott / Jiseon 
+- 11/28 🦃 
+- 12/6 Ananya / Anastasia / aliteration 
+- 12/13 Kevin? / Andy 
+- 12/20 ❄️ 
+- 12/27 🎄 
+
 # Summer 2024
+
 - 6/17 1-3 PM BIOLOGY GRADUATION! Congrats Murillo Victoria and Gabby
 - 6/20 Andy will blather excitedly about pytorch lightning (unless there is real SCIENCE)
 - 6/27 Angel and Clara (SMBE practice talks)
