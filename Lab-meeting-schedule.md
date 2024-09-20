@@ -3,7 +3,7 @@
 
 - 9/26 Andy SOTL address
 - 10/3 🍎 🍯 board games?
-- 10/10 Angel?
+- 10/10 ~Angel~ (Note from @arcolon14: I'm unavailable this week)
 - 10/17 Manon Curaudeau / Gilia (practice talk for TWS)
 - 10/24 Silas / Clara? 
 - 10/31 Nate (phyloseminar practice)
