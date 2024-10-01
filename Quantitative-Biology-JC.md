@@ -1,15 +1,15 @@
 # Fall 2024
 - 10/1: Organization
-- 10/8:
-- 10/15:
-- 10/22
-- 10/29
-- 11/5
-- 11/12
-- 11/19
-- 11/26
-- 12/3
-- 12/10 
+- 10/8: chapter 3 LLM book, Ananya
+- 10/15: chapter 4 LLM, Jordan
+- 10/22: chapter ? LLM
+- 10/29: 
+- 11/5: George
+- 11/12: Thomas
+- 11/19: Angel
+- 11/26:
+- 12/3:
+- 12/10:
 
 
 
