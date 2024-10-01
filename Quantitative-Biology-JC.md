@@ -1,3 +1,19 @@
+# Fall 2024
+- 10/1: Organization
+- 10/8:
+- 10/15:
+- 10/22
+- 10/29
+- 11/5
+- 11/12
+- 11/19
+- 11/26
+- 12/3
+- 12/10 
+
+
+
+
 # Spring 2024
 - 4/2: ORGANIZATION
 - 4/9: Scoot :: Cousins - Deep human population structure (https://www.biorxiv.org/content/10.1101/2024.03.24.586479v1)
