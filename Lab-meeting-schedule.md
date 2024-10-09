@@ -4,7 +4,7 @@
 - 9/26 Andy SOTL address
 - 10/3 🍎 🍯 board games?
 - 10/10 Silas (Intro to Nextflow)
-- 10/17 Manon Curaudeau / Gilia (practice talk for TWS)
+- 10/17 Manon Curaudeau "A multidisciplinary approach to identify the animal reservoir(s) of the Monkeypox virus in Africa" / Gilia (practice talk for TWS)
 - 10/24 Angel / Clara? 
 - 10/31 Nate (phyloseminar practice)
 - 11/7 Thomas / Peter
