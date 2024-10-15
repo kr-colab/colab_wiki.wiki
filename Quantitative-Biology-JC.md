@@ -2,13 +2,13 @@
 - 10/1: Organization
 - 10/8: chapter 3 LLM book, Ananya
 - 10/15: chapter 4 LLM, Jordan
-- 10/22: chapter ? LLM
+- 10/22: chapter 5 LLM, Andy
 - 10/29: 
 - 11/5: George
 - 11/12: Thomas
 - 11/19: Angel
 - 11/26: Nate
-- 12/3:
+- 12/3: Ben
 - 12/10:
 
 
