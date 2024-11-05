@@ -4,7 +4,7 @@
 - 10/15: chapter 4 LLM, Jordan
 - 10/22: chapter 5 LLM, Andy
 - 10/29: Kevin Msprimeprime 
-- 11/5: George
+- 11/5: George [monosemanticity](https://transformer-circuits.pub/2023/monosemantic-features/index.html)
 - 11/12: Thomas
 - 11/19: Angel
 - 11/26: Nate
