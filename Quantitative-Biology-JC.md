@@ -6,7 +6,7 @@
 - 10/29: Kevin Msprimeprime 
 - 11/5: George [monosemanticity](https://transformer-circuits.pub/2023/monosemantic-features/index.html)
 - 11/12: Thomas [Overview of Deep Gen Models in Functional and Evolutionary Genomics](https://www.annualreviews.org/docserver/fulltext/biodatasci/6/1/annurev-biodatasci-020722-115651.pdf?expires=1731362548&id=id&accname=guest&checksum=99F5B1AF672EC40E6D3941CE539D804E)
-- 11/19: Angel
+- 11/19: Angel: Benegas et al. 2024 *arXiv* [Genomic Language Models: Opportunities and Challenges](https://arxiv.org/abs/2407.11435v2)
 - 11/26: Nate
 - 12/3: Ben
 - 12/10:
