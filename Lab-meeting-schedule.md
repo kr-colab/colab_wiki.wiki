@@ -11,8 +11,8 @@
 - 11/14 Jordan R. / Gabby 
 - 11/21 Scott / Jiseon 
 - 11/28 🦃 
-- 12/6 Ananya / Anastasia / aliteration 
-- 12/13 Kevin? / Andy 
+- 12/5 Ananya / Anastasia / aliteration 
+- 12/12 Kevin? / Andy / Zach
 - 12/20 ❄️ 
 - 12/27 🎄 
 
