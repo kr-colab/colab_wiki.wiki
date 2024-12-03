@@ -8,7 +8,7 @@
 - 11/12: Thomas [Overview of Deep Gen Models in Functional and Evolutionary Genomics](https://www.annualreviews.org/docserver/fulltext/biodatasci/6/1/annurev-biodatasci-020722-115651.pdf?expires=1731362548&id=id&accname=guest&checksum=99F5B1AF672EC40E6D3941CE539D804E)
 - 11/19: Angel: Benegas et al. 2024 *arXiv* [Genomic Language Models: Opportunities and Challenges](https://arxiv.org/abs/2407.11435v2)
 - 11/26: Ben [A guide to machine learning for biologists](https://www.nature.com/articles/s41580-021-00407-0)
-- 12/3: Nate
+- 12/3: Nate [GPN-MSA](https://www.biorxiv.org/content/10.1101/2023.10.10.561776v2)
 - 12/10:
 
 
