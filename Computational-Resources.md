@@ -135,7 +135,9 @@ If you are using `snakemake` to manage your analyses, then you could allow `snak
 To monitor the space used by users on the kern partition on Talapas and anticipate disk quota errors, one might check the usage with
 
 ```
-for USER in `ls /projects/kernlab/`; do grep $USER /home/.quota; done | awk '$2=="kernlab"' | sort -k4,4n
+for USER in `ls /projects/kernlab/`; do 
+  grep $USER /home/.quota; 
+done | awk '$2=="kernlab" {print $1": "int($4/1e6)}' | sort -k2,2n
 ```
 ... much faster than du, no permissions issues.
 
