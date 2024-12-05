@@ -130,6 +130,15 @@ This is a case where I am over-allocating memory. I should reduce my requirement
 
 If you are using `snakemake` to manage your analyses, then you could allow `snakemake` to adapt the amount of resources it uses by using the parameter `attempt` (see [here](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html?highlight=attempt#resources)).
 
+## Check quota usage on the kernlab partition
+
+To monitor the space used by users on the kern partition on Talapas and anticipate disk quota errors, one might check the usage with
+
+```
+for USER in `ls /projects/kernlab/`; do grep $USER /home/.quota; done | awk '$2=="kernlab"' | sort -k4,4n
+```
+... much faster than du, no permissions issues.
+
 ## Finding job IDs of recent jobs
 
 To see info about finished jobs, you can use `seff -j <jobid>` as above;
