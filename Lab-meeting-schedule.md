@@ -9,12 +9,12 @@
 - 10/31 Nate (phyloseminar practice)
 - 11/7 Thomas / Peter
 - 11/14 Jordan R. / Gabby 
-- 11/21 Scott / Jiseon 
+- 11/21 Fabian's interview 
 - 11/28 🦃 
 - 12/5 Ananya / Anastasia / aliteration 
 - 12/12 Kevin? / Andy / Zach
-- 12/20 ❄️ 
-- 12/27 🎄 
+- 12/19 Scott / Jiseon 
+- 12/26 🎄 
 
 # Summer 2024
 
