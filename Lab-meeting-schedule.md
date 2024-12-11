@@ -12,7 +12,7 @@
 - 11/21 Fabian's interview 
 - 11/28 🦃 
 - 12/5 Ananya / Anastasia / aliteration 
-- 12/12 Kevin? / Andy / Zach
+- 12/12 Kevin / Andy / Zach
 - 12/19 Scott / Jiseon 
 - 12/26 🎄 
 
