@@ -1,3 +1,16 @@
+# Winter 2024
+
+- 1/14 https://genome.cshlp.org/content/27/5/665.long
+- 1/21 https://www.nature.com/articles/nbt.4227
+- 1/28
+- 2/04 [The infinite sites model of genome evolution](https://www.pnas.org/doi/abs/10.1073/pnas.0805217105)
+- 2/11
+- 2/18
+- 2/25
+- 3/4
+- 3/11
+- 3/18
+
 # Fall 2024
 - 10/1: Organization
 - 10/8: chapter 3 LLM book, Ananya
@@ -9,7 +22,6 @@
 - 11/19: Angel: Benegas et al. 2024 *arXiv* [Genomic Language Models: Opportunities and Challenges](https://arxiv.org/abs/2407.11435v2)
 - 11/26: Ben [A guide to machine learning for biologists](https://www.nature.com/articles/s41580-021-00407-0)
 - 12/3: Nate [GPN-MSA](https://www.biorxiv.org/content/10.1101/2023.10.10.561776v2)
-- 12/10:
 
 
 
