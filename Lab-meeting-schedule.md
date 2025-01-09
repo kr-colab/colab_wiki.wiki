@@ -1,3 +1,16 @@
+# Winter 2025
+
+- 1/9 Get organized!
+- 1/16 Clara / Andy
+- 1/23 Thomas
+- 1/30 Kevin? 
+- 2/6 Angel / Gilia
+- 2/13 Ananya / Nate
+- 2/20 Sonia / Murillo?
+- 2/27 Peter / Silas
+- 3/6 Gabby / Scott
+- 3/13 Jordan / Anastasia
+- 3/20 Zach
 
 # Fall 2024
 
