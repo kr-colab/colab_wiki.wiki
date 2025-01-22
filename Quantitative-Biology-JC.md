@@ -2,7 +2,7 @@
 
 - 1/14 https://genome.cshlp.org/content/27/5/665.long
 - 1/21 https://www.nature.com/articles/nbt.4227
-- 1/28
+- 1/28 Thomas : https://www.nature.com/articles/s41588-023-01340-y
 - 2/04 [The infinite sites model of genome evolution](https://www.pnas.org/doi/abs/10.1073/pnas.0805217105)
 - 2/11
 - 2/18
