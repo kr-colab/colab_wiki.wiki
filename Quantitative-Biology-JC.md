@@ -4,7 +4,7 @@
 - 1/21 https://www.nature.com/articles/nbt.4227
 - 1/28 Thomas : https://www.nature.com/articles/s41588-023-01340-y
 - 2/04 [The infinite sites model of genome evolution](https://www.pnas.org/doi/abs/10.1073/pnas.0805217105)
-- 2/11
+- 2/11 [pan-MAN](https://www.biorxiv.org/content/10.1101/2024.07.02.601807v2)
 - 2/18
 - 2/25 Angel: Fangs & Edwards 2024 [House finch pangenome](https://doi.org/10.1073/pnas.2409943121)
 - 3/4
