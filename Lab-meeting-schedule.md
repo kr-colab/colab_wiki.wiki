@@ -6,11 +6,11 @@
 - 1/30 Kevin? 
 - 2/6 Angel / Gilia
 - 2/13 Ananya / Nate
-- 2/20 Sonia / Murillo?
+- 2/20 Sonia
 - 2/27 Peter / Silas
 - 3/6 Gabby / Scott
 - 3/13 Jordan / Anastasia
-- 3/20 Zach
+- 3/20 Zach / Murillo
 
 # Fall 2024
 
