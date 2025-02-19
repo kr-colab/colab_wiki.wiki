@@ -6,7 +6,7 @@
 - 2/04 [The infinite sites model of genome evolution](https://www.pnas.org/doi/abs/10.1073/pnas.0805217105)
 - 2/11 [pan-MAN](https://www.biorxiv.org/content/10.1101/2024.07.02.601807v2)
 - 2/18 Angel: Fangs & Edwards 2024 [House finch pangenome](https://doi.org/10.1073/pnas.2409943121)
-- 2/25 
+- 2/25 Luis: Groza et al. 2024 [GraffiTE](https://doi.org/10.1038/s41467-024-53294-2)
 - 3/4
 - 3/11
 - 3/18
