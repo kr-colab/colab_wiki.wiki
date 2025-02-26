@@ -7,8 +7,8 @@
 - 2/11 [pan-MAN](https://www.biorxiv.org/content/10.1101/2024.07.02.601807v2)
 - 2/18 Angel: Fangs & Edwards 2024 [House finch pangenome](https://doi.org/10.1073/pnas.2409943121)
 - 2/25 Luis: Groza et al. 2024 [GraffiTE](https://doi.org/10.1038/s41467-024-53294-2)
-- 3/4
-- 3/11
+- 3/4 Scott: Bolognini et al 2024 [Human Amylase](https://www.nature.com/articles/s41586-024-07911-1)
+- 3/11 ??: Secomandi et al 2025 [Review](https://www.nature.com/articles/s41588-024-02029-6)
 - 3/18
 
 # Fall 2024
