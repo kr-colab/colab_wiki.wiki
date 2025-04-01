@@ -1,7 +1,7 @@
 # Spring 2025
 - 4/1 Organize
 - 4/8 Andy 
-- 4/15 Angel
+- 4/15 Angel [Blain et al. 2025 *MBE*](https://doi.org/10.1093/molbev/msaf044)
 - 4/22 Kevin
 - 4/29 Ananya
 - 5/6 BoG? Jordan
