@@ -1,3 +1,16 @@
+# Spring 2025
+- 4/1 Organize
+- 4/8 Andy 
+- 4/15 Angel
+- 4/22 Kevin
+- 4/29 Ananya
+- 5/6 BoG? Jordan
+- 5/13 Sophia
+- 5/20 Scott
+- 5/27 Thomas
+- 6/3 Nate?
+- 6/10 🍕 🍌 
+
 # Winter 2024
 
 - 1/14 https://genome.cshlp.org/content/27/5/665.long
