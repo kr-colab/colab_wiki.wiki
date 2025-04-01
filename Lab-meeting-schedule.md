@@ -1,3 +1,16 @@
+# Spring 2025
+
+- 4/3 Organize
+- 4/10
+- 4/17
+- 4/24
+- 5/1
+- 5/8
+- 5/15
+- 5/22
+- 5/29
+- 6/5 Gabby's Defense 🎊 
+
 # Winter 2025
 
 - 1/9 Get organized!
