@@ -1,14 +1,15 @@
 # Spring 2025
 
-- 4/3 Organize
-- 4/10
-- 4/17
-- 4/24
-- 5/1
-- 5/8
-- 5/15
-- 5/22
-- 5/29
+- 4/3 Organize / Gilia
+- 4/10 Andy
+- 4/17 Ananya / Anastasia / alliteration
+- 4/24 Nate / Zach
+- 5/1 Clara / Jordan 
+- 5/8 Sophia / Gabby
+- 5/15 Angel / Scott 
+- 5/22 Kevin / Silas
+- 5/23 Banana party 🍌
+- 5/29 Peter / Thomas
 - 6/5 Gabby's Defense 🎊 
 
 # Winter 2025
