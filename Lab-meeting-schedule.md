@@ -11,6 +11,7 @@
 - 5/23 Banana party 🍌
 - 5/29 Peter / Thomas
 - 6/5 Gabby's Defense 🎊 
+- 6/12 [Swati Patel](https://sites.google.com/view/swatipatel)
 
 # Winter 2025
 
