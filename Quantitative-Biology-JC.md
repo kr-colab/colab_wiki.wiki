@@ -6,7 +6,7 @@
 - 4/29 Ananya: https://www.nature.com/articles/s42003-023-05352-6 
 - 5/6 BoG? Jordan
 - 5/13 Sophia
-- 5/20 Scott
+- 5/20 Scott: [Rats!](https://www.biorxiv.org/content/10.1101/2025.04.26.650778v1)
 - 5/27 Thomas
 - 6/3 Nate?
 - 6/10 🍕 🍌 
