@@ -533,3 +533,10 @@ ratios = map(lambda gpu: float(gpu.entry['memory.used'])/float(gpu.entry['memory
 bestGPU = min(zip(ids, ratios), key=lambda x: x[1])[0]
 os.environ['CUDA_VISIBLE_DEVICES'] = str(bestGPU)
 ```
+
+# Preventing automatic updates of GPU drivers
+Ubuntu uses `unattended-upgrades` to automatically update some packages (e.g. core libraries). 
+Nvidia libraries and drivers are included by default; an unfortunate consequence is that once 
+the drivers update then all GPUs will be offline until a reboot. Nvidia drivers can be excluded 
+from automatic updates by editing the `Unattended-Upgrade::Package-Blacklist` section of
+`/etc/apt/apt.conf.d/50unattended-upgrades`.
