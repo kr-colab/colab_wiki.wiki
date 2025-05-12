@@ -5,7 +5,7 @@
 - 4/22 Kevin: https://www.biorxiv.org/content/10.1101/2024.10.17.618932v2
 - 4/29 Ananya: https://www.nature.com/articles/s42003-023-05352-6 
 - 5/6 BoG? Jordan [A method for identifying spatially divergent selection in structured populations](https://www.biorxiv.org/content/10.1101/2025.02.23.639751v1)
-- 5/13 Sophia
+- 5/13 Sophia [The rarity of mutations and the inflation of bacterial effective population sizes](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.14501)
 - 5/20 Scott: [Rats!](https://www.biorxiv.org/content/10.1101/2025.04.26.650778v1)
 - 5/27 Thomas
 - 6/3 Nate?
