@@ -7,7 +7,7 @@
 - 5/1 Clara / Jordan 
 - 5/8 Sophia / ~~Gabby~~
 - 5/15 Angel / Scott 
-- 5/22 Kevin / Silas
+- 5/22 K̶e̶v̶i̶n̶ / Silas
 - 5/23 Banana party 🍌
 - 5/29 Peter / Thomas
 - 6/5 Gabby's Defense 🎊 
