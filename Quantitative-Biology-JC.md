@@ -8,7 +8,7 @@
 - 5/13 Sophia [The rarity of mutations and the inflation of bacterial effective population sizes](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.14501)
 - 5/20 Scott: [Rats!](https://www.biorxiv.org/content/10.1101/2025.04.26.650778v1)
 - 5/27 Thomas: https://onlinelibrary.wiley.com/doi/10.1111/mec.17772
-- 6/3 Nate?
+- 6/3 Nate: [deleterious distributions](https://www.pnas.org/doi/abs/10.1073/pnas.2503857122)
 - 6/10 🍕 🍌 
 
 # Winter 2024
