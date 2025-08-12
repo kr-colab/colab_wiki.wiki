@@ -1,3 +1,10 @@
+# Summer 2025
+- 7/3 Gio Mazzeo
+- 7/10 Jaxen
+- 7/24 check in
+- 7/31 Andy -- AI agents as robot buddies
+- 8/12 Andy: https://www.biorxiv.org/content/10.1101/2023.07.19.549703v4
+
 # Spring 2025
 
 - 4/3 Organize / Gilia
