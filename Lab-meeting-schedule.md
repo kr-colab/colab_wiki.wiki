@@ -1,3 +1,6 @@
+# Fall 2025
+- 10/9 Angel: OIMB seminar practice (~45 mins)
+
 # Summer 2025
 - 7/3 Gio Mazzeo
 - 7/10 Jaxen
