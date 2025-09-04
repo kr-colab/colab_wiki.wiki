@@ -1,5 +1,22 @@
 # Fall 2025
+- 9/25
+- 10/2
 - 10/9 Angel: OIMB seminar practice (~45 mins)
+- 10/16
+- 10/23
+- 10/30
+- 11/6
+- 11/13
+- 11/20
+- 11/27
+- 12/4
+- 12/11
+- 12/18
+- 12/25 ☃️
+- 1/1 🥂
+- 1/8
+- 1/15
+
 
 # Summer 2025
 - 7/3 Gio Mazzeo
@@ -8,8 +25,9 @@
 - 7/31 Andy -- AI agents as robot buddies
 - 8/12 Andy: https://www.biorxiv.org/content/10.1101/2023.07.19.549703v4
 - 8/21 Gilia defense practice talk
-- 9/04 Check-in
+- 9/4 Check-in
 - 9/11
+- 9/18
 
 # Spring 2025
 
