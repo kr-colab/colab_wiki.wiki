@@ -8,6 +8,8 @@
 - 7/31 Andy -- AI agents as robot buddies
 - 8/12 Andy: https://www.biorxiv.org/content/10.1101/2023.07.19.549703v4
 - 8/21 Gilia defense practice talk
+- 9/04 Check-in
+- 9/11
 
 # Spring 2025
 
