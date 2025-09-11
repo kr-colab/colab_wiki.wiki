@@ -1,6 +1,6 @@
 # Fall 2025
 - 9/25
-- 10/2
+- 10/2: Savanah
 - 10/9 Angel: OIMB seminar practice (~45 mins)
 - 10/16
 - 10/23
