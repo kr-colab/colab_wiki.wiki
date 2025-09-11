@@ -14,8 +14,8 @@
 - 12/18
 - 12/25 ☃️
 - 1/1 🥂
-- 1/8
-- 1/15
+- 1/8  
+- 1/15 
 
 
 # Summer 2025
@@ -26,8 +26,8 @@
 - 8/12 Andy: https://www.biorxiv.org/content/10.1101/2023.07.19.549703v4
 - 8/21 Gilia defense practice talk
 - 9/4 Check-in
-- 9/11
-- 9/18
+- 9/11 Jaxen: "Fluent Python" Book, Chap.1
+- 9/18 Amjad: "Fluent Python" Book, Chap.6 (+11?)
 
 # Spring 2025
 
