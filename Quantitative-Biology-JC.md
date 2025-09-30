@@ -1,3 +1,15 @@
+# Fall 2026 - Spatial / Modern popgen 
+- 9/30 Organize
+- 10/7 Amjad - (tentative) https://pmc.ncbi.nlm.nih.gov/articles/PMC11844421/
+- 10/14 Clara - https://www.biorxiv.org/content/10.1101/2025.05.29.656894v1.abstract
+- 10/21 Jordan - 
+- 10/28 Kevin - 
+- 11/4 Nate - 
+- 11/11 Andy - 
+- 11/18 Ananya - 
+- 11/25 Angel - 
+- 12/2 🍕 
+
 # Spring 2025
 - 4/1 Organize
 - 4/8 Andy 
