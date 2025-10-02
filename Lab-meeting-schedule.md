@@ -1,16 +1,19 @@
 # Fall 2025
-- 9/25
+
 - 10/2: Savanah
 - 10/9 Angel: OIMB seminar practice (~45 mins)
-- 10/16
-- 10/23
-- 10/30
-- 11/6 
-- 11/13
-- 11/20 Thomas
-- 11/27
-- 12/4
+- 10/16: Ananya
+- 10/23: Nate
+- 10/30: Clara job talk
+- 11/6: Scott, Jordan
+- 11/13: Silas, Kevin
+- 11/20: Thomas, Amjad
+- 11/27: :turkey:
+- 12/4: Anastasia, Peter
 - 12/11
+
+other days:
+
 - 12/18
 - 12/25 ☃️
 - 1/1 🥂
