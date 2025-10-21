@@ -5,8 +5,8 @@
 - 10/16: Ananya
 - 10/23: Nate
 - 10/30: Clara job talk
-- 11/6: Scott, Jordan
-- 11/13: Silas, Kevin
+- 11/6: Scott, Silas
+- 11/13: Jordan, Kevin
 - 11/20: Thomas, Amjad
 - 11/27: :turkey:
 - 12/4: Anastasia, Peter
