@@ -6,11 +6,11 @@
 - 10/23: Nate
 - 10/30: Clara job talk
 - 11/6: Scott, Silas
-- 11/13: Jordan, Kevin
+- 11/13: Kevin, Champer Lab
 - 11/20: Thomas, Amjad
 - 11/27: :turkey:
-- 12/4: Anastasia, Peter
-- 12/11
+- 12/4: Anastasia, Jordan
+- 12/11: Peter
 
 other days:
 
