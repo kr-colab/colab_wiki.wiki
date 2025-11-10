@@ -5,7 +5,7 @@
 - 10/21 Jordan - https://www.biorxiv.org/content/10.1101/2025.10.06.680724v1.full.pdf
 - 10/28 Kevin - https://doi.org/10.1093/g3journal/jkaf214
 - 11/4 Nate - https://www.biorxiv.org/content/10.1101/2025.10.02.680045v1.abstract
-- 11/11 Andy - 
+- 11/11 Andy - https://www.biorxiv.org/content/10.1101/2025.10.16.682899v1
 - 11/18 Ananya - 
 - 11/25 Angel - 
 - 12/2 🍕 
