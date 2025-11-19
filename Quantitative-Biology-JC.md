@@ -7,7 +7,7 @@
 - 11/4 Nate - https://www.biorxiv.org/content/10.1101/2025.10.02.680045v1.abstract
 - 11/11 Andy - https://www.biorxiv.org/content/10.1101/2025.10.16.682899v1
 - 11/18 Ananya - 
-- 11/25 Angel - 
+- 11/25 Angel - [Sethuraman et al. 2025](https://doi.org/10.1093/g3journal/jkaf180)
 - 12/2 🍕 
 
 # Spring 2025
