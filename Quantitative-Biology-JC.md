@@ -9,7 +9,7 @@
 - 2/24 Clara/Jordan 
 - 3/3  Scoot
 - 3/10 Ananya
-- 3/17 
+- 3/17 PIZZAAAA 🍕 🍺 
  
 
 
