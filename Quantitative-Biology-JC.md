@@ -1,4 +1,19 @@
-# Fall 2026 - Spatial / Modern popgen 
+# Winter 26 - Large Ne theory & pop gen 
+- 1/6 organize 
+- 1/13 Andy
+- 1/20 Nate 
+- 1/27 Amjad
+- 2/3  Anastasia
+- 2/10 Thomas 
+- 2/17 Kevin 
+- 2/24 Clara/Jordan 
+- 3/3  Scoot
+- 3/10 Ananya
+- 3/17 
+ 
+
+
+# Fall 2025 - Spatial / Modern popgen 
 - 9/30 Organize
 - 10/7 Amjad - (tentative) https://pmc.ncbi.nlm.nih.gov/articles/PMC11844421/
 - 10/14 Clara - https://www.biorxiv.org/content/10.1101/2025.05.29.656894v1.abstract
