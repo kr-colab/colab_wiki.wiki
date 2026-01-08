@@ -1,8 +1,8 @@
 # Winter 2026
 
 - 1/8: Organize and pics
-- 1/15: Ananya/Scooot
-- 1/22:
+- 1/15: Scooot
+- 1/22: Ananya 
 - 1/29: Alex
 - 2/5: Silas
 - 2/12: Andy
