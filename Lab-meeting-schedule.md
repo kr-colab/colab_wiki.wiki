@@ -1,3 +1,18 @@
+# Winter 2026
+
+- 1/8: Organize and pics
+- 1/15: Ananya/Scooot
+- 1/22:
+- 1/29: Alex
+- 2/5: Silas
+- 2/12: Andy
+- 2/19: Thomas/Jaxen
+- 2/26: Nate/Kevin
+- 3/5: Amjad/Anastasia
+- 3/12: Clara
+- 3/19: Jordan
+
+
 # Fall 2025
 
 - 10/2: Savanah
