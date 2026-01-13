@@ -2,7 +2,7 @@
 
 - 1/8: Organize and pics
 - 1/15: Scooot/Angeeeel
-- 1/22: 
+- 1/22: Peter
 - 1/29: Alex
 - 2/5: Silas
 - 2/12: Andy
