@@ -5,7 +5,7 @@
 - 1/27 Amjad
 - 2/3  Anastasia
 - 2/10 Thomas 
-- 2/17 Kevin 
+- 2/17 Kevin - https://doi.org/10.64898/2026.01.09.698000
 - 2/24 Clara/Jordan 
 - 3/3  Scoot
 - 3/10 Ananya
