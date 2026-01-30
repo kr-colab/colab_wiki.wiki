@@ -3,7 +3,7 @@
 - 1/13 Andy - Gillespie (1999) The Role of Population Size in Molecular Evolution. TPB. 
 - 1/20 Nate - https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1000304
 - 1/27 Amjad - https://www.desai-lab.com/publications/PDFs/koshelevadesai13.pdf
-- 2/3  Anastasia
+- 2/3  Anastasia - [Molecular hyperdiversity and evolution in very large populations](https://pmc.ncbi.nlm.nih.gov/articles/PMC4065115/) 
 - 2/10 Thomas 
 - 2/17 Kevin - https://doi.org/10.64898/2026.01.09.698000
 - 2/24 Clara/Jordan 
