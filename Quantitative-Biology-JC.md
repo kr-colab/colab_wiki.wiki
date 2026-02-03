@@ -4,7 +4,7 @@
 - 1/20 Nate - https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1000304
 - 1/27 Amjad - https://www.desai-lab.com/publications/PDFs/koshelevadesai13.pdf
 - 2/3  Anastasia - [Molecular hyperdiversity and evolution in very large populations](https://pmc.ncbi.nlm.nih.gov/articles/PMC4065115/) 
-- 2/10 Thomas 
+- 2/10 Thomas [The Idiot's Guide to Effective Population Size, RS Waples, 2025](https://doi.org/10.1111/mec.17670)
 - 2/17 Kevin - https://doi.org/10.64898/2026.01.09.698000
 - 2/24 Clara/Jordan 
 - 3/3  Scoot
