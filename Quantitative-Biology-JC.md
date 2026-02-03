@@ -8,7 +8,7 @@
 - 2/17 Kevin - https://doi.org/10.64898/2026.01.09.698000
 - 2/24 Clara/Jordan 
 - 3/3  Scoot
-- 3/10 Ananya
+- 3/10 Ananya: https://www.nature.com/articles/s41586-025-09437-6 (Ancient DNA connects large-scale migration with the spread of Slavs)
 - 3/17 PIZZAAAA 🍕 🍺 
  
 
