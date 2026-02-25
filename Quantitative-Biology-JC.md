@@ -7,7 +7,7 @@
 - 2/10 Thomas [The Idiot's Guide to Effective Population Size, RS Waples, 2025](https://doi.org/10.1111/mec.17670)
 - 2/17 Kevin - https://doi.org/10.64898/2026.01.09.698000
 - 2/24 Clara/Jordan [Phenotypic variation in populations of the mosquito vector, Aedes aegypti, and implications for predicting the effects of temperature and climate change on dengue transmission](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0013623)
-- 3/3  Scoot
+- 3/3  Scoot: https://academic.oup.com/mbe/article/36/9/2040/5435963
 - 3/10 Ananya: https://www.nature.com/articles/s41586-025-09437-6 (Ancient DNA connects large-scale migration with the spread of Slavs)
 - 3/17 PIZZAAAA 🍕 🍺 
  
