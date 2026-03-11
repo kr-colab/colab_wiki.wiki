@@ -9,7 +9,7 @@
 - 2/19: Thomas/Jaxen
 - 2/26: Nate/Kevin
 - 3/5: Amjad/Anastasia
-- 3/12: Clara/Scott
+- 3/12: Clara
 - 3/19: Jordan / Ananya
 
 
