@@ -1,6 +1,6 @@
 # Spring 26 - Robot Overlord Welcoming Ceremony (it's a cookbook)
 - 3/31 
-- 4/7  Scott
+- 4/7  Scott - [AI Fluency: Framework and Foundations](https://anthropic.skilljar.com/ai-fluency-framework-foundations) - [Learning Resources overview](https://www.anthropic.com/learn)
 - 4/14 Thomas
 - 4/21 Nate - Post 4/20 Philosophy session.  
 - 4/28 Angel
