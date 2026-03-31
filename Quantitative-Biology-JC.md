@@ -1,3 +1,16 @@
+# Spring 26 - Robot Overlord Welcoming Ceremony (it's a cookbook)
+- 3/31 
+- 4/7  Scott
+- 4/14 Thomas
+- 4/21 Nate - Post 4/20 Philosophy session.  
+- 4/28 Angel
+- 5/5  Jordan
+- 5/12 Amjad
+- 5/19 Clara
+- 5/26 Ananya
+- 6/2  Andy
+
+
 # Winter 26 - Large Ne theory & pop gen 
 - 1/6 organize 
 - 1/13 Andy - Gillespie (1999) The Role of Population Size in Molecular Evolution. TPB. 
