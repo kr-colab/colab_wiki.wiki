@@ -4,7 +4,7 @@
 - 4/09: Andy and Marius
 - 4/16: Scoot 
 - 4/23: Partay 🥳 🍥 :cool-s:
-- 4/30: Nate
+- 4/30: Nate and JAXson
 - 5/07: Peter
 - 5/14: Angel and Clara 
 - 5/21: Jordan and Amjad
