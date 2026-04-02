@@ -1,16 +1,16 @@
 # Spring 2026
 
 - 4/02: Organizing business
-- 4/09: 
-- 4/16: 
-- 4/23: 
-- 4/30: 
-- 5/07: 
-- 5/14: 
-- 5/21: 
-- 5/28: Thomas
-- 6/04: 
-- 6/11: 
+- 4/09: Andy and Marius
+- 4/16: Scoot 
+- 4/23: Partay 🥳 🍥 :cool-s:
+- 4/30: Nate
+- 5/07: Peter
+- 5/14: Angel and Clara 
+- 5/21: Jordan and Amjad
+- 5/28: Thomas and Silas
+- 6/04: Ananya and Anastasia
+- 6/11: Pizza Eating Quality Game 
 
 # Winter 2026
 
