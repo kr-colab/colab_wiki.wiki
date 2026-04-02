@@ -1,3 +1,17 @@
+# Spring 2026
+
+- 4/02: Organizing business
+- 4/09: 
+- 4/16: 
+- 4/23: 
+- 4/30: 
+- 5/07: 
+- 5/14: 
+- 5/21: 
+- 5/28: Thomas
+- 6/04: 
+- 6/11: 
+
 # Winter 2026
 
 - 1/8: Organize and pics
