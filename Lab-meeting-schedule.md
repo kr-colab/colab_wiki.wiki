@@ -5,7 +5,7 @@
 - 4/16: Scoot 
 - 4/23: Partay 🥳 🍥 :cool-s:
 - 4/24: Hosting Katie Lotterhos
-- 4/30: Nate and JAXson
+- 4/30: Nate and JAXen
 - 5/07: Peter and Murillo
 - 5/14: Angel and Clara 
 - 5/15: Hosting Dave Begun 
