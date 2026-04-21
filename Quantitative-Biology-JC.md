@@ -3,7 +3,7 @@
 - 4/7  Scott - [AI Fluency: Framework and Foundations](https://anthropic.skilljar.com/ai-fluency-framework-foundations) - [Learning Resources overview](https://www.anthropic.com/learn)
 - 4/14 Thomas - Prompting Fundamentals for Science.
 - 4/21 Nate - Post 4/20 Philosophy session: skills, man.  
-- 4/28 Angel
+- 4/28 Angel - Tools (whatever those are)
 - 5/5  Jordan
 - 5/12 Amjad
 - 5/19 Clara
