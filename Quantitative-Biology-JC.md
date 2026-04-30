@@ -4,7 +4,7 @@
 - 4/14 Thomas - Prompting Fundamentals for Science.
 - 4/21 Nate - Post 4/20 Philosophy session: skills, man.  
 - 4/28 Angel - Tools (whatever those are)
-- 5/5  Jordan
+- 5/5  Jordan & Ananya - Security and permissions
 - 5/12 Amjad
 - 5/19 Clara
 - 5/26 Ananya
