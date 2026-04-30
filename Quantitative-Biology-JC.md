@@ -7,7 +7,7 @@
 - 5/5  Jordan & Ananya - Security and permissions
 - 5/12 Amjad
 - 5/19 Clara
-- 5/26 Ananya
+- 5/26 
 - 6/2  Andy
 
 
