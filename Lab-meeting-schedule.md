@@ -12,7 +12,7 @@
 - 5/21: Jordan and Amjad
 - 5/28: Thomas and Silas
 - 6/04: Ananya and Anastasia
-- 6/11: Pizza Eating Quality Game 
+- 6/11: Pizza Eating Quality Game (the pizza is a lie)
 
 # Winter 2026
 
