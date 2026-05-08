@@ -7,7 +7,7 @@
 - 4/24: Hosting Katie Lotterhos
 - 4/30: Nate and JAXen
 - 5/07: Peter
-- 5/14: Angel and Clara 
+- 5/14: Angel ~~and Clara~~ 
 - 5/15: Hosting Dave Begun 
 - 5/21: Jordan and Amjad
 - 5/28: Thomas and Silas
