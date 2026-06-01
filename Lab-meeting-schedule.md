@@ -1,3 +1,20 @@
+# Summer 2026
+
+- 6/25
+- 7/2
+- 7/9
+- 7/16: Aaron Westmoreland (USDA) - SLiMulating Chronic Wasting Disease resistance in Deer populations.
+- 7/23
+- 7/30
+- 8/6
+- 8/13
+- 8/20
+- 8/27
+- 9/3
+- 9/10
+- 9/17
+- 9/24
+
 # Spring 2026
 
 - 4/02: Organizing business
