@@ -6,7 +6,7 @@
 - 7/16: Aaron Westmoreland (USDA) - SLiMulating Chronic Wasting Disease resistance in Deer populations.
 - 7/23
 - 7/30
-- 8/6
+- 8/6: Peter Innes (University of Colorado, Boulder) [Kane Lab] 
 - 8/13
 - 8/20
 - 8/27
