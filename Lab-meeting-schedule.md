@@ -9,7 +9,7 @@
 - 8/6: Peter Innes (University of Colorado, Boulder) [Kane Lab] 
 - 8/13: pizza party
 - 8/20
-- 8/27
+- 8/27: Emily (Taal Levi's lab, OSU)
 - 9/3
 - 9/10
 - 9/17
