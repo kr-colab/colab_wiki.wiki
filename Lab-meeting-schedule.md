@@ -7,7 +7,7 @@
 - 7/23
 - 7/30
 - 8/6: Peter Innes (University of Colorado, Boulder) [Kane Lab] 
-- 8/13
+- 8/13: pizza party
 - 8/20
 - 8/27
 - 9/3
