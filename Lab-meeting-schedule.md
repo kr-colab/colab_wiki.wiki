@@ -12,7 +12,7 @@
 - 8/27: Emily (Taal Levi's lab, OSU)
 - 9/3
 - 9/10
-- 9/17
+- 9/17 Hudson
 - 9/24
 
 # Spring 2026
