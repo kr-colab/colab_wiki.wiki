@@ -17,7 +17,7 @@
 - 9/3
 - 9/10
 - 9/17 Retreat
-- 9/24 Kira?
+- 9/24 Kira M. Long (Smithsonian National Zoo and Conservation Biology Institute)
 
 # Spring 2026
 
