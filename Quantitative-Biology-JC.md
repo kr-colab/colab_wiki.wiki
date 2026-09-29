@@ -1,16 +1,19 @@
-# Fall 26
+# Fall 26 - go with the flow
+
+Topics: autoregressive flows, conditional flows, stochastic-normalizing-flows-slash-neural-stochastic-flows, applications
+
 - 9/29 - Organize
-- 10/6 -
-- 10/13 -
-- 10/20 -
-- 10/27 -
-- 11/3 -
-- 11/10 -
-- 11/17 -
-- 11/24 -
-- 12/1 -
-- 12/8 -
-- 12/15 - 
+- 10/6 - Andy (misery), paper pending
+- 10/13 - Scott
+- 10/20 - Nate
+- 10/27 - Amjad
+- 11/3 - Angel
+- 11/10 - Jordan
+- 11/17 - Min
+- 11/24 - Sebastian
+- 12/1 - Ahad
+- 12/8 - Luca
+- 12/15 - 🍕 Pizza party 🍕
 
 # Spring 26 - Robot Overlord Welcoming Ceremony (it's a cookbook)
 - 3/31 
