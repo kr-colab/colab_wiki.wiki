@@ -3,7 +3,7 @@
 Topics: autoregressive flows, conditional flows, stochastic-normalizing-flows-slash-neural-stochastic-flows, applications
 
 - 9/29 - Organize
-- 10/6 - Andy (misery), paper pending
+- 10/6 - Andy [Normalizing Flows: An Introduction and Review of Current Methods](https://arxiv.org/pdf/1908.09257)
 - 10/13 - Scott
 - 10/20 - Nate
 - 10/27 - Amjad
