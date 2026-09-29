@@ -1,3 +1,17 @@
+# Fall 26
+- 9/29 - Organize
+- 10/6 -
+- 10/13 -
+- 10/20 -
+- 10/27 -
+- 11/3 -
+- 11/10 -
+- 11/17 -
+- 11/24 -
+- 12/1 -
+- 12/8 -
+- 12/15 - 
+
 # Spring 26 - Robot Overlord Welcoming Ceremony (it's a cookbook)
 - 3/31 
 - 4/7  Scott - [AI Fluency: Framework and Foundations](https://anthropic.skilljar.com/ai-fluency-framework-foundations) - [Learning Resources overview](https://www.anthropic.com/learn)
