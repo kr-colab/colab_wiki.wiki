@@ -1,17 +1,18 @@
 # Fall 2026
 
 - 10/1 Hudson
-- 10/8
-- 10/15
-- 10/22
-- 10/29
-- 11/5
-- 11/12
-- 11/19
+- 10/8 Nate
+- 10/15 Jordan
+- 10/22 Jaxen
+- 10/29 Angel
+- 11/5 Ananya ??
+- 11/12 Amjad
+- 11/14 :pie: LABSGIVING :pie:
+- 11/19 Scoot & Seelas
 - 11/26 🦃 
-- 12/3
-- 12/10
-- 12/17
+- 12/3 Min & Peter [TBD]
+- 12/10 Luca
+- 12/17 PIZZA PARTY (Andy)
 
 # Summer 2026
 
