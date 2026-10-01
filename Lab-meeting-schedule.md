@@ -8,7 +8,7 @@
 - 11/5 Ananya ??
 - 11/12 Amjad
 - 11/14 :pie: LABSGIVING :pie:
-- 11/19 Scoot & Seelas
+- 11/19 Scooter & Sigh-less
 - 11/26 🦃 
 - 12/3 Min & Peter [TBD]
 - 12/10 Luca
