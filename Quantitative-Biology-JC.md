@@ -5,7 +5,7 @@ Topics: autoregressive flows, conditional flows, stochastic-normalizing-flows-sl
 - 9/29 - Organize
 - 10/6 - Andy [Normalizing Flows: An Introduction and Review of Current Methods](https://arxiv.org/pdf/1908.09257)
 - 10/13 - Scott [Neural Posterior Estimation for Population Genetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC12822634/)
-- 10/20 - Nate
+- 10/20 - Nate [Boltzmann generators: Sampling equilibrium states of many-body problems with deep learning](https://www.science.org/doi/10.1126/science.aaw1147)
 - 10/27 - Amjad
 - 11/3 - Angel
 - 11/10 - Jordan
