@@ -4,8 +4,8 @@
 - 10/8 Nate
 - 10/15 Jordan
 - 10/22 Jaxen
-- 10/29 Angel
-- 11/5 Alex Cope
+- 10/29 Katya Noskova
+- 11/5 Alex Cope/Angel
 - 11/12 Amjad
 - 11/14 :pie: LABSGIVING :pie:
 - 11/19 Scooter & Sigh-less
