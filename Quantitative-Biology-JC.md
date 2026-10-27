@@ -7,7 +7,7 @@ Topics: autoregressive flows, conditional flows, stochastic-normalizing-flows-sl
 - 10/13 - Scott [Neural Posterior Estimation for Population Genetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC12822634/)
 - 10/20 - Nate [Boltzmann generators: Sampling equilibrium states of many-body problems with deep learning](https://www.science.org/doi/10.1126/science.aaw1147)
 - 10/27 - Amjad [Training deep neural density estimators to identify mechanistic models of neural dynamics](https://elifesciences.org/articles/56261)
-- 11/3 - Angel
+- 11/3 - Angel: Avecilla et al. [Neural networks enable efficient and accurate simulation-based inference of evolutionary parameters from adaptation dynamics](https://doi.org/10.1371/journal.pbio.3001633)
 - 11/10 - Jordan
 - 11/17 - Min
 - 11/24 - Sebastian
