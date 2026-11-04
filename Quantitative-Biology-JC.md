@@ -8,7 +8,7 @@ Topics: autoregressive flows, conditional flows, stochastic-normalizing-flows-sl
 - 10/20 - Nate [Boltzmann generators: Sampling equilibrium states of many-body problems with deep learning](https://www.science.org/doi/10.1126/science.aaw1147)
 - 10/27 - Amjad [Training deep neural density estimators to identify mechanistic models of neural dynamics](https://elifesciences.org/articles/56261)
 - 11/3 - Angel: Avecilla et al. [Neural networks enable efficient and accurate simulation-based inference of evolutionary parameters from adaptation dynamics](https://doi.org/10.1371/journal.pbio.3001633)
-- 11/10 - Jordan
+- 11/10 - Jordan [Training normalizing flows from dependent data](https://proceedings.mlr.press/v202/kirchler23a/kirchler23a.pdf)
 - 11/17 - Min
 - 11/24 - Sebastian
 - 12/1 - Ahad
