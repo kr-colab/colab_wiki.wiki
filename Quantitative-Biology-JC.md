@@ -12,7 +12,7 @@ Topics: autoregressive flows, conditional flows, stochastic-normalizing-flows-sl
 - 11/17 - Min
 - 11/24 - Sebastian
 - 12/1 - Ahad
-- 12/8 - Luca [VNFlow: integration of variational autoencoders and normalizing flows for novel molecular design](https://link.springer.com/article/10.1186/s13321-025-01104-2)
+- 12/8 - Luca [ConformFlow: scalable normalizing flow for protein conformational ensemble generation](https://www.biorxiv.org/content/10.64898/2026.06.12.731927v2.full)
 - 12/15 - 🍕 Pizza party 🍕
 
 # Spring 26 - Robot Overlord Welcoming Ceremony (it's a cookbook)
