@@ -9,7 +9,7 @@ Topics: autoregressive flows, conditional flows, stochastic-normalizing-flows-sl
 - 10/27 - Amjad [Training deep neural density estimators to identify mechanistic models of neural dynamics](https://elifesciences.org/articles/56261)
 - 11/3 - Angel: Avecilla et al. [Neural networks enable efficient and accurate simulation-based inference of evolutionary parameters from adaptation dynamics](https://doi.org/10.1371/journal.pbio.3001633)
 - 11/10 - Jordan [Training normalizing flows from dependent data](https://proceedings.mlr.press/v202/kirchler23a/kirchler23a.pdf)
-- 11/17 - Min
+- 11/17 - Min [Neural Stochastic Flows: Solver-Free Modelling and Inference for SDE Solutions](https://arxiv.org/abs/2510.25769)
 - 11/24 - Sebastian
 - 12/1 - Ahad
 - 12/8 - Luca [ConformFlow: scalable normalizing flow for protein conformational ensemble generation](https://www.biorxiv.org/content/10.64898/2026.06.12.731927v2.full)
