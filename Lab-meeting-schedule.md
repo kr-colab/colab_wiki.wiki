@@ -1,3 +1,9 @@
+# Winter 2027
+- 1/7 Rose Al-Saadi
+- 1/14
+- 1/21
+- 1/28
+
 # Fall 2026
 
 - 10/1 Hudson
